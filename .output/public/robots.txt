@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /cart
+Disallow: /checkout
+Disallow: /club
+Disallow: /orders
+Disallow: /profile
+Disallow: /register
+Disallow: /signup
+
+Sitemap: https://fandoghpet.ir/sitemap.xml

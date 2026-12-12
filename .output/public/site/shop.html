@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>فروشگاه فندق</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">
+      <img src="brand/logo-en.png" alt="Fandogh">
+      <span class="slogan" dir="ltr">With every paw</span>
+    </a>
+    <a class="enter" href="index.html">خانه</a>
+  </header>
+  <main>
+    <h1>فروشگاه</h1>
+    <p id="which"></p>
+    <div class="empty">هنوز کالایی گذاشته نشده.</div>
+    <footer>
+      <img src="brand/logo-en.png" alt="Fandogh">
+      <p>تهران، سعادت‌آباد، کوی‌فراز، شهرک بوعلی، مرکز خرید بوعلی، پلاک ۴۰</p>
+      <p><a href="tel:09213942404" dir="ltr">0921 394 2404</a></p>
+    </footer>
+  </main>
+  <nav class="bar">
+    <a href="index.html">خانه</a>
+    <a class="on" href="shop.html">فروشگاه</a>
+    <a href="shop.html">سبد</a>
+    <a href="shop.html">سفارش‌ها</a>
+  </nav>
+  <script>
+    const species = new URLSearchParams(location.search).get("species");
+    const label = species === "dog" ? "سگ" : species === "cat" ? "گربه" : "";
+    if (label) document.getElementById("which").textContent = label;
+  </script>
+</body>
+</html>

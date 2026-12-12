@@ -1,0 +1,11 @@
+{
+  "name": "fandoghpet",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node .output/server/index.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
