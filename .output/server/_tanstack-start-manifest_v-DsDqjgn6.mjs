@@ -1,4 +1,4 @@
-//#region node_modules/.nitro/vite/services/ssr/assets/_tanstack-start-manifest_v-DPOI0S9d.js
+//#region node_modules/.nitro/vite/services/ssr/assets/_tanstack-start-manifest_v-DsDqjgn6.js
 var tsrStartManifest = () => ({ routes: {
 	__root__: {
 		filePath: "/workspace/src/routes/__root.tsx",
@@ -16,14 +16,14 @@ var tsrStartManifest = () => ({ routes: {
 			"/product/$id"
 		],
 		preloads: [
-			"/assets/index-CD7KXeAg.js",
+			"/assets/index-B0gT7psF.js",
 			"/assets/store-f2ySo4f0.js",
 			"/assets/preload-helper-Cxc4olOF.js"
 		],
 		scripts: [{ attrs: {
 			type: "module",
 			async: !0,
-			src: "/assets/index-CD7KXeAg.js"
+			src: "/assets/index-B0gT7psF.js"
 		} }]
 	},
 	"/": {
@@ -35,7 +35,7 @@ var tsrStartManifest = () => ({ routes: {
 		filePath: "/workspace/src/routes/admin.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/admin-Doo-YH9x.js",
+			"/assets/admin-ktoTNCJJ.js",
 			"/assets/shell-LAJwQ826.js",
 			"/assets/media-DYB6pwOy.js",
 			"/assets/shamsi-Bbu4yFwL.js",
@@ -51,7 +51,7 @@ var tsrStartManifest = () => ({ routes: {
 		filePath: "/workspace/src/routes/checkout.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/checkout-CVLdTFkd.js",
+			"/assets/checkout-B42yWYPm.js",
 			"/assets/useNavigate-gRDRO41Q.js",
 			"/assets/shell-LAJwQ826.js"
 		]
@@ -60,7 +60,7 @@ var tsrStartManifest = () => ({ routes: {
 		filePath: "/workspace/src/routes/club.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/club-yffX9PM4.js",
+			"/assets/club-DmomWgEH.js",
 			"/assets/shell-LAJwQ826.js",
 			"/assets/media-DYB6pwOy.js"
 		]
@@ -69,7 +69,7 @@ var tsrStartManifest = () => ({ routes: {
 		filePath: "/workspace/src/routes/orders.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/orders-Ca3WlveD.js",
+			"/assets/orders-phLPKhty.js",
 			"/assets/useNavigate-gRDRO41Q.js",
 			"/assets/shell-LAJwQ826.js"
 		]
@@ -87,7 +87,7 @@ var tsrStartManifest = () => ({ routes: {
 		filePath: "/workspace/src/routes/register.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/register-B9D7Esq9.js",
+			"/assets/register-CVF0Zwix.js",
 			"/assets/useNavigate-gRDRO41Q.js",
 			"/assets/shell-LAJwQ826.js",
 			"/assets/api-C9XCDzga.js"
@@ -97,10 +97,10 @@ var tsrStartManifest = () => ({ routes: {
 		filePath: "/workspace/src/routes/shop.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/shop-B-UBCBif.js",
+			"/assets/shop-VishZGUy.js",
 			"/assets/useNavigate-gRDRO41Q.js",
 			"/assets/shell-LAJwQ826.js",
-			"/assets/product-card-C4K1vT7q.js"
+			"/assets/product-card-CMkb04gi.js"
 		]
 	},
 	"/signup": {
@@ -116,11 +116,11 @@ var tsrStartManifest = () => ({ routes: {
 		filePath: "/workspace/src/routes/product.$id.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/product._id-CfMXD3eU.js",
+			"/assets/product._id-sslmlJPE.js",
 			"/assets/useNavigate-gRDRO41Q.js",
 			"/assets/shell-LAJwQ826.js",
 			"/assets/media-DYB6pwOy.js",
-			"/assets/product-card-C4K1vT7q.js"
+			"/assets/product-card-CMkb04gi.js"
 		]
 	}
 } });

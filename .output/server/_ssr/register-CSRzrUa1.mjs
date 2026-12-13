@@ -4,7 +4,7 @@ import { S as useNavigate, Z as require_react, w as require_jsx_runtime, x as Li
 import { c as useSmsSession, i as requestOtp, l as verifyOtp, s as useShop } from "./store-D1pxWn78.mjs";
 import { a as Shell, c as fieldClass, n as Field, t as Button } from "./shell-o040Twpm.mjs";
 import { t as adminEnter } from "./api-BtmL8YHF.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/register-DD6fmAGz.js
+//#region node_modules/.nitro/vite/services/ssr/assets/register-CSRzrUa1.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 function RegisterPage() {
@@ -40,18 +40,26 @@ function RegisterForm({ onDone }) {
 	const [needSignup, setNeedSignup] = (0, import_react.useState)(false);
 	const [busy, setBusy] = (0, import_react.useState)(false);
 	const [wait, setWait] = (0, import_react.useState)(0);
-	const adminMode = entry.trim().toUpperCase() === "ADMIN";
+	const adminMode = entry.replace(/[^a-zA-Z]/g, "").toUpperCase() === "ADMIN";
 	async function send(event) {
 		event?.preventDefault();
 		if (busy) return;
 		if (adminMode) {
-			const result = await adminEnter({ data: { password: "ADMIN" } });
-			if (!result.ok) {
-				setError(result.error);
-				return;
+			setBusy(true);
+			setError("");
+			try {
+				const result = await adminEnter({ data: { password: "ADMIN" } });
+				if (!result.ok) {
+					setError(result.error);
+					return;
+				}
+				useShop.getState().unlock();
+				navigate({ to: "/admin" });
+			} catch {
+				setError("ورود مدیر انجام نشد. دوباره بزن.");
+			} finally {
+				setBusy(false);
 			}
-			useShop.getState().unlock();
-			navigate({ to: "/admin" });
 			return;
 		}
 		setError("");

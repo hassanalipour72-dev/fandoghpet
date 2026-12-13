@@ -2,9 +2,9 @@ import { t as CATEGORIES } from "./format-i80UpZuF.mjs";
 import { S as useNavigate, w as require_jsx_runtime } from "../_libs/@tanstack/react-router+[...].mjs";
 import { s as useShop } from "./store-D1pxWn78.mjs";
 import { a as Shell, d as useProducts } from "./shell-o040Twpm.mjs";
-import { r as Route$2 } from "./router-BwT91l39.mjs";
+import { r as Route$2 } from "./router-B1y7leLp.mjs";
 import { t as ProductCard } from "./product-card-B4llwv7L.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/shop-kn791YJu.js
+//#region node_modules/.nitro/vite/services/ssr/assets/shop-_9Dwka6d.js
 var import_jsx_runtime = require_jsx_runtime();
 function ShopPage() {
 	const search = Route$2.useSearch();

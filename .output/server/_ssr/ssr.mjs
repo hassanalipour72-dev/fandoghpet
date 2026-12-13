@@ -116,7 +116,7 @@ var HEADERS = { TSS_SHELL: "X-TSS_SHELL" };
 * the dev styles URL for route-scoped CSS collection.
 */
 async function getStartManifest(matchedRoutes) {
-	const { tsrStartManifest } = await import("../_tanstack-start-manifest_v-DPOI0S9d.mjs");
+	const { tsrStartManifest } = await import("../_tanstack-start-manifest_v-DsDqjgn6.mjs");
 	const startManifest = tsrStartManifest();
 	let routes = startManifest.routes;
 	routes[rootRouteId];
@@ -138,7 +138,7 @@ async function getStartManifest(matchedRoutes) {
 var manifest = {
 	"1bb4d2fab990dae3d8192f2cc000547aa23625ef5341fb32d082671f8471b420": {
 		functionName: "adminSession_createServerFn_handler",
-		importer: () => import("./api-DqUg7GBw.mjs")
+		importer: () => import("./api-B8rFhPBw.mjs")
 	},
 	"1cfcb7738d1cc54d65d7a3251401d4dad53af10584b70481cf7ed8d77adb94a4": {
 		functionName: "currentLogin_createServerFn_handler",
@@ -174,15 +174,15 @@ var manifest = {
 	},
 	"cd4bbdd67d021470278d2f616cc7c13710e0ebaefb94bf6a6e635336496fe714": {
 		functionName: "adminChange_createServerFn_handler",
-		importer: () => import("./api-DqUg7GBw.mjs")
+		importer: () => import("./api-B8rFhPBw.mjs")
 	},
 	"e9257c7f38ed811d03bc0a609e6a6c5d1e6bfc621c004490e957fd8f581a603b": {
 		functionName: "adminLeave_createServerFn_handler",
-		importer: () => import("./api-DqUg7GBw.mjs")
+		importer: () => import("./api-B8rFhPBw.mjs")
 	},
 	"f0294752bf1d1377cc3a4d8fff49fbb201c968742491a0d884260f807c99f9bb": {
 		functionName: "adminEnter_createServerFn_handler",
-		importer: () => import("./api-DqUg7GBw.mjs")
+		importer: () => import("./api-B8rFhPBw.mjs")
 	},
 	"f361e14582f589aadfacae985fd10035d592afdac10ee5247332c0027333bc63": {
 		functionName: "loadProductMeta_createServerFn_handler",
@@ -1591,7 +1591,7 @@ var getBaseManifest = getProdBaseManifest;
 var createEarlyHintsForRequest = createEarlyHintsCollector;
 async function loadEntries() {
 	const [routerEntry, startEntry, pluginAdapters] = await Promise.all([
-		import("./router-BwT91l39.mjs").then((n) => n.t),
+		import("./router-B1y7leLp.mjs").then((n) => n.t),
 		import("./start-5Z2QO8AU.mjs"),
 		import("./empty-plugin-adapters-D9UWiqvJ.mjs")
 	]);

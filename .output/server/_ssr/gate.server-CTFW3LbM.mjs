@@ -1,8 +1,8 @@
 import { i as useSession$1 } from "./ssr.mjs";
-import { randomBytes, timingSafeEqual } from "node:crypto";
+import { timingSafeEqual } from "node:crypto";
 import { join } from "node:path";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
-//#region node_modules/.nitro/vite/services/ssr/assets/gate.server-D3YGjP4b.js
+//#region node_modules/.nitro/vite/services/ssr/assets/gate.server-CTFW3LbM.js
 var FILE = join(process.cwd(), ".data", "admin.json");
 var DEFAULT_PIN = "1234";
 function same(a, b) {
@@ -24,25 +24,22 @@ async function writeStored(next) {
 	await mkdir(join(process.cwd(), ".data"), { recursive: true });
 	await writeFile(FILE, JSON.stringify(next), { mode: 384 });
 }
-async function secret() {
-	const stored = await readStored();
-	if (stored.secret && stored.secret.length >= 32) return stored.secret;
-	const made = randomBytes(32).toString("hex");
-	await writeStored({
-		...stored,
-		secret: made
-	});
-	return made;
-}
+var SESSION_KEY = (process.env.ADMIN_SESSION_SECRET?.trim() || "fandogh-pet-admin-session-key-v1").padEnd(32, "x");
 async function pin() {
 	const stored = await readStored();
 	return stored.pin && /^\d{4,8}$/.test(stored.pin) ? stored.pin : DEFAULT_PIN;
 }
 async function session() {
 	return useSession$1({
-		password: await secret(),
+		password: SESSION_KEY,
 		name: "fandogh-admin",
-		maxAge: 43200
+		maxAge: 43200,
+		cookie: {
+			path: "/",
+			sameSite: "lax",
+			secure: true,
+			httpOnly: true
+		}
 	});
 }
 async function adminOpen() {

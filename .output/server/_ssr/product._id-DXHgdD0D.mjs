@@ -5,9 +5,9 @@ import { s as useShop } from "./store-D1pxWn78.mjs";
 import { a as Shell, d as useProducts, i as Qty, n as Field, o as areaClass, r as OPEN_SHOP, s as buttonClass, t as Button, u as useMember } from "./shell-o040Twpm.mjs";
 import { t as aparatEmbed } from "./media-DjlbbgwB.mjs";
 import { n as toast } from "../_libs/sonner.mjs";
-import { n as Route } from "./router-BwT91l39.mjs";
+import { n as Route } from "./router-B1y7leLp.mjs";
 import { t as ProductCard } from "./product-card-B4llwv7L.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/product._id-BMa2wk1R.js
+//#region node_modules/.nitro/vite/services/ssr/assets/product._id-DXHgdD0D.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 function ProductPage() {

@@ -6,7 +6,7 @@ import { a as Shell, c as fieldClass, d as useProducts, n as Field, o as areaCla
 import { n as shrinkPhoto, t as aparatEmbed } from "./media-DjlbbgwB.mjs";
 import { a as showShamsi } from "./shamsi-CcSaA_Ag.mjs";
 import { n as adminSession, t as adminEnter } from "./api-BtmL8YHF.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/admin-CO2OwX_n.js
+//#region node_modules/.nitro/vite/services/ssr/assets/admin-CT5VaYK8.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var TABS = [
@@ -101,7 +101,7 @@ function Lock() {
 			adminEnter({ data: { password: pin } }).then((result) => {
 				if (result.ok) useShop.getState().unlock();
 				else setError(result.error);
-			});
+			}).catch(() => setError("ورود انجام نشد. دوباره بزن."));
 		},
 		children: [
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Field, {

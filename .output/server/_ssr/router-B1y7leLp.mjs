@@ -85,7 +85,7 @@ function productLd(product) {
 	};
 }
 //#endregion
-//#region node_modules/.nitro/vite/services/ssr/assets/router-BwT91l39.js
+//#region node_modules/.nitro/vite/services/ssr/assets/router-B1y7leLp.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var RETRY_KEY = "panjeh-recovered";
@@ -665,7 +665,7 @@ var Route$10 = createFileRoute("/")({
 	head: () => indexed("پت شاپ سعادت‌آباد | فندق", "فندق، پت شاپ سعادت‌آباد برای سگ و گربه. غذا، لوازم و تشویقی. تلفن پشتیبانی +98 921 394 2404.", "/"),
 	component: lazyRouteComponent($$splitComponentImporter$10, "component")
 });
-var $$splitComponentImporter$9 = () => import("./admin-CO2OwX_n.mjs");
+var $$splitComponentImporter$9 = () => import("./admin-CT5VaYK8.mjs");
 var Route$9 = createFileRoute("/admin")({
 	head: () => hidden("مدیریت | فندق"),
 	component: lazyRouteComponent($$splitComponentImporter$9, "component")
@@ -675,7 +675,7 @@ var Route$8 = createFileRoute("/cart")({
 	head: () => hidden("سبد | فندق"),
 	component: lazyRouteComponent($$splitComponentImporter$8, "component")
 });
-var $$splitComponentImporter$7 = () => import("./checkout-KGqkL02f.mjs");
+var $$splitComponentImporter$7 = () => import("./checkout-BeGWOrpZ.mjs");
 var Route$7 = createFileRoute("/checkout")({
 	validateSearch: (search) => ({ order: typeof search.order === "string" ? search.order : "" }),
 	head: () => hidden("تسویه | فندق"),
@@ -696,12 +696,12 @@ var Route$4 = createFileRoute("/profile")({
 	head: () => hidden("پروفایل | فندق"),
 	component: lazyRouteComponent($$splitComponentImporter$4, "component")
 });
-var $$splitComponentImporter$3 = () => import("./register-DD6fmAGz.mjs");
+var $$splitComponentImporter$3 = () => import("./register-CSRzrUa1.mjs");
 var Route$3 = createFileRoute("/register")({
 	head: () => hidden("ورود | فندق"),
 	component: lazyRouteComponent($$splitComponentImporter$3, "component")
 });
-var $$splitComponentImporter$2 = () => import("./shop-kn791YJu.mjs");
+var $$splitComponentImporter$2 = () => import("./shop-_9Dwka6d.mjs");
 var Route$2 = createFileRoute("/shop")({
 	validateSearch: (search) => {
 		const species = search.species === "dog" || search.species === "cat" ? search.species : "all";
@@ -729,7 +729,7 @@ var Route$1 = createFileRoute("/signup")({
 	head: () => hidden("ثبت‌نام | فندق"),
 	component: lazyRouteComponent($$splitComponentImporter$1, "component")
 });
-var $$splitComponentImporter = () => import("./product._id-BMa2wk1R.mjs");
+var $$splitComponentImporter = () => import("./product._id-DXHgdD0D.mjs");
 var Route = createFileRoute("/product/$id")({
 	loader: ({ params }) => loadProductMeta({ data: params.id }),
 	head: ({ loaderData }) => {
