@@ -1,0 +1,9 @@
+name: ci
+on:
+  push:
+    branches: [main]
+jobs:
+  ok:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ready
