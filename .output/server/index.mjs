@@ -14,2508 +14,2508 @@ var public_assets_data_default = {
 	"/apple-touch-icon.png": {
 		"type": "image/png",
 		"etag": "\"5a6-7ZvydS4eyHLW4OBi2mas9vwblVk\"",
-		"mtime": "2026-12-13T16:09:28.280Z",
+		"mtime": "2026-12-13T16:26:52.932Z",
 		"size": 1446,
 		"path": "../public/apple-touch-icon.png"
 	},
 	"/favicon.png": {
 		"type": "image/png",
 		"etag": "\"639-CD+dG+HSIkfLB0aXw93vLWkQUQ0\"",
-		"mtime": "2026-12-13T16:09:28.280Z",
+		"mtime": "2026-12-13T16:26:52.932Z",
 		"size": 1593,
 		"path": "../public/favicon.png"
 	},
 	"/favicon.svg": {
 		"type": "image/svg+xml",
 		"etag": "\"196-hHJm7L1cfFg2t/EAeauU44j5kGs\"",
-		"mtime": "2026-12-13T16:09:28.280Z",
+		"mtime": "2026-12-13T16:26:52.932Z",
 		"size": 406,
 		"path": "../public/favicon.svg"
 	},
 	"/og.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"b5ae-YjnYYigWBbkUMjRdt11Gq4vW2eo\"",
-		"mtime": "2026-12-13T16:09:28.280Z",
+		"mtime": "2026-12-13T16:26:52.932Z",
 		"size": 46510,
 		"path": "../public/og.jpg"
 	},
 	"/robots.txt": {
 		"type": "text/plain; charset=utf-8",
 		"etag": "\"d3-lurnYA8DagojA+Af0ljhPDBoYmY\"",
-		"mtime": "2026-12-13T16:09:28.280Z",
+		"mtime": "2026-12-13T16:26:52.932Z",
 		"size": 211,
 		"path": "../public/robots.txt"
 	},
 	"/sitemap.xml": {
 		"type": "application/xml",
 		"etag": "\"192-4NB45dBEmGmYfhOMlXNQTiPFEJM\"",
-		"mtime": "2026-12-13T16:09:28.280Z",
+		"mtime": "2026-12-13T16:26:52.932Z",
 		"size": 402,
 		"path": "../public/sitemap.xml"
 	},
 	"/sw.js": {
 		"type": "text/javascript; charset=utf-8",
 		"etag": "\"5bd-Pa1kOMWyLyp6um9n4vbxRUrsrI4\"",
-		"mtime": "2026-12-13T16:09:28.280Z",
+		"mtime": "2026-12-13T16:26:52.932Z",
 		"size": 1469,
 		"path": "../public/sw.js"
 	},
-	"/assets/admin-BKn1Ovpt.js": {
+	"/__grok/icon-180.png": {
+		"type": "image/png",
+		"etag": "\"5a6-7ZvydS4eyHLW4OBi2mas9vwblVk\"",
+		"mtime": "2026-12-13T16:26:52.932Z",
+		"size": 1446,
+		"path": "../public/__grok/icon-180.png"
+	},
+	"/assets/admin-C7m8VsVU.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"7281-6frNvj7ayUzwcpL2H+LEwfwDJXI\"",
-		"mtime": "2026-12-13T16:09:26.908Z",
+		"etag": "\"7281-pGXN86dRRghswxlGV9vuU/m/3Ds\"",
+		"mtime": "2026-12-13T16:26:51.584Z",
 		"size": 29313,
-		"path": "../public/assets/admin-BKn1Ovpt.js"
+		"path": "../public/assets/admin-C7m8VsVU.js"
 	},
-	"/assets/api-DjezEyRh.js": {
+	"/assets/api-CKeKRBQk.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"1cf-ieaovDYOsf03UAKV1cd9y0cENeY\"",
-		"mtime": "2026-12-13T16:09:26.908Z",
+		"etag": "\"1cf-KZ5hDNCl1IAtYOELiaVKPBvB6ek\"",
+		"mtime": "2026-12-13T16:26:51.584Z",
 		"size": 463,
-		"path": "../public/assets/api-DjezEyRh.js"
+		"path": "../public/assets/api-CKeKRBQk.js"
 	},
-	"/assets/cart-LmA64oVa.js": {
+	"/assets/cart-DkWq_w7l.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"e62-7OsmoCRoJJvGMUdKN5jnHgk3L44\"",
-		"mtime": "2026-12-13T16:09:26.908Z",
+		"etag": "\"e62-AufztcfLs1qG4fEmp7Cr37PY2VU\"",
+		"mtime": "2026-12-13T16:26:51.584Z",
 		"size": 3682,
-		"path": "../public/assets/cart-LmA64oVa.js"
+		"path": "../public/assets/cart-DkWq_w7l.js"
 	},
-	"/assets/checkout-4aoe9dQz.js": {
+	"/assets/checkout---rNAubt.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"1bce-VMhH/jAqDT7GiqfQEz9oYaL7Ofw\"",
-		"mtime": "2026-12-13T16:09:26.908Z",
+		"etag": "\"1bce-oSnMtrnuZC1PGoox1J/+/4Udp3U\"",
+		"mtime": "2026-12-13T16:26:51.584Z",
 		"size": 7118,
-		"path": "../public/assets/checkout-4aoe9dQz.js"
+		"path": "../public/assets/checkout---rNAubt.js"
 	},
-	"/assets/club-CEuiSXMI.js": {
+	"/assets/club-DMrDgBRV.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"ecd-cPfUUz/4phDAKSU2U7Q7YjEj8o0\"",
-		"mtime": "2026-12-13T16:09:26.908Z",
+		"etag": "\"ecd-SRJz2BOtmesBsGbazVk4qF6yUqY\"",
+		"mtime": "2026-12-13T16:26:51.584Z",
 		"size": 3789,
-		"path": "../public/assets/club-CEuiSXMI.js"
+		"path": "../public/assets/club-DMrDgBRV.js"
 	},
-	"/assets/index-wEaTAQ2W.js": {
+	"/assets/index-BTK8xp82.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"65316-JEOB7OGnk1Bs3vlUL8Ed+11+29E\"",
-		"mtime": "2026-12-13T16:09:26.908Z",
+		"etag": "\"65316-DNyY9qG7B4PeFRYY6zOFXYqKC3k\"",
+		"mtime": "2026-12-13T16:26:51.584Z",
 		"size": 414486,
-		"path": "../public/assets/index-wEaTAQ2W.js"
+		"path": "../public/assets/index-BTK8xp82.js"
 	},
 	"/assets/media-DYB6pwOy.js": {
 		"type": "text/javascript; charset=utf-8",
 		"etag": "\"30b-1L4m3jr/u/it/nHfYTQYvodeF7Y\"",
-		"mtime": "2026-12-13T16:09:26.908Z",
+		"mtime": "2026-12-13T16:26:51.584Z",
 		"size": 779,
 		"path": "../public/assets/media-DYB6pwOy.js"
 	},
-	"/assets/orders-EMkKa3bx.js": {
+	"/assets/orders-DVQcCLiG.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"971-S+px75Hky6UYgEUscauu4Vo4nFo\"",
-		"mtime": "2026-12-13T16:09:26.908Z",
+		"etag": "\"971-HAJn8cxwOh+uyxH6o77slqqh2Tg\"",
+		"mtime": "2026-12-13T16:26:51.584Z",
 		"size": 2417,
-		"path": "../public/assets/orders-EMkKa3bx.js"
+		"path": "../public/assets/orders-DVQcCLiG.js"
 	},
-	"/assets/preload-helper-DHeCNjbS.js": {
+	"/assets/preload-helper-FTUATLoU.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"1811-4Er7y9c7YR0CdKwE00H5bfSr6fA\"",
-		"mtime": "2026-12-13T16:09:26.908Z",
+		"etag": "\"1811-XWXwmj3l5GfE25EpCbX4RA2mp7E\"",
+		"mtime": "2026-12-13T16:26:51.584Z",
 		"size": 6161,
-		"path": "../public/assets/preload-helper-DHeCNjbS.js"
+		"path": "../public/assets/preload-helper-FTUATLoU.js"
 	},
-	"/assets/product-card-CeyXbcck.js": {
+	"/assets/product-card-HM-L_H45.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"924-F3IcLL9sMYpjk8NU3QZlqohASXU\"",
-		"mtime": "2026-12-13T16:09:26.908Z",
+		"etag": "\"924-tk4B4BRtt3reuFwMD3tj5bkZIWA\"",
+		"mtime": "2026-12-13T16:26:51.584Z",
 		"size": 2340,
-		"path": "../public/assets/product-card-CeyXbcck.js"
+		"path": "../public/assets/product-card-HM-L_H45.js"
 	},
-	"/assets/product._id-I0y5qfLV.js": {
+	"/assets/product._id-BZaSYBEN.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"1709-Xp8ppAaJbB2JhuBM1vrbEK1S3Ag\"",
-		"mtime": "2026-12-13T16:09:26.908Z",
+		"etag": "\"1709-fn4Ur3tLe6X31sg2GoYCTBe0sOU\"",
+		"mtime": "2026-12-13T16:26:51.584Z",
 		"size": 5897,
-		"path": "../public/assets/product._id-I0y5qfLV.js"
+		"path": "../public/assets/product._id-BZaSYBEN.js"
 	},
-	"/assets/profile-BcYo_RiH.js": {
+	"/assets/profile-Bnl5F5BI.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"2b65-wuWn3gBzm2FZuvEMdUwi+N7dvOU\"",
-		"mtime": "2026-12-13T16:09:26.908Z",
+		"etag": "\"2b65-hw6wFpkH9IyFKkrZLMxsTpKC4JY\"",
+		"mtime": "2026-12-13T16:26:51.584Z",
 		"size": 11109,
-		"path": "../public/assets/profile-BcYo_RiH.js"
+		"path": "../public/assets/profile-Bnl5F5BI.js"
 	},
-	"/assets/register-BiZ7euK4.js": {
+	"/assets/register-BaNChRKh.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"1054-eYTKFntHcZKQGN8mbQ9u1Ijv6ic\"",
-		"mtime": "2026-12-13T16:09:26.908Z",
+		"etag": "\"1054-ZpAbZ/e5PUF4vBy5OaPJmBD2Pjo\"",
+		"mtime": "2026-12-13T16:26:51.584Z",
 		"size": 4180,
-		"path": "../public/assets/register-BiZ7euK4.js"
+		"path": "../public/assets/register-BaNChRKh.js"
 	},
-	"/assets/routes-BTj0W89n.js": {
+	"/assets/routes-X0FTamxd.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"545-5yuVDbugX79cJ5d3YxEryZBaXDU\"",
-		"mtime": "2026-12-13T16:09:26.908Z",
+		"etag": "\"545-4Nrc8lP0/H1gW2smuNsz07JfPzs\"",
+		"mtime": "2026-12-13T16:26:51.584Z",
 		"size": 1349,
-		"path": "../public/assets/routes-BTj0W89n.js"
+		"path": "../public/assets/routes-X0FTamxd.js"
 	},
 	"/assets/shamsi-Bbu4yFwL.js": {
 		"type": "text/javascript; charset=utf-8",
 		"etag": "\"468-qR0CfR2ib0pjY4f7mh9jz6ufGiw\"",
-		"mtime": "2026-12-13T16:09:26.908Z",
+		"mtime": "2026-12-13T16:26:51.584Z",
 		"size": 1128,
 		"path": "../public/assets/shamsi-Bbu4yFwL.js"
 	},
-	"/assets/shell-DEokE-0f.js": {
+	"/assets/shell-DvrVrnbp.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"2add-v0PSTMWEXSAkvDeCM6YZxF/15ww\"",
-		"mtime": "2026-12-13T16:09:26.908Z",
+		"etag": "\"2add-UThzigzVlTIRIlo8wjWAq1YBi9E\"",
+		"mtime": "2026-12-13T16:26:51.584Z",
 		"size": 10973,
-		"path": "../public/assets/shell-DEokE-0f.js"
+		"path": "../public/assets/shell-DvrVrnbp.js"
 	},
-	"/assets/shop-4LSsxaC_.js": {
+	"/assets/shop-DdIUyCCR.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"a6d-eoAexSdNtEXdCqACcZ8Gr8goV7k\"",
-		"mtime": "2026-12-13T16:09:26.908Z",
+		"etag": "\"a6d-R1t1GBDvucz5ykVwtL4XSQ18LzM\"",
+		"mtime": "2026-12-13T16:26:51.584Z",
 		"size": 2669,
-		"path": "../public/assets/shop-4LSsxaC_.js"
+		"path": "../public/assets/shop-DdIUyCCR.js"
 	},
-	"/assets/signup-BIC0ov0n.js": {
+	"/assets/signup-gPsGoTS3.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"e78-F2ewxRUmGUwgrpRNBR8TBgkuEP4\"",
-		"mtime": "2026-12-13T16:09:26.908Z",
+		"etag": "\"e78-J4fVbhGoK+1oyElY5Ch+gm0ltko\"",
+		"mtime": "2026-12-13T16:26:51.584Z",
 		"size": 3704,
-		"path": "../public/assets/signup-BIC0ov0n.js"
+		"path": "../public/assets/signup-gPsGoTS3.js"
 	},
-	"/assets/store-9PbKuJdY.js": {
+	"/assets/store-BkJOS6ay.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"5175d-mXuPg/0urx7XfzZgGWAnUL600go\"",
-		"mtime": "2026-12-13T16:09:26.908Z",
+		"etag": "\"5175d-Nnq7yNheSimg/oD7kvhC4QJ9o4M\"",
+		"mtime": "2026-12-13T16:26:51.584Z",
 		"size": 333661,
-		"path": "../public/assets/store-9PbKuJdY.js"
+		"path": "../public/assets/store-BkJOS6ay.js"
 	},
 	"/assets/styles-DvfxdnIe.css": {
 		"type": "text/css; charset=utf-8",
 		"etag": "\"92e7-FWOZqQyng/xqW+qnL/tjhJG4Bvw\"",
-		"mtime": "2026-12-13T16:09:26.908Z",
+		"mtime": "2026-12-13T16:26:51.584Z",
 		"size": 37607,
 		"path": "../public/assets/styles-DvfxdnIe.css"
 	},
-	"/assets/useNavigate-Cx6AAgln.js": {
+	"/assets/useNavigate-DjWEmvcm.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"bb-X58V1TTAsUrBjV+VghS2f3qwkmE\"",
-		"mtime": "2026-12-13T16:09:26.908Z",
+		"etag": "\"bb-TwIya/5p8R4rkOPcXFr1Ea0YR7Q\"",
+		"mtime": "2026-12-13T16:26:51.584Z",
 		"size": 187,
-		"path": "../public/assets/useNavigate-Cx6AAgln.js"
+		"path": "../public/assets/useNavigate-DjWEmvcm.js"
 	},
 	"/brand/logo-en.png": {
 		"type": "image/png",
 		"etag": "\"7435-0Fa9qT21WVzekUU/x0TVTdHO8kA\"",
-		"mtime": "2026-12-13T16:09:28.276Z",
+		"mtime": "2026-12-13T16:26:52.928Z",
 		"size": 29749,
 		"path": "../public/brand/logo-en.png"
 	},
 	"/brand/logo-fa.png": {
 		"type": "image/png",
 		"etag": "\"58de-1FTV4iVT/w56fZj/T5lrmz5i0iU\"",
-		"mtime": "2026-12-13T16:09:28.280Z",
+		"mtime": "2026-12-13T16:26:52.932Z",
 		"size": 22750,
 		"path": "../public/brand/logo-fa.png"
 	},
 	"/fonts/lalezar-arabic-400.woff2": {
 		"type": "font/woff2",
 		"etag": "\"cba0-wRW7Quw0l54saiHJ7JNk3pH83VE\"",
-		"mtime": "2026-12-13T16:09:28.276Z",
+		"mtime": "2026-12-13T16:26:52.932Z",
 		"size": 52128,
 		"path": "../public/fonts/lalezar-arabic-400.woff2"
 	},
 	"/fonts/vazirmatn-arabic-400.woff2": {
 		"type": "font/woff2",
 		"etag": "\"5260-dwPyiBtwp8oSHsHihboxM/3GnpQ\"",
-		"mtime": "2026-12-13T16:09:28.280Z",
+		"mtime": "2026-12-13T16:26:52.932Z",
 		"size": 21088,
 		"path": "../public/fonts/vazirmatn-arabic-400.woff2"
 	},
 	"/fonts/vazirmatn-arabic-600.woff2": {
 		"type": "font/woff2",
 		"etag": "\"5520-E7ufLvap6zf548aNY9Y5sCakJTY\"",
-		"mtime": "2026-12-13T16:09:28.280Z",
+		"mtime": "2026-12-13T16:26:52.932Z",
 		"size": 21792,
 		"path": "../public/fonts/vazirmatn-arabic-600.woff2"
 	},
 	"/fonts/vazirmatn-arabic-700.woff2": {
 		"type": "font/woff2",
 		"etag": "\"54e0-Xdn3XJ0p83u/1ib4DhO4ofpbJtM\"",
-		"mtime": "2026-12-13T16:09:28.280Z",
+		"mtime": "2026-12-13T16:26:52.932Z",
 		"size": 21728,
 		"path": "../public/fonts/vazirmatn-arabic-700.woff2"
 	},
 	"/fonts/vazirmatn-latin-400.woff2": {
 		"type": "font/woff2",
 		"etag": "\"3ec4-diQosiyuwWgTcsPocEtwxA2TH4g\"",
-		"mtime": "2026-12-13T16:09:28.280Z",
+		"mtime": "2026-12-13T16:26:52.932Z",
 		"size": 16068,
 		"path": "../public/fonts/vazirmatn-latin-400.woff2"
 	},
 	"/shop/c-cans.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"6c9c-dDi6UBthag7IuqngwYOSjBxMZ2c\"",
-		"mtime": "2026-12-13T16:09:28.276Z",
+		"mtime": "2026-12-13T16:26:52.932Z",
 		"size": 27804,
 		"path": "../public/shop/c-cans.jpg"
 	},
 	"/shop/c-cave.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"9c10-ZBAUocu8clm3IiBJLXuzSfJhllw\"",
-		"mtime": "2026-12-13T16:09:28.280Z",
+		"mtime": "2026-12-13T16:26:52.932Z",
 		"size": 39952,
 		"path": "../public/shop/c-cave.jpg"
 	},
 	"/shop/c-collar.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"5361-Rtmy6sFJVMhjIsA+mMq+RbM/UbQ\"",
-		"mtime": "2026-12-13T16:09:28.280Z",
+		"mtime": "2026-12-13T16:26:52.932Z",
 		"size": 21345,
 		"path": "../public/shop/c-collar.jpg"
 	},
 	"/shop/c-feather.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"7c84-zCC88Wt6Zw0GfAyBTFIjp79r6so\"",
-		"mtime": "2026-12-13T16:09:28.280Z",
+		"mtime": "2026-12-13T16:26:52.932Z",
 		"size": 31876,
 		"path": "../public/shop/c-feather.jpg"
 	},
 	"/shop/c-fountain.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"6302-3DzAFTFKf6TkG5eBSd18WU7i6DY\"",
-		"mtime": "2026-12-13T16:09:28.280Z",
+		"mtime": "2026-12-13T16:26:52.932Z",
 		"size": 25346,
 		"path": "../public/shop/c-fountain.jpg"
 	},
 	"/shop/c-kibble.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"831a-uGbrDuuS3J8BX4W7R5aaTTblIew\"",
-		"mtime": "2026-12-13T16:09:28.280Z",
+		"mtime": "2026-12-13T16:26:52.932Z",
 		"size": 33562,
 		"path": "../public/shop/c-kibble.jpg"
 	},
 	"/shop/c-litter.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"50a5-YXFhkdJYDYf/IgI0J3pwm/4ZE4o\"",
-		"mtime": "2026-12-13T16:09:28.280Z",
+		"mtime": "2026-12-13T16:26:52.932Z",
 		"size": 20645,
 		"path": "../public/shop/c-litter.jpg"
 	},
 	"/shop/c-pouch.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"6b61-Az4jiaX05hSvZ57Eo6+MvS0atHE\"",
-		"mtime": "2026-12-13T16:09:28.280Z",
+		"mtime": "2026-12-13T16:26:52.932Z",
 		"size": 27489,
 		"path": "../public/shop/c-pouch.jpg"
 	},
 	"/shop/c-scratch.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"6163-7vwmXfIW9h3IdqTJhgA1cwq0lls\"",
-		"mtime": "2026-12-13T16:09:28.280Z",
+		"mtime": "2026-12-13T16:26:52.932Z",
 		"size": 24931,
 		"path": "../public/shop/c-scratch.jpg"
 	},
 	"/shop/c-shampoo.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"51c2-0ASuuA1GxBF5PmlnxXWtOPiObeA\"",
-		"mtime": "2026-12-13T16:09:28.284Z",
+		"mtime": "2026-12-13T16:26:52.932Z",
 		"size": 20930,
 		"path": "../public/shop/c-shampoo.jpg"
 	},
 	"/shop/c-vita.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"540b-J4JyQp1dKnDSOwbnwqmV+eksdJU\"",
-		"mtime": "2026-12-13T16:09:28.284Z",
+		"mtime": "2026-12-13T16:26:52.932Z",
 		"size": 21515,
 		"path": "../public/shop/c-vita.jpg"
 	},
 	"/shop/d-bed.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"5031-LDSQB1pTdFMgBoCDca/plo1kWeo\"",
-		"mtime": "2026-12-13T16:09:28.284Z",
+		"mtime": "2026-12-13T16:26:52.936Z",
 		"size": 20529,
 		"path": "../public/shop/d-bed.jpg"
 	},
 	"/shop/d-bowls.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"85f3-UFUsh9F33wnShLJnvBZV0RNjYdM\"",
-		"mtime": "2026-12-13T16:09:28.284Z",
+		"mtime": "2026-12-13T16:26:52.936Z",
 		"size": 34291,
 		"path": "../public/shop/d-bowls.jpg"
 	},
 	"/shop/d-joint.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"5b96-tmsBWDfTpYxRw+T5V1YnfBVqT8Y\"",
-		"mtime": "2026-12-13T16:09:28.284Z",
+		"mtime": "2026-12-13T16:26:52.936Z",
 		"size": 23446,
 		"path": "../public/shop/d-joint.jpg"
 	},
 	"/shop/d-kibble.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"593c-Wa/nmfAHG8PJ0Ru6lJJ26nA84UI\"",
-		"mtime": "2026-12-13T16:09:28.284Z",
+		"mtime": "2026-12-13T16:26:52.936Z",
 		"size": 22844,
 		"path": "../public/shop/d-kibble.jpg"
 	},
 	"/shop/d-leash.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"a5d8-ev2rmwbtk9H5si60+MyZ2leX42g\"",
-		"mtime": "2026-12-13T16:09:28.284Z",
+		"mtime": "2026-12-13T16:26:52.936Z",
 		"size": 42456,
 		"path": "../public/shop/d-leash.jpg"
 	},
 	"/shop/d-rope.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"72bb-2hjLQ3CUkwtW1dkHV0nUFN0ll9c\"",
-		"mtime": "2026-12-13T16:09:28.288Z",
+		"mtime": "2026-12-13T16:26:52.936Z",
 		"size": 29371,
 		"path": "../public/shop/d-rope.jpg"
 	},
 	"/shop/d-shampoo.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"5ebe-orL7062sVVAo8EaRNT4X7xw5Sh8\"",
-		"mtime": "2026-12-13T16:09:28.288Z",
+		"mtime": "2026-12-13T16:26:52.936Z",
 		"size": 24254,
 		"path": "../public/shop/d-shampoo.jpg"
 	},
 	"/shop/d-treat.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"61da-2TLsEF4+noED2irw5FlFv59e5zM\"",
-		"mtime": "2026-12-13T16:09:28.288Z",
+		"mtime": "2026-12-13T16:26:52.936Z",
 		"size": 25050,
 		"path": "../public/shop/d-treat.jpg"
 	},
 	"/shop/hero-cat.png": {
 		"type": "image/png",
 		"etag": "\"1d811-rDjIhkD/So2sGAlZ2S4cpqfNfmc\"",
-		"mtime": "2026-12-13T16:09:28.288Z",
+		"mtime": "2026-12-13T16:26:52.936Z",
 		"size": 120849,
 		"path": "../public/shop/hero-cat.png"
-	},
-	"/shop/hero-plate.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"54db-+eFeU0uo0s1/NgVkwuCTMxCsL+s\"",
-		"mtime": "2026-12-13T16:09:28.288Z",
-		"size": 21723,
-		"path": "../public/shop/hero-plate.jpg"
 	},
 	"/shop/hero-dog.png": {
 		"type": "image/png",
 		"etag": "\"23671-wJ4aKzJlgZLdlbOA64SqgCfMr1g\"",
-		"mtime": "2026-12-13T16:09:28.288Z",
+		"mtime": "2026-12-13T16:26:52.936Z",
 		"size": 145009,
 		"path": "../public/shop/hero-dog.png"
 	},
-	"/site/index.html": {
-		"type": "text/html; charset=utf-8",
-		"etag": "\"67a-Fa57pvE9IDV9K0HZt+RuPq7DAOk\"",
-		"mtime": "2026-12-13T16:09:28.276Z",
-		"size": 1658,
-		"path": "../public/site/index.html"
+	"/shop/hero-plate.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"54db-+eFeU0uo0s1/NgVkwuCTMxCsL+s\"",
+		"mtime": "2026-12-13T16:26:52.936Z",
+		"size": 21723,
+		"path": "../public/shop/hero-plate.jpg"
 	},
 	"/shop/hero.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"7334-7BL8W/GR8JlJBO/XqbjCQ5DK+aE\"",
-		"mtime": "2026-12-13T16:09:28.288Z",
+		"mtime": "2026-12-13T16:26:52.936Z",
 		"size": 29492,
 		"path": "../public/shop/hero.jpg"
+	},
+	"/site/index.html": {
+		"type": "text/html; charset=utf-8",
+		"etag": "\"67a-Fa57pvE9IDV9K0HZt+RuPq7DAOk\"",
+		"mtime": "2026-12-13T16:26:52.932Z",
+		"size": 1658,
+		"path": "../public/site/index.html"
 	},
 	"/site/shop.html": {
 		"type": "text/html; charset=utf-8",
 		"etag": "\"558-WmXvSSxkb1II8yROPTdHAYL8+7Q\"",
-		"mtime": "2026-12-13T16:09:28.288Z",
+		"mtime": "2026-12-13T16:26:52.936Z",
 		"size": 1368,
 		"path": "../public/site/shop.html"
 	},
 	"/site/site.css": {
 		"type": "text/css; charset=utf-8",
 		"etag": "\"a07-Hsqf1yKb0wyM1lMGXDJq+0mqCk4\"",
-		"mtime": "2026-12-13T16:09:28.288Z",
+		"mtime": "2026-12-13T16:26:52.936Z",
 		"size": 2567,
 		"path": "../public/site/site.css"
 	},
-	"/__grok/icon-180.png": {
-		"type": "image/png",
-		"etag": "\"5a6-7ZvydS4eyHLW4OBi2mas9vwblVk\"",
-		"mtime": "2026-12-13T16:09:28.276Z",
-		"size": 1446,
-		"path": "../public/__grok/icon-180.png"
+	"/__grok/install/styles.css": {
+		"type": "text/css; charset=utf-8",
+		"etag": "\"1a3d-VUsWOMAheo1/P30EqU5qaIkyvIQ\"",
+		"mtime": "2026-12-13T16:26:52.932Z",
+		"size": 6717,
+		"path": "../public/__grok/install/styles.css"
 	},
 	"/media/josera/catelux.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"50696-8E2m6oUh/HP90cWCfN6ZqBq9FxQ\"",
-		"mtime": "2026-12-13T16:09:28.296Z",
+		"mtime": "2026-12-13T16:26:52.944Z",
 		"size": 329366,
 		"path": "../public/media/josera/catelux.jpg"
 	},
 	"/media/josera/culinesse.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"4d675-NueJlLSctts0rG5k4h/wrmnfCgU\"",
-		"mtime": "2026-12-13T16:09:28.296Z",
+		"mtime": "2026-12-13T16:26:52.944Z",
 		"size": 317045,
 		"path": "../public/media/josera/culinesse.jpg"
 	},
 	"/media/josera/dailycat.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"4d76c-jkP1rFM5Ju+3+tLqgc9+TOpY6S8\"",
-		"mtime": "2026-12-13T16:09:28.300Z",
+		"mtime": "2026-12-13T16:26:52.944Z",
 		"size": 317292,
 		"path": "../public/media/josera/dailycat.jpg"
 	},
 	"/media/josera/indoor.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"5b935-y2nW0QvVnEb2Fv/3En7kIwRXyVE\"",
-		"mtime": "2026-12-13T16:09:28.296Z",
+		"mtime": "2026-12-13T16:26:53.000Z",
 		"size": 375093,
 		"path": "../public/media/josera/indoor.jpg"
 	},
 	"/media/josera/kitten-grainfree.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"40c37-L4CVy9c5DJZJ60Et77Fme/79DQ4\"",
-		"mtime": "2026-12-13T16:09:28.296Z",
+		"mtime": "2026-12-13T16:26:52.944Z",
 		"size": 265271,
 		"path": "../public/media/josera/kitten-grainfree.jpg"
 	},
 	"/media/josera/kitten.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"392b9-hyJeKC0OGO61czFM6knI6UUGvPU\"",
-		"mtime": "2026-12-13T16:09:28.308Z",
+		"mtime": "2026-12-13T16:26:52.948Z",
 		"size": 234169,
 		"path": "../public/media/josera/kitten.jpg"
 	},
 	"/media/josera/largecat.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"447ed-Xu2yue6xjRLMlFl2fd2YaxS5bos\"",
-		"mtime": "2026-12-13T16:09:28.308Z",
+		"mtime": "2026-12-13T16:26:52.952Z",
 		"size": 280557,
 		"path": "../public/media/josera/largecat.jpg"
 	},
 	"/media/josera/leger.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"4daf3-EJ4pySWeu6APs1DOiKW/l6yLbfI\"",
-		"mtime": "2026-12-13T16:09:28.300Z",
+		"mtime": "2026-12-13T16:26:52.952Z",
 		"size": 318195,
 		"path": "../public/media/josera/leger.jpg"
 	},
 	"/media/josera/marinesse.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"4fbf3-Fbf7v5NCiMUbxGpMG63mNqXjdxw\"",
-		"mtime": "2026-12-13T16:09:28.308Z",
+		"mtime": "2026-12-13T16:26:52.956Z",
 		"size": 326643,
 		"path": "../public/media/josera/marinesse.jpg"
-	},
-	"/media/josera/naturecat.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"49f5e-vR622FoztmbM7nSCj6p9YohZVQ4\"",
-		"mtime": "2026-12-13T16:09:28.300Z",
-		"size": 302942,
-		"path": "../public/media/josera/naturecat.jpg"
 	},
 	"/media/josera/senior-grainfree.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"3ecf0-8DFRe6JYupvzPYmTXYb0jjjpN7A\"",
-		"mtime": "2026-12-13T16:09:28.308Z",
+		"mtime": "2026-12-13T16:26:52.952Z",
 		"size": 257264,
 		"path": "../public/media/josera/senior-grainfree.jpg"
 	},
 	"/media/josera/senior.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"3a492-NZ6H11sX5vitqCIif8tBoLU1F2Q\"",
-		"mtime": "2026-12-13T16:09:28.308Z",
+		"mtime": "2026-12-13T16:26:52.956Z",
 		"size": 238738,
 		"path": "../public/media/josera/senior.jpg"
+	},
+	"/media/josera/naturecat.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"49f5e-vR622FoztmbM7nSCj6p9YohZVQ4\"",
+		"mtime": "2026-12-13T16:26:52.956Z",
+		"size": 302942,
+		"path": "../public/media/josera/naturecat.jpg"
 	},
 	"/media/josera/sensicat.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"4802b-7VRmr3fSfPkJHbl89ok3d90DiDE\"",
-		"mtime": "2026-12-13T16:09:28.308Z",
+		"mtime": "2026-12-13T16:26:52.960Z",
 		"size": 294955,
 		"path": "../public/media/josera/sensicat.jpg"
 	},
 	"/media/josera-dog/daily-duck.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"17e32-8A8rU7+ir9b5pudNUbI8N9hs15Q\"",
-		"mtime": "2026-12-13T16:09:28.296Z",
+		"mtime": "2026-12-13T16:26:52.940Z",
 		"size": 97842,
 		"path": "../public/media/josera-dog/daily-duck.jpg"
 	},
 	"/media/josera-dog/daily-menu-chicken.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"17fac-M/bFvr+7Hxj0PD3HKjEOtmV9b+8\"",
-		"mtime": "2026-12-13T16:09:28.308Z",
+		"mtime": "2026-12-13T16:26:52.960Z",
 		"size": 98220,
 		"path": "../public/media/josera-dog/daily-menu-chicken.jpg"
 	},
 	"/media/josera-dog/daily-menu-salmon.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1843d-AFpsm6tEFWHWgJmSDdWqOo67hfI\"",
-		"mtime": "2026-12-13T16:09:28.308Z",
+		"mtime": "2026-12-13T16:26:52.960Z",
 		"size": 99389,
 		"path": "../public/media/josera-dog/daily-menu-salmon.jpg"
-	},
-	"/media/josera-dog/gastrointestinal-hund.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"14dfc-u6P3BGSbrlEXY2ExPUb3IYOaAJY\"",
-		"mtime": "2026-12-13T16:09:28.308Z",
-		"size": 85500,
-		"path": "../public/media/josera-dog/gastrointestinal-hund.jpg"
 	},
 	"/media/josera-dog/heart-hund.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1469a-aH36JlVI+XWNKAMDQacmc5BXVaA\"",
-		"mtime": "2026-12-13T16:09:28.308Z",
+		"mtime": "2026-12-13T16:26:52.964Z",
 		"size": 83610,
 		"path": "../public/media/josera-dog/heart-hund.jpg"
+	},
+	"/media/josera-dog/gastrointestinal-hund.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"14dfc-u6P3BGSbrlEXY2ExPUb3IYOaAJY\"",
+		"mtime": "2026-12-13T16:26:52.960Z",
+		"size": 85500,
+		"path": "../public/media/josera-dog/gastrointestinal-hund.jpg"
 	},
 	"/media/josera-dog/help-liver-hund.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"d77e-dJvLXlzXchdKSIAu+Pz4ipKO6Ds\"",
-		"mtime": "2026-12-13T16:09:28.308Z",
+		"mtime": "2026-12-13T16:26:52.964Z",
 		"size": 55166,
 		"path": "../public/media/josera-dog/help-liver-hund.jpg"
 	},
 	"/media/josera-dog/josera-active-nature.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"18c15-hfDaNfcScVRjAYP+5yOiMu/KYC8\"",
-		"mtime": "2026-12-13T16:09:28.308Z",
+		"mtime": "2026-12-13T16:26:52.964Z",
 		"size": 101397,
 		"path": "../public/media/josera-dog/josera-active-nature.jpg"
 	},
 	"/media/josera-dog/josera-balance.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"16fdc-nC+ZbOrwmk3uuz3R3exhAT4bZvQ\"",
-		"mtime": "2026-12-13T16:09:28.308Z",
+		"mtime": "2026-12-13T16:26:52.964Z",
 		"size": 94172,
 		"path": "../public/media/josera-dog/josera-balance.jpg"
 	},
 	"/media/josera-dog/josera-ente-kartoffel.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"18546-54GrPIPgVJfOBoeR2xlR7/cXrm4\"",
-		"mtime": "2026-12-13T16:09:28.308Z",
+		"mtime": "2026-12-13T16:26:52.964Z",
 		"size": 99654,
 		"path": "../public/media/josera-dog/josera-ente-kartoffel.jpg"
 	},
 	"/media/josera-dog/josera-festival.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"160da-9rvfPVuqIFOxthBqs06TYGh/FVU\"",
-		"mtime": "2026-12-13T16:09:28.308Z",
+		"mtime": "2026-12-13T16:26:52.964Z",
 		"size": 90330,
 		"path": "../public/media/josera-dog/josera-festival.jpg"
 	},
 	"/media/josera-dog/josera-fiestaplus.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"18047-LYIa90oJAZbmQiu3DuMP+h4wJgs\"",
-		"mtime": "2026-12-13T16:09:28.308Z",
+		"mtime": "2026-12-13T16:26:52.964Z",
 		"size": 98375,
 		"path": "../public/media/josera-dog/josera-fiestaplus.jpg"
 	},
 	"/media/josera-dog/josera-gefluegel-menue.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"18ad8-VCfGJ8C9hFVzkm9u7mI/dEoXXDI\"",
-		"mtime": "2026-12-13T16:09:28.312Z",
+		"mtime": "2026-12-13T16:26:52.968Z",
 		"size": 101080,
 		"path": "../public/media/josera-dog/josera-gefluegel-menue.jpg"
 	},
 	"/media/josera-dog/josera-herring.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1b4e2-5Q07c9XKlouW3Zl0NQPOvz7W/do\"",
-		"mtime": "2026-12-13T16:09:28.312Z",
+		"mtime": "2026-12-13T16:26:52.968Z",
 		"size": 111842,
 		"path": "../public/media/josera-dog/josera-herring.jpg"
-	},
-	"/media/josera-dog/josera-high-protein-sea-fish.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"1a050-Pe3eRuQ9m0f1aMq5QFWw8LjGqHI\"",
-		"mtime": "2026-12-13T16:09:28.312Z",
-		"size": 106576,
-		"path": "../public/media/josera-dog/josera-high-protein-sea-fish.jpg"
 	},
 	"/media/josera-dog/josera-high-protein-chicken.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"19bab-i9XFWDQf4dskDpiWecPoA8jgbs4\"",
-		"mtime": "2026-12-13T16:09:28.312Z",
+		"mtime": "2026-12-13T16:26:52.968Z",
 		"size": 105387,
 		"path": "../public/media/josera-dog/josera-high-protein-chicken.jpg"
+	},
+	"/media/josera-dog/josera-high-protein-sea-fish.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1a050-Pe3eRuQ9m0f1aMq5QFWw8LjGqHI\"",
+		"mtime": "2026-12-13T16:26:52.968Z",
+		"size": 106576,
+		"path": "../public/media/josera-dog/josera-high-protein-sea-fish.jpg"
 	},
 	"/media/josera-dog/josera-hypoallergenic.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"165ae-ZNBVaRqOwEY9VKyK6GZf84ekgVY\"",
-		"mtime": "2026-12-13T16:09:28.312Z",
+		"mtime": "2026-12-13T16:26:52.968Z",
 		"size": 91566,
 		"path": "../public/media/josera-dog/josera-hypoallergenic.jpg"
 	},
 	"/media/josera-dog/josera-junior-duck-potato-relaunch25.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"18a0b-H9s/cHC35rXr7sc8hY/zhRGsTrA\"",
-		"mtime": "2026-12-13T16:09:28.312Z",
+		"mtime": "2026-12-13T16:26:52.968Z",
 		"size": 100875,
 		"path": "../public/media/josera-dog/josera-junior-duck-potato-relaunch25.jpg"
 	},
 	"/media/josera-dog/josera-junior-high-protein-sea-fish.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"18602-DMzCimdzO/WhVeqNsVpoRauFNM0\"",
-		"mtime": "2026-12-13T16:09:28.312Z",
+		"mtime": "2026-12-13T16:26:52.968Z",
 		"size": 99842,
 		"path": "../public/media/josera-dog/josera-junior-high-protein-sea-fish.jpg"
 	},
 	"/media/josera-dog/josera-kids.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"173dc-PD1C0EdKwn8fEx/sBgcCWLyDwAI\"",
-		"mtime": "2026-12-13T16:09:28.312Z",
+		"mtime": "2026-12-13T16:26:52.972Z",
 		"size": 95196,
 		"path": "../public/media/josera-dog/josera-kids.jpg"
 	},
 	"/media/josera-dog/josera-lachs-kartoffel.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"179af-VBIm9a481K2UWBCxybaBHUMkL9c\"",
-		"mtime": "2026-12-13T16:09:28.312Z",
+		"mtime": "2026-12-13T16:26:52.968Z",
 		"size": 96687,
 		"path": "../public/media/josera-dog/josera-lachs-kartoffel.jpg"
 	},
 	"/media/josera-dog/josera-lamm-batate.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"14b04-oc1JkjVCTdFpNjmHwk/EBkLcJ8M\"",
-		"mtime": "2026-12-13T16:09:28.312Z",
+		"mtime": "2026-12-13T16:26:52.968Z",
 		"size": 84740,
 		"path": "../public/media/josera-dog/josera-lamm-batate.jpg"
 	},
 	"/media/josera-dog/josera-lamm-reis.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"166f7-SHWNj9n9NKXYRREbAn4hMgZCD70\"",
-		"mtime": "2026-12-13T16:09:28.312Z",
+		"mtime": "2026-12-13T16:26:52.968Z",
 		"size": 91895,
 		"path": "../public/media/josera-dog/josera-lamm-reis.jpg"
 	},
 	"/media/josera-dog/josera-large-breed.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"18336-OfMLAiTypz7S26Qvpa2H/cJEeUk\"",
-		"mtime": "2026-12-13T16:09:28.312Z",
+		"mtime": "2026-12-13T16:26:52.972Z",
 		"size": 99126,
 		"path": "../public/media/josera-dog/josera-large-breed.jpg"
 	},
 	"/media/josera-dog/josera-light-vital.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"15f4b-q4UFdhsql+Kwzq5SxHk/Xw7q3S8\"",
-		"mtime": "2026-12-13T16:09:28.312Z",
+		"mtime": "2026-12-13T16:26:52.972Z",
 		"size": 89931,
 		"path": "../public/media/josera-dog/josera-light-vital.jpg"
 	},
 	"/media/josera-dog/josera-medi-maxi-duck-sweet-potato.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1c7ba-1DuLr3xsxgv7W6NN6SSeDI6n1oM\"",
-		"mtime": "2026-12-13T16:09:28.312Z",
+		"mtime": "2026-12-13T16:26:52.972Z",
 		"size": 116666,
 		"path": "../public/media/josera-dog/josera-medi-maxi-duck-sweet-potato.jpg"
 	},
 	"/media/josera-dog/josera-medi-maxi-senior-duck-potato.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1e5f4-KSHndmWTEhYDrq0WeoiNynHJ4Js\"",
-		"mtime": "2026-12-13T16:09:28.312Z",
+		"mtime": "2026-12-13T16:26:52.976Z",
 		"size": 124404,
 		"path": "../public/media/josera-dog/josera-medi-maxi-senior-duck-potato.jpg"
 	},
 	"/media/josera-dog/josera-mini-herring.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1a5fc-FbNZgPJiqun/ND1pFY1390j0KHc\"",
-		"mtime": "2026-12-13T16:09:28.312Z",
+		"mtime": "2026-12-13T16:26:52.976Z",
 		"size": 108028,
 		"path": "../public/media/josera-dog/josera-mini-herring.jpg"
 	},
 	"/media/josera-dog/josera-mini-lamb-sweet-potato.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1808b-2wn9o6dtdAwCwLHai2r79qj2sJs\"",
-		"mtime": "2026-12-13T16:09:28.312Z",
+		"mtime": "2026-12-13T16:26:52.976Z",
 		"size": 98443,
 		"path": "../public/media/josera-dog/josera-mini-lamb-sweet-potato.jpg"
 	},
 	"/media/josera-dog/josera-mini-senior-chicken-rice.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"166b5-yAMztD0RjUwkUfkjDmzE0s4ECEg\"",
-		"mtime": "2026-12-13T16:09:28.312Z",
+		"mtime": "2026-12-13T16:26:52.972Z",
 		"size": 91829,
 		"path": "../public/media/josera-dog/josera-mini-senior-chicken-rice.jpg"
 	},
 	"/media/josera-dog/josera-mini-senior.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"15841-ZHBCokPUdCUaAed5kua5PzMLXwc\"",
-		"mtime": "2026-12-13T16:09:28.312Z",
+		"mtime": "2026-12-13T16:26:52.976Z",
 		"size": 88129,
 		"path": "../public/media/josera-dog/josera-mini-senior.jpg"
 	},
 	"/media/josera-dog/josera-minideluxe.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1687c-bOljXWsgeBr10Ffrj5fmn0JpPyg\"",
-		"mtime": "2026-12-13T16:09:28.312Z",
+		"mtime": "2026-12-13T16:26:52.976Z",
 		"size": 92284,
 		"path": "../public/media/josera-dog/josera-minideluxe.jpg"
 	},
 	"/media/josera-dog/josera-minijunior.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"16d11-YCkxnJoIie+mLPWlmUGwx6ZZ0Ns\"",
-		"mtime": "2026-12-13T16:09:28.312Z",
+		"mtime": "2026-12-13T16:26:52.976Z",
 		"size": 93457,
 		"path": "../public/media/josera-dog/josera-minijunior.jpg"
 	},
 	"/media/josera-dog/josera-miniwell.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"169ae-bxYLdRyXtx3tolYbLTL9Yxdv+A4\"",
-		"mtime": "2026-12-13T16:09:28.312Z",
+		"mtime": "2026-12-13T16:26:52.976Z",
 		"size": 92590,
 		"path": "../public/media/josera-dog/josera-miniwell.jpg"
 	},
 	"/media/josera-dog/josera-mother-puppy-salmon-rice.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"195fc-ZSXXiDK9TUWAvy4QWU2/sxxobdU\"",
-		"mtime": "2026-12-13T16:09:28.312Z",
+		"mtime": "2026-12-13T16:26:52.980Z",
 		"size": 103932,
 		"path": "../public/media/josera-dog/josera-mother-puppy-salmon-rice.jpg"
 	},
 	"/media/josera-dog/josera-nature-energetic.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1898f-//wYbq3Npl3MgfzKgDexCZjGtnA\"",
-		"mtime": "2026-12-13T16:09:28.316Z",
+		"mtime": "2026-12-13T16:26:52.976Z",
 		"size": 100751,
 		"path": "../public/media/josera-dog/josera-nature-energetic.jpg"
 	},
 	"/media/josera-dog/josera-optiness.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"17083-dOEElh8Lxk4PotApIKqboqsp1g0\"",
-		"mtime": "2026-12-13T16:09:28.316Z",
+		"mtime": "2026-12-13T16:26:52.980Z",
 		"size": 94339,
 		"path": "../public/media/josera-dog/josera-optiness.jpg"
 	},
 	"/media/josera-dog/josera-seniorplus.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"18c93-3GTZlccYxoazEbbi7VIRg7eMIxI\"",
-		"mtime": "2026-12-13T16:09:28.316Z",
+		"mtime": "2026-12-13T16:26:52.980Z",
 		"size": 101523,
 		"path": "../public/media/josera-dog/josera-seniorplus.jpg"
 	},
 	"/media/josera-dog/josera-sensiadult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"16300-I+qQbpsietUvOjRD3HBQ5qh3A1E\"",
-		"mtime": "2026-12-13T16:09:28.316Z",
+		"mtime": "2026-12-13T16:26:52.980Z",
 		"size": 90880,
 		"path": "../public/media/josera-dog/josera-sensiadult.jpg"
 	},
 	"/media/josera-dog/josera-sensijunior.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"195a2-2hMVswgTlF8Bb1PxlD/dbfdPR60\"",
-		"mtime": "2026-12-13T16:09:28.316Z",
+		"mtime": "2026-12-13T16:26:52.980Z",
 		"size": 103842,
 		"path": "../public/media/josera-dog/josera-sensijunior.jpg"
 	},
 	"/media/josera-dog/josera-sensiplus.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1768f-BIGNlg9kMY2cUM9qXOz+zMLSfME\"",
-		"mtime": "2026-12-13T16:09:28.316Z",
+		"mtime": "2026-12-13T16:26:52.980Z",
 		"size": 95887,
 		"path": "../public/media/josera-dog/josera-sensiplus.jpg"
 	},
 	"/media/josera-dog/josera-vegetarian.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1c1c2-K12tr+XDBVURkd7MQWv8BRR9AH0\"",
-		"mtime": "2026-12-13T16:09:28.316Z",
+		"mtime": "2026-12-13T16:26:52.980Z",
 		"size": 115138,
 		"path": "../public/media/josera-dog/josera-vegetarian.jpg"
 	},
 	"/media/josera-dog/josera-youngstar.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1806a-JVYGd1Wnc/F+GjF2cMFs4uJQYzc\"",
-		"mtime": "2026-12-13T16:09:28.316Z",
+		"mtime": "2026-12-13T16:26:52.984Z",
 		"size": 98410,
 		"path": "../public/media/josera-dog/josera-youngstar.jpg"
 	},
 	"/media/josera-dog/mini-duck-potato.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"18769-hw/Ihw0GkHD/GYx5P49QvcNGhFo\"",
-		"mtime": "2026-12-13T16:09:28.316Z",
+		"mtime": "2026-12-13T16:26:52.984Z",
 		"size": 100201,
 		"path": "../public/media/josera-dog/mini-duck-potato.jpg"
 	},
 	"/media/josera-dog/mini-salmon-chicken.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"17742-hZhnKEoOz2v/4M36mQmYaTJkusg\"",
-		"mtime": "2026-12-13T16:09:28.316Z",
+		"mtime": "2026-12-13T16:26:52.984Z",
 		"size": 96066,
 		"path": "../public/media/josera-dog/mini-salmon-chicken.jpg"
 	},
 	"/media/josera-dog/renal-hund.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"145bb-y9I7ZyFgkZ2XlasfowZJjqTM9yE\"",
-		"mtime": "2026-12-13T16:09:28.316Z",
+		"mtime": "2026-12-13T16:26:52.984Z",
 		"size": 83387,
 		"path": "../public/media/josera-dog/renal-hund.jpg"
 	},
 	"/media/josera-dog/weight-diabetic-hund.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1429c-UxtnzjJoRQjUQ/zLDGpAzuQSgjE\"",
-		"mtime": "2026-12-13T16:09:28.316Z",
+		"mtime": "2026-12-13T16:26:52.984Z",
 		"size": 82588,
 		"path": "../public/media/josera-dog/weight-diabetic-hund.jpg"
 	},
 	"/media/josera-extra/gastro-cat-dry.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"136aa-n2bMEwdLyEL2dZXH6+852OphJw0\"",
-		"mtime": "2026-12-13T16:09:28.296Z",
+		"mtime": "2026-12-13T16:26:52.984Z",
 		"size": 79530,
 		"path": "../public/media/josera-extra/gastro-cat-dry.jpg"
 	},
 	"/media/josera-extra/hypoallergenic-cat-dry.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"18eb5-WToD5Vvn3b0g0uJjYBuN0jj/5ks\"",
-		"mtime": "2026-12-13T16:09:28.316Z",
+		"mtime": "2026-12-13T16:26:52.940Z",
 		"size": 102069,
 		"path": "../public/media/josera-extra/hypoallergenic-cat-dry.jpg"
 	},
 	"/media/josera-extra/hypoallergenic-dog-dry.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"14f96-BaelNMTZIk6k/kTgvudX2A+Xd08\"",
-		"mtime": "2026-12-13T16:09:28.316Z",
+		"mtime": "2026-12-13T16:26:52.984Z",
 		"size": 85910,
 		"path": "../public/media/josera-extra/hypoallergenic-dog-dry.jpg"
 	},
 	"/media/josera-extra/josidog-active.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1b351-oB02un0La4zWc+AAlhUxE0ThNiU\"",
-		"mtime": "2026-12-13T16:09:28.316Z",
+		"mtime": "2026-12-13T16:26:52.988Z",
 		"size": 111441,
 		"path": "../public/media/josera-extra/josidog-active.jpg"
 	},
 	"/media/josera-extra/josidog-adult-sensitive.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1c493-25s1+5+BqbZKbdoFIOt0RiIpNsI\"",
-		"mtime": "2026-12-13T16:09:28.320Z",
+		"mtime": "2026-12-13T16:26:53.104Z",
 		"size": 115859,
 		"path": "../public/media/josera-extra/josidog-adult-sensitive.jpg"
 	},
 	"/media/josera-extra/josidog-agilo-sport.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1b86d-vblbZCvHi3Jl/L4gFk9CKJZBeE0\"",
-		"mtime": "2026-12-13T16:09:28.320Z",
+		"mtime": "2026-12-13T16:26:52.988Z",
 		"size": 112749,
 		"path": "../public/media/josera-extra/josidog-agilo-sport.jpg"
 	},
 	"/media/josera-extra/josidog-economy.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"18938-5l+VxXq5+ACCu1q+OsWv9Ss4eCw\"",
-		"mtime": "2026-12-13T16:09:28.320Z",
+		"mtime": "2026-12-13T16:26:52.988Z",
 		"size": 100664,
 		"path": "../public/media/josera-extra/josidog-economy.jpg"
 	},
 	"/media/josera-extra/josidog-family.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1746a-UVaN+bSRvqsN/ee5+ok6bzTPL1s\"",
-		"mtime": "2026-12-13T16:09:28.320Z",
+		"mtime": "2026-12-13T16:26:52.988Z",
 		"size": 95338,
 		"path": "../public/media/josera-extra/josidog-family.jpg"
 	},
 	"/media/josera-extra/josidog-junior-sensitive.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1af38-ri2DDbvp56/f7GthuBuY0CfL5m8\"",
-		"mtime": "2026-12-13T16:09:28.320Z",
+		"mtime": "2026-12-13T16:26:52.988Z",
 		"size": 110392,
 		"path": "../public/media/josera-extra/josidog-junior-sensitive.jpg"
 	},
 	"/media/josera-extra/josidog-junior.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"17bb6-l+yNqZyk2scq5ajJBbrLg67Y4NI\"",
-		"mtime": "2026-12-13T16:09:28.320Z",
+		"mtime": "2026-12-13T16:26:52.988Z",
 		"size": 97206,
 		"path": "../public/media/josera-extra/josidog-junior.jpg"
 	},
 	"/media/josera-extra/josidog-lamb-basic.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1a4fe-rTCmUJZOLmdHVYI5jkk7gilGbMQ\"",
-		"mtime": "2026-12-13T16:09:28.320Z",
+		"mtime": "2026-12-13T16:26:52.992Z",
 		"size": 107774,
 		"path": "../public/media/josera-extra/josidog-lamb-basic.jpg"
 	},
 	"/media/josera-extra/josidog-master-mix.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"18ae0-hS9mi3YzVQ3vlWZRYFUcvPdf22g\"",
-		"mtime": "2026-12-13T16:09:28.320Z",
+		"mtime": "2026-12-13T16:26:52.992Z",
 		"size": 101088,
 		"path": "../public/media/josera-extra/josidog-master-mix.jpg"
 	},
 	"/media/josera-extra/josidog-mini.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1da7b-HZm6KigVppy3lXV1m7TmxaejD0U\"",
-		"mtime": "2026-12-13T16:09:28.324Z",
+		"mtime": "2026-12-13T16:26:52.992Z",
 		"size": 121467,
 		"path": "../public/media/josera-extra/josidog-mini.jpg"
 	},
 	"/media/josera-extra/josidog-regular.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1aa6a-32YF3ylJF/T+2vFMcU6WLjY8dIE\"",
-		"mtime": "2026-12-13T16:09:28.324Z",
+		"mtime": "2026-12-13T16:26:52.992Z",
 		"size": 109162,
 		"path": "../public/media/josera-extra/josidog-regular.jpg"
 	},
 	"/media/josera-extra/josidog-senior-light.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1a7d1-mDYfUsqyTr9oXgiEjrcFdFVO0RY\"",
-		"mtime": "2026-12-13T16:09:28.324Z",
+		"mtime": "2026-12-13T16:26:52.992Z",
 		"size": 108497,
 		"path": "../public/media/josera-extra/josidog-senior-light.jpg"
-	},
-	"/media/josera-extra/medimaxi-chicken-rice.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"1e7c8-0MQFUk+h5afhcdJuwnkbV5WVNoE\"",
-		"mtime": "2026-12-13T16:09:28.324Z",
-		"size": 124872,
-		"path": "../public/media/josera-extra/medimaxi-chicken-rice.jpg"
 	},
 	"/media/josera-extra/medimaxi-chicken-sweet-potato.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1f05f-DAF9aYlQZ+AvR4suSnC7ze9SUnU\"",
-		"mtime": "2026-12-13T16:09:28.324Z",
+		"mtime": "2026-12-13T16:26:52.992Z",
 		"size": 127071,
 		"path": "../public/media/josera-extra/medimaxi-chicken-sweet-potato.jpg"
 	},
 	"/media/josera-extra/mini-chicken-rice.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1d7ae-aLfiLFR/i8naLdag0HNb9EGrvuE\"",
-		"mtime": "2026-12-13T16:09:28.328Z",
+		"mtime": "2026-12-13T16:26:52.996Z",
 		"size": 120750,
 		"path": "../public/media/josera-extra/mini-chicken-rice.jpg"
 	},
 	"/media/josera-extra/mini-junior-duck-salmon.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1cda6-dUkAQiADjpN+Cu+HEUSRXSMLAyQ\"",
-		"mtime": "2026-12-13T16:09:28.328Z",
+		"mtime": "2026-12-13T16:26:52.996Z",
 		"size": 118182,
 		"path": "../public/media/josera-extra/mini-junior-duck-salmon.jpg"
 	},
 	"/media/josera-extra/mini-senior-salmon.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1a048-oIn587VWsLG78WVEj/3+nQxgE8Q\"",
-		"mtime": "2026-12-13T16:09:28.328Z",
+		"mtime": "2026-12-13T16:26:52.996Z",
 		"size": 106568,
 		"path": "../public/media/josera-extra/mini-senior-salmon.jpg"
+	},
+	"/media/josera-extra/medimaxi-chicken-rice.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1e7c8-0MQFUk+h5afhcdJuwnkbV5WVNoE\"",
+		"mtime": "2026-12-13T16:26:52.992Z",
+		"size": 124872,
+		"path": "../public/media/josera-extra/medimaxi-chicken-rice.jpg"
 	},
 	"/media/josera-extra/renal-cat-dry.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"17e01-EWjHcQQWG42n1hNEz/HMsxk0LGs\"",
-		"mtime": "2026-12-13T16:09:28.328Z",
+		"mtime": "2026-12-13T16:26:52.996Z",
 		"size": 97793,
 		"path": "../public/media/josera-extra/renal-cat-dry.jpg"
 	},
 	"/media/josera-extra/senior-salmon-rice.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"207ff-mC/ZantngsSXC+859gznvpT7odw\"",
-		"mtime": "2026-12-13T16:09:28.332Z",
+		"mtime": "2026-12-13T16:26:52.996Z",
 		"size": 133119,
 		"path": "../public/media/josera-extra/senior-salmon-rice.jpg"
-	},
-	"/media/josera-extra/urinary-cat-dry.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"17f72-yOfafAqmdOuVsQOarIEFhPFhogo\"",
-		"mtime": "2026-12-13T16:09:28.332Z",
-		"size": 98162,
-		"path": "../public/media/josera-extra/urinary-cat-dry.jpg"
 	},
 	"/media/josera-extra/weight-diabetic-cat-dry.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"127eb-NyvxX4FnD0RxekrvYCTEWDJrXoE\"",
-		"mtime": "2026-12-13T16:09:28.332Z",
+		"mtime": "2026-12-13T16:26:52.996Z",
 		"size": 75755,
 		"path": "../public/media/josera-extra/weight-diabetic-cat-dry.jpg"
 	},
 	"/media/royal/cat-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1375f-Dt0ab35004Fua2Nu+3u8zYLi4j8\"",
-		"mtime": "2026-12-13T16:09:28.296Z",
+		"mtime": "2026-12-13T16:26:52.940Z",
 		"size": 79711,
 		"path": "../public/media/royal/cat-adult.jpg"
+	},
+	"/media/josera-extra/urinary-cat-dry.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"17f72-yOfafAqmdOuVsQOarIEFhPFhogo\"",
+		"mtime": "2026-12-13T16:26:53.000Z",
+		"size": 98162,
+		"path": "../public/media/josera-extra/urinary-cat-dry.jpg"
 	},
 	"/media/royal/cat-ageing-11-2b-sterilised.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1437c-lx5KebiRTu+5va5OZorQfxYxItQ\"",
-		"mtime": "2026-12-13T16:09:28.332Z",
+		"mtime": "2026-12-13T16:26:53.000Z",
 		"size": 82812,
 		"path": "../public/media/royal/cat-ageing-11-2b-sterilised.jpg"
 	},
 	"/media/royal/cat-ageing-11-2b.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"13eb3-befS3qmbS6Zu1yrb7dPFPLF/feE\"",
-		"mtime": "2026-12-13T16:09:28.332Z",
+		"mtime": "2026-12-13T16:26:53.000Z",
 		"size": 81587,
 		"path": "../public/media/royal/cat-ageing-11-2b.jpg"
 	},
 	"/media/royal/cat-ageing-15-2b.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"14914-q5wbKfdkwRmWqRTzEBjMrRNtb+s\"",
-		"mtime": "2026-12-13T16:09:28.336Z",
+		"mtime": "2026-12-13T16:26:53.000Z",
 		"size": 84244,
 		"path": "../public/media/royal/cat-ageing-15-2b.jpg"
 	},
 	"/media/royal/cat-anallergenic.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"14b06-avCMpy5ERobp1OgmzP72jwnutA8\"",
-		"mtime": "2026-12-13T16:09:28.332Z",
+		"mtime": "2026-12-13T16:26:53.000Z",
 		"size": 84742,
 		"path": "../public/media/royal/cat-anallergenic.jpg"
-	},
-	"/media/royal/cat-appetite-control-care.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"1e14a-DvcjZU1Ky34Aur/sI4Li4g4XU8c\"",
-		"mtime": "2026-12-13T16:09:28.336Z",
-		"size": 123210,
-		"path": "../public/media/royal/cat-appetite-control-care.jpg"
 	},
 	"/media/royal/cat-bengal-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1a691-BcHiVgh8lAOA0dYCyfnRGEAnbMU\"",
-		"mtime": "2026-12-13T16:09:28.336Z",
+		"mtime": "2026-12-13T16:26:53.004Z",
 		"size": 108177,
 		"path": "../public/media/royal/cat-bengal-adult.jpg"
-	},
-	"/media/royal/cat-british-shorthair-adult.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"194ec-WoSYwMIY4+ElSUSXvVE/P1eph00\"",
-		"mtime": "2026-12-13T16:09:28.336Z",
-		"size": 103660,
-		"path": "../public/media/royal/cat-british-shorthair-adult.jpg"
-	},
-	"/media/royal/cat-british-shorthair-kitten.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"18eb5-F4ikyqfurXX+ggMtjdhBYbFlu+w\"",
-		"mtime": "2026-12-13T16:09:28.336Z",
-		"size": 102069,
-		"path": "../public/media/royal/cat-british-shorthair-kitten.jpg"
 	},
 	"/media/royal/cat-calm.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"13720-ULxf90dYMBG4iVN3jjem35DO1/g\"",
-		"mtime": "2026-12-13T16:09:28.336Z",
+		"mtime": "2026-12-13T16:26:53.004Z",
 		"size": 79648,
 		"path": "../public/media/royal/cat-calm.jpg"
 	},
 	"/media/royal/cat-cardiac.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1507d-2GzZokDavWEfdRLIWoGBJ59bhDg\"",
-		"mtime": "2026-12-13T16:09:28.336Z",
+		"mtime": "2026-12-13T16:26:53.004Z",
 		"size": 86141,
 		"path": "../public/media/royal/cat-cardiac.jpg"
 	},
-	"/media/royal/cat-cat-skin-26-coat-1323.jpg": {
+	"/media/royal/cat-british-shorthair-adult.jpg": {
 		"type": "image/jpeg",
-		"etag": "\"148fa-PJkIt5vdMK3hoBnsB2oRK1mWIus\"",
-		"mtime": "2026-12-13T16:09:28.336Z",
-		"size": 84218,
-		"path": "../public/media/royal/cat-cat-skin-26-coat-1323.jpg"
+		"etag": "\"194ec-WoSYwMIY4+ElSUSXvVE/P1eph00\"",
+		"mtime": "2026-12-13T16:26:53.004Z",
+		"size": 103660,
+		"path": "../public/media/royal/cat-british-shorthair-adult.jpg"
+	},
+	"/media/royal/cat-appetite-control-care.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1e14a-DvcjZU1Ky34Aur/sI4Li4g4XU8c\"",
+		"mtime": "2026-12-13T16:26:53.004Z",
+		"size": 123210,
+		"path": "../public/media/royal/cat-appetite-control-care.jpg"
+	},
+	"/media/royal/cat-british-shorthair-kitten.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"18eb5-F4ikyqfurXX+ggMtjdhBYbFlu+w\"",
+		"mtime": "2026-12-13T16:26:53.004Z",
+		"size": 102069,
+		"path": "../public/media/royal/cat-british-shorthair-kitten.jpg"
+	},
+	"/media/royal/cat-diabetic.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"166cc-aAlQ/Buq+ZyK80I+uJQHB9J7dmc\"",
+		"mtime": "2026-12-13T16:26:53.008Z",
+		"size": 91852,
+		"path": "../public/media/royal/cat-diabetic.jpg"
 	},
 	"/media/royal/cat-dental-care.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1bbbb-IorhTGx4IlggItHWQrs2JvCKTAo\"",
-		"mtime": "2026-12-13T16:09:28.336Z",
+		"mtime": "2026-12-13T16:26:53.008Z",
 		"size": 113595,
 		"path": "../public/media/royal/cat-dental-care.jpg"
 	},
 	"/media/royal/cat-dental.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"14c43-c2CMydkPK0ZXoeNnQGYPEA6gyUg\"",
-		"mtime": "2026-12-13T16:09:28.336Z",
+		"mtime": "2026-12-13T16:26:53.008Z",
 		"size": 85059,
 		"path": "../public/media/royal/cat-dental.jpg"
-	},
-	"/media/royal/cat-diabetic.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"166cc-aAlQ/Buq+ZyK80I+uJQHB9J7dmc\"",
-		"mtime": "2026-12-13T16:09:28.336Z",
-		"size": 91852,
-		"path": "../public/media/royal/cat-diabetic.jpg"
-	},
-	"/media/royal/cat-digestive-care.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"1c837-qngNmfRZk59xp9HMbFwjPhezMhw\"",
-		"mtime": "2026-12-13T16:09:28.340Z",
-		"size": 116791,
-		"path": "../public/media/royal/cat-digestive-care.jpg"
 	},
 	"/media/royal/cat-early-renal.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"14b9b-rcYLHfKZKG/xgZ230fZPGA3jKO0\"",
-		"mtime": "2026-12-13T16:09:28.340Z",
+		"mtime": "2026-12-13T16:26:53.008Z",
 		"size": 84891,
 		"path": "../public/media/royal/cat-early-renal.jpg"
+	},
+	"/media/royal/cat-cat-skin-26-coat-1323.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"148fa-PJkIt5vdMK3hoBnsB2oRK1mWIus\"",
+		"mtime": "2026-12-13T16:26:53.008Z",
+		"size": 84218,
+		"path": "../public/media/royal/cat-cat-skin-26-coat-1323.jpg"
+	},
+	"/media/royal/cat-digestive-care.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1c837-qngNmfRZk59xp9HMbFwjPhezMhw\"",
+		"mtime": "2026-12-13T16:26:53.008Z",
+		"size": 116791,
+		"path": "../public/media/royal/cat-digestive-care.jpg"
 	},
 	"/media/royal/cat-fit-32.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"19228-aeeBBJjPpCLhQ6GptkHa4aexE54\"",
-		"mtime": "2026-12-13T16:09:28.340Z",
+		"mtime": "2026-12-13T16:26:53.012Z",
 		"size": 102952,
 		"path": "../public/media/royal/cat-fit-32.jpg"
-	},
-	"/media/royal/cat-fussy.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"18cbf-ncrUbA5Y0tRI7coJzWFxIG0d8vY\"",
-		"mtime": "2026-12-13T16:09:28.340Z",
-		"size": 101567,
-		"path": "../public/media/royal/cat-fussy.jpg"
 	},
 	"/media/royal/cat-gastrointestinal-fibre-response.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"14e01-6IvsQIZPCZKv/HvvwhmhL4j+oYU\"",
-		"mtime": "2026-12-13T16:09:28.340Z",
+		"mtime": "2026-12-13T16:26:53.012Z",
 		"size": 85505,
 		"path": "../public/media/royal/cat-gastrointestinal-fibre-response.jpg"
+	},
+	"/media/royal/cat-fussy.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"18cbf-ncrUbA5Y0tRI7coJzWFxIG0d8vY\"",
+		"mtime": "2026-12-13T16:26:53.008Z",
+		"size": 101567,
+		"path": "../public/media/royal/cat-fussy.jpg"
 	},
 	"/media/royal/cat-hair-26skin-care.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1771c-YFxzXFu7ixcVF1Azd4L4ixUiP/U\"",
-		"mtime": "2026-12-13T16:09:28.340Z",
+		"mtime": "2026-12-13T16:26:53.012Z",
 		"size": 96028,
 		"path": "../public/media/royal/cat-hair-26skin-care.jpg"
-	},
-	"/media/royal/cat-hairball-care.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"1cc62-HRTO6oxuWvrK8id3Y6+i80qe/jc\"",
-		"mtime": "2026-12-13T16:09:28.340Z",
-		"size": 117858,
-		"path": "../public/media/royal/cat-hairball-care.jpg"
 	},
 	"/media/royal/cat-hepatic.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"147be-zaTyK65ejkPY2WeKZvWhko8O/X0\"",
-		"mtime": "2026-12-13T16:09:28.340Z",
+		"mtime": "2026-12-13T16:26:53.012Z",
 		"size": 83902,
 		"path": "../public/media/royal/cat-hepatic.jpg"
+	},
+	"/media/royal/cat-hairball-care.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1cc62-HRTO6oxuWvrK8id3Y6+i80qe/jc\"",
+		"mtime": "2026-12-13T16:26:53.012Z",
+		"size": 117858,
+		"path": "../public/media/royal/cat-hairball-care.jpg"
 	},
 	"/media/royal/cat-hypoallergenic.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"14ff3-5NW2uASMmUfIi3u7xea1G9c7vk4\"",
-		"mtime": "2026-12-13T16:09:28.340Z",
+		"mtime": "2026-12-13T16:26:53.012Z",
 		"size": 86003,
 		"path": "../public/media/royal/cat-hypoallergenic.jpg"
 	},
 	"/media/royal/cat-indoor-27.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1a630-hR4MKiBfv811c45AUg2JKn8Hq9E\"",
-		"mtime": "2026-12-13T16:09:28.340Z",
+		"mtime": "2026-12-13T16:26:53.012Z",
 		"size": 108080,
 		"path": "../public/media/royal/cat-indoor-27.jpg"
 	},
 	"/media/royal/cat-indoor-7-2b.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1a0bc-I1rp5qdGoD4+cHEfHmYzb7HGi5w\"",
-		"mtime": "2026-12-13T16:09:28.340Z",
+		"mtime": "2026-12-13T16:26:53.012Z",
 		"size": 106684,
 		"path": "../public/media/royal/cat-indoor-7-2b.jpg"
 	},
 	"/media/royal/cat-indoor-appetite-control.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1acf4-spDPgWMc0ODnha7wNVWF4sGh5rk\"",
-		"mtime": "2026-12-13T16:09:28.340Z",
+		"mtime": "2026-12-13T16:26:53.012Z",
 		"size": 109812,
 		"path": "../public/media/royal/cat-indoor-appetite-control.jpg"
 	},
 	"/media/royal/cat-indoor-long-hair.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"16f1d-3u54q2nlWkGAWqvvYEYuEiSojI4\"",
-		"mtime": "2026-12-13T16:09:28.340Z",
+		"mtime": "2026-12-13T16:26:53.016Z",
 		"size": 93981,
 		"path": "../public/media/royal/cat-indoor-long-hair.jpg"
 	},
 	"/media/royal/cat-kitten-sterilised.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"19a01-Hpvf/5bPNuyAzb/4LTOamZBZ9kY\"",
-		"mtime": "2026-12-13T16:09:28.340Z",
+		"mtime": "2026-12-13T16:26:53.016Z",
 		"size": 104961,
 		"path": "../public/media/royal/cat-kitten-sterilised.jpg"
-	},
-	"/media/royal/cat-kitten.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"185d1-oRUYkAIbAyIijr3JCDCtjXwaq4U\"",
-		"mtime": "2026-12-13T16:09:28.340Z",
-		"size": 99793,
-		"path": "../public/media/royal/cat-kitten.jpg"
 	},
 	"/media/royal/cat-light-weight-care.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1281f-gUZgvNJ12f1OPohbqs/25wxFyaI\"",
-		"mtime": "2026-12-13T16:09:28.340Z",
+		"mtime": "2026-12-13T16:26:53.016Z",
 		"size": 75807,
 		"path": "../public/media/royal/cat-light-weight-care.jpg"
+	},
+	"/media/royal/cat-kitten.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"185d1-oRUYkAIbAyIijr3JCDCtjXwaq4U\"",
+		"mtime": "2026-12-13T16:26:53.016Z",
+		"size": 99793,
+		"path": "../public/media/royal/cat-kitten.jpg"
 	},
 	"/media/royal/cat-maine-coon-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1ac36-o+DuutkLnoxm4svFDq8wNEy0FNg\"",
-		"mtime": "2026-12-13T16:09:28.340Z",
+		"mtime": "2026-12-13T16:26:53.016Z",
 		"size": 109622,
 		"path": "../public/media/royal/cat-maine-coon-adult.jpg"
-	},
-	"/media/royal/cat-maine-coon-kitten.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"18f3a-Xu8MqFWanVk/o5Pv2bcpZyhxfZA\"",
-		"mtime": "2026-12-13T16:09:28.344Z",
-		"size": 102202,
-		"path": "../public/media/royal/cat-maine-coon-kitten.jpg"
 	},
 	"/media/royal/cat-mature-consult-balance.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"14728-3xI34CKNDHVghm4RLCcmbdJWMS0\"",
-		"mtime": "2026-12-13T16:09:28.340Z",
+		"mtime": "2026-12-13T16:26:53.016Z",
 		"size": 83752,
 		"path": "../public/media/royal/cat-mature-consult-balance.jpg"
+	},
+	"/media/royal/cat-maine-coon-kitten.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"18f3a-Xu8MqFWanVk/o5Pv2bcpZyhxfZA\"",
+		"mtime": "2026-12-13T16:26:53.016Z",
+		"size": 102202,
+		"path": "../public/media/royal/cat-maine-coon-kitten.jpg"
 	},
 	"/media/royal/cat-mature-consult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1470a-znqaVXh+B1Ef5kaaGgtHDCvYbdQ\"",
-		"mtime": "2026-12-13T16:09:28.344Z",
+		"mtime": "2026-12-13T16:26:53.020Z",
 		"size": 83722,
 		"path": "../public/media/royal/cat-mature-consult.jpg"
 	},
 	"/media/royal/cat-mobility.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"148ee-Yq7ZObJeZtxlzOo5ENaq3WzSY08\"",
-		"mtime": "2026-12-13T16:09:28.344Z",
+		"mtime": "2026-12-13T16:26:53.020Z",
 		"size": 84206,
 		"path": "../public/media/royal/cat-mobility.jpg"
 	},
 	"/media/royal/cat-mother-26-babycat.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"18cf6-9a07fQYxp2/uYH7b8vQguvPlzVk\"",
-		"mtime": "2026-12-13T16:09:28.344Z",
+		"mtime": "2026-12-13T16:26:53.020Z",
 		"size": 101622,
 		"path": "../public/media/royal/cat-mother-26-babycat.jpg"
 	},
 	"/media/royal/cat-multifunction-therapeutic-diet-so-afr-feline.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"11070-cMyoXdUbOnK/2XT0Vds+heDoXcs\"",
-		"mtime": "2026-12-13T16:09:28.344Z",
+		"mtime": "2026-12-13T16:26:53.020Z",
 		"size": 69744,
 		"path": "../public/media/royal/cat-multifunction-therapeutic-diet-so-afr-feline.jpg"
 	},
 	"/media/royal/cat-neutered-satiety-balance.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"14c17-doOJ0uls/pKtPNboTaq1Hs/WspQ\"",
-		"mtime": "2026-12-13T16:09:28.344Z",
+		"mtime": "2026-12-13T16:26:53.020Z",
 		"size": 85015,
 		"path": "../public/media/royal/cat-neutered-satiety-balance.jpg"
 	},
 	"/media/royal/cat-norwegian-forest-cat-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"19a4e-uDru67Eb/tWSYlmZ88GXa/TQinw\"",
-		"mtime": "2026-12-13T16:09:28.344Z",
+		"mtime": "2026-12-13T16:26:53.020Z",
 		"size": 105038,
 		"path": "../public/media/royal/cat-norwegian-forest-cat-adult.jpg"
 	},
 	"/media/royal/cat-outdoor-7-2b.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"17c73-9jXSdXNtV+hN1PBdFFk4uaFUbtQ\"",
-		"mtime": "2026-12-13T16:09:28.344Z",
+		"mtime": "2026-12-13T16:26:53.020Z",
 		"size": 97395,
 		"path": "../public/media/royal/cat-outdoor-7-2b.jpg"
 	},
 	"/media/royal/cat-outdoor.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"165c7-cjuldb4eEGMS4zcGkD59D06r4Kk\"",
-		"mtime": "2026-12-13T16:09:28.344Z",
+		"mtime": "2026-12-13T16:26:53.020Z",
 		"size": 91591,
 		"path": "../public/media/royal/cat-outdoor.jpg"
 	},
 	"/media/royal/cat-persian-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"194e9-PFM8jdtLJa8grw3NHZAxMERmasg\"",
-		"mtime": "2026-12-13T16:09:28.344Z",
+		"mtime": "2026-12-13T16:26:53.020Z",
 		"size": 103657,
 		"path": "../public/media/royal/cat-persian-adult.jpg"
 	},
 	"/media/royal/cat-persian-kitten.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"18dfe-/4zHpwb5XkARwkNcHTJlLoIajWE\"",
-		"mtime": "2026-12-13T16:09:28.344Z",
+		"mtime": "2026-12-13T16:26:53.024Z",
 		"size": 101886,
 		"path": "../public/media/royal/cat-persian-kitten.jpg"
 	},
 	"/media/royal/cat-ragdoll-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"189e7-weTNQBYYcs1D/tqZxiKraPta64U\"",
-		"mtime": "2026-12-13T16:09:28.344Z",
+		"mtime": "2026-12-13T16:26:53.024Z",
 		"size": 100839,
 		"path": "../public/media/royal/cat-ragdoll-adult.jpg"
 	},
 	"/media/royal/cat-renal-2b-hyppoallergenic.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"168a6-KnGf0tyHNwCDvRw7PFRRmuvwMw0\"",
-		"mtime": "2026-12-13T16:09:28.344Z",
+		"mtime": "2026-12-13T16:26:53.024Z",
 		"size": 92326,
 		"path": "../public/media/royal/cat-renal-2b-hyppoallergenic.jpg"
-	},
-	"/media/royal/cat-renal-2b-mobility.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"158d3-Wnxm0vWHuTEIwlxGyTMQX9hz1fU\"",
-		"mtime": "2026-12-13T16:09:28.344Z",
-		"size": 88275,
-		"path": "../public/media/royal/cat-renal-2b-mobility.jpg"
 	},
 	"/media/royal/cat-renal-select.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"14b25-/nIfJdF8FV5AUn/yZQ0n3jOBUJE\"",
-		"mtime": "2026-12-13T16:09:28.344Z",
+		"mtime": "2026-12-13T16:26:53.024Z",
 		"size": 84773,
 		"path": "../public/media/royal/cat-renal-select.jpg"
+	},
+	"/media/royal/cat-renal-2b-mobility.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"158d3-Wnxm0vWHuTEIwlxGyTMQX9hz1fU\"",
+		"mtime": "2026-12-13T16:26:53.024Z",
+		"size": 88275,
+		"path": "../public/media/royal/cat-renal-2b-mobility.jpg"
 	},
 	"/media/royal/cat-renal-special.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"14ce5-DiSCi0CxBLsutHV7A+F0j/ULAbw\"",
-		"mtime": "2026-12-13T16:09:28.344Z",
+		"mtime": "2026-12-13T16:26:53.028Z",
 		"size": 85221,
 		"path": "../public/media/royal/cat-renal-special.jpg"
 	},
 	"/media/royal/cat-renal.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"13f53-Kq9kTMAFMJQIHuiwsV+TvZNtKUQ\"",
-		"mtime": "2026-12-13T16:09:28.344Z",
+		"mtime": "2026-12-13T16:26:53.028Z",
 		"size": 81747,
 		"path": "../public/media/royal/cat-renal.jpg"
 	},
 	"/media/royal/cat-satiety-2b-mobility.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"15791-DTW6a2WEmTua/49G0MYzvMQd6D4\"",
-		"mtime": "2026-12-13T16:09:28.344Z",
+		"mtime": "2026-12-13T16:26:53.028Z",
 		"size": 87953,
 		"path": "../public/media/royal/cat-satiety-2b-mobility.jpg"
 	},
 	"/media/royal/cat-satiety-weight-management.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"15218-hcDrR1Gog63hVR/0a0ccvqMZsF4\"",
-		"mtime": "2026-12-13T16:09:28.344Z",
+		"mtime": "2026-12-13T16:26:53.028Z",
 		"size": 86552,
 		"path": "../public/media/royal/cat-satiety-weight-management.jpg"
 	},
 	"/media/royal/cat-sensible-33.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"197e8-ZSwPEiAjPVjTNTsz9CHGQqqhyxs\"",
-		"mtime": "2026-12-13T16:09:28.344Z",
+		"mtime": "2026-12-13T16:26:53.028Z",
 		"size": 104424,
 		"path": "../public/media/royal/cat-sensible-33.jpg"
 	},
 	"/media/royal/cat-sensitivity-control.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"14fdc-jhV4XiJ+dDogJT+7H1rA90VpU48\"",
-		"mtime": "2026-12-13T16:09:28.344Z",
+		"mtime": "2026-12-13T16:26:53.028Z",
 		"size": 85980,
 		"path": "../public/media/royal/cat-sensitivity-control.jpg"
-	},
-	"/media/royal/cat-siamese-adult.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"190fc-CWtANzMPwZiEAkZkXYRK32rR/Ro\"",
-		"mtime": "2026-12-13T16:09:28.344Z",
-		"size": 102652,
-		"path": "../public/media/royal/cat-siamese-adult.jpg"
 	},
 	"/media/royal/cat-skin-26-coat.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"148fa-PJkIt5vdMK3hoBnsB2oRK1mWIus\"",
-		"mtime": "2026-12-13T16:09:28.344Z",
+		"mtime": "2026-12-13T16:26:53.028Z",
 		"size": 84218,
 		"path": "../public/media/royal/cat-skin-26-coat.jpg"
+	},
+	"/media/royal/cat-siamese-adult.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"190fc-CWtANzMPwZiEAkZkXYRK32rR/Ro\"",
+		"mtime": "2026-12-13T16:26:53.104Z",
+		"size": 102652,
+		"path": "../public/media/royal/cat-siamese-adult.jpg"
 	},
 	"/media/royal/cat-sphynx-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1834f-IN1TGYND2CYncp7/6ZC8qUtD7Zg\"",
-		"mtime": "2026-12-13T16:09:28.348Z",
+		"mtime": "2026-12-13T16:26:53.028Z",
 		"size": 99151,
 		"path": "../public/media/royal/cat-sphynx-adult.jpg"
 	},
 	"/media/royal/cat-sterilised-37.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"17fc5-Ouyb+kd20E2hS72yuahWnD/a7bU\"",
-		"mtime": "2026-12-13T16:09:28.344Z",
+		"mtime": "2026-12-13T16:26:53.028Z",
 		"size": 98245,
 		"path": "../public/media/royal/cat-sterilised-37.jpg"
-	},
-	"/media/royal/cat-urinary-care.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"1744e-Na3CwbEUov5HuYlerwkB295qMX0\"",
-		"mtime": "2026-12-13T16:09:28.344Z",
-		"size": 95310,
-		"path": "../public/media/royal/cat-urinary-care.jpg"
 	},
 	"/media/royal/cat-urinary-so-2b-bladder-comfort-2b-satiety.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"170d4-wiHVzR7NJAa1/qqqg1C2gDTzvGk\"",
-		"mtime": "2026-12-13T16:09:28.348Z",
+		"mtime": "2026-12-13T16:26:53.032Z",
 		"size": 94420,
 		"path": "../public/media/royal/cat-urinary-so-2b-bladder-comfort-2b-satiety.jpg"
 	},
-	"/media/royal/cat-urinary-so-2b-bladder-comfort.jpg": {
+	"/media/royal/cat-urinary-care.jpg": {
 		"type": "image/jpeg",
-		"etag": "\"16ffa-7+eg6+MDtVJElRL2jDyaOvmgMZM\"",
-		"mtime": "2026-12-13T16:09:28.348Z",
-		"size": 94202,
-		"path": "../public/media/royal/cat-urinary-so-2b-bladder-comfort.jpg"
+		"etag": "\"1744e-Na3CwbEUov5HuYlerwkB295qMX0\"",
+		"mtime": "2026-12-13T16:26:53.028Z",
+		"size": 95310,
+		"path": "../public/media/royal/cat-urinary-care.jpg"
 	},
 	"/media/royal/cat-urinary-so-2b-hypoallergenic.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"11070-cMyoXdUbOnK/2XT0Vds+heDoXcs\"",
-		"mtime": "2026-12-13T16:09:28.348Z",
+		"mtime": "2026-12-13T16:26:53.032Z",
 		"size": 69744,
 		"path": "../public/media/royal/cat-urinary-so-2b-hypoallergenic.jpg"
+	},
+	"/media/royal/cat-urinary-so-2b-bladder-comfort.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"16ffa-7+eg6+MDtVJElRL2jDyaOvmgMZM\"",
+		"mtime": "2026-12-13T16:26:53.032Z",
+		"size": 94202,
+		"path": "../public/media/royal/cat-urinary-so-2b-bladder-comfort.jpg"
 	},
 	"/media/royal/cat-urinary-so-ageing-7-2b-2b-bladder-comfort.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"173b4-aaUAK9IPRNgqeUfvRt8lSant8Pk\"",
-		"mtime": "2026-12-13T16:09:28.348Z",
+		"mtime": "2026-12-13T16:26:53.032Z",
 		"size": 95156,
 		"path": "../public/media/royal/cat-urinary-so-ageing-7-2b-2b-bladder-comfort.jpg"
-	},
-	"/media/royal/cat-urinary-so-moderate-calorie.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"16fc1-wn5Egm1bEhvDIPX+OM+jdkoJJWw\"",
-		"mtime": "2026-12-13T16:09:28.348Z",
-		"size": 94145,
-		"path": "../public/media/royal/cat-urinary-so-moderate-calorie.jpg"
 	},
 	"/media/royal/dog-adult-large-dog.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"14699-LS8oqghBdzYm+rf3F+4SyQtEK7k\"",
-		"mtime": "2026-12-13T16:09:28.348Z",
+		"mtime": "2026-12-13T16:26:53.036Z",
 		"size": 83609,
 		"path": "../public/media/royal/dog-adult-large-dog.jpg"
+	},
+	"/media/royal/cat-urinary-so-moderate-calorie.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"16fc1-wn5Egm1bEhvDIPX+OM+jdkoJJWw\"",
+		"mtime": "2026-12-13T16:26:53.032Z",
+		"size": 94145,
+		"path": "../public/media/royal/cat-urinary-so-moderate-calorie.jpg"
 	},
 	"/media/royal/cat-urinary-so.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"15e5d-RPip+E+1jybVX0+AOuQt5zhbTvc\"",
-		"mtime": "2026-12-13T16:09:28.348Z",
+		"mtime": "2026-12-13T16:26:53.032Z",
 		"size": 89693,
 		"path": "../public/media/royal/cat-urinary-so.jpg"
+	},
+	"/media/royal/dog-adult-small-dog.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"12ec9-YANgXBxUrMCGaqy8yHWHXmudvFQ\"",
+		"mtime": "2026-12-13T16:26:53.032Z",
+		"size": 77513,
+		"path": "../public/media/royal/dog-adult-small-dog.jpg"
+	},
+	"/media/royal/dog-adult.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"13fd4-X58slgke2rIectKoLM8ERc8S4gY\"",
+		"mtime": "2026-12-13T16:26:53.036Z",
+		"size": 81876,
+		"path": "../public/media/royal/dog-adult.jpg"
 	},
 	"/media/royal/dog-anallergenic-small-dog.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1439c-HA6fleAFNf6X4BaN0avkteiI25E\"",
-		"mtime": "2026-12-13T16:09:28.348Z",
+		"mtime": "2026-12-13T16:26:53.036Z",
 		"size": 82844,
 		"path": "../public/media/royal/dog-anallergenic-small-dog.jpg"
 	},
 	"/media/royal/dog-anallergenic.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"14d60-jP3lw5iLuOs1TV2yTACCFfyvPSw\"",
-		"mtime": "2026-12-13T16:09:28.348Z",
+		"mtime": "2026-12-13T16:26:53.036Z",
 		"size": 85344,
 		"path": "../public/media/royal/dog-anallergenic.jpg"
 	},
 	"/media/royal/dog-beagle-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1bfb5-AXaQrnfK77aYlAnebExwlIGvZck\"",
-		"mtime": "2026-12-13T16:09:28.348Z",
+		"mtime": "2026-12-13T16:26:53.036Z",
 		"size": 114613,
 		"path": "../public/media/royal/dog-beagle-adult.jpg"
 	},
 	"/media/royal/dog-bichon-frise-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1c7e6-ERV87M4gzzBGs4C6ZKmVhzwpkSI\"",
-		"mtime": "2026-12-13T16:09:28.348Z",
+		"mtime": "2026-12-13T16:26:53.036Z",
 		"size": 116710,
 		"path": "../public/media/royal/dog-bichon-frise-adult.jpg"
 	},
 	"/media/royal/dog-boxer-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1ca2d-yARsJyaWPznc2YCdsHDw3D4Gaek\"",
-		"mtime": "2026-12-13T16:09:28.352Z",
+		"mtime": "2026-12-13T16:26:53.036Z",
 		"size": 117293,
 		"path": "../public/media/royal/dog-boxer-adult.jpg"
 	},
 	"/media/royal/dog-boxer-puppy.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1c400-4MEE6bwAgX2DzDmNNcQb9CyhbP4\"",
-		"mtime": "2026-12-13T16:09:28.348Z",
+		"mtime": "2026-12-13T16:26:53.036Z",
 		"size": 115712,
 		"path": "../public/media/royal/dog-boxer-puppy.jpg"
 	},
 	"/media/royal/dog-bulldog-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1c284-yKcmtbsfoTm3AFbp36ecsY/rQLo\"",
-		"mtime": "2026-12-13T16:09:28.348Z",
+		"mtime": "2026-12-13T16:26:53.040Z",
 		"size": 115332,
 		"path": "../public/media/royal/dog-bulldog-adult.jpg"
 	},
-	"/media/royal/dog-adult.jpg": {
+	"/media/royal/dog-bulldog-puppy.jpg": {
 		"type": "image/jpeg",
-		"etag": "\"13fd4-X58slgke2rIectKoLM8ERc8S4gY\"",
-		"mtime": "2026-12-13T16:09:28.348Z",
-		"size": 81876,
-		"path": "../public/media/royal/dog-adult.jpg"
+		"etag": "\"1c737-3x5X4h5fom4KeqpZTgkEGbW87AU\"",
+		"mtime": "2026-12-13T16:26:53.036Z",
+		"size": 116535,
+		"path": "../public/media/royal/dog-bulldog-puppy.jpg"
 	},
 	"/media/royal/dog-calm.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"130d2-BwCR7JIS5qCe+Jn5stCA25dZUdk\"",
-		"mtime": "2026-12-13T16:09:28.352Z",
+		"mtime": "2026-12-13T16:26:53.040Z",
 		"size": 78034,
 		"path": "../public/media/royal/dog-calm.jpg"
 	},
 	"/media/royal/dog-cardiac.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1410f-gXYbRf/K+CW5MjK9oJOfeMepoFA\"",
-		"mtime": "2026-12-13T16:09:28.352Z",
+		"mtime": "2026-12-13T16:26:53.040Z",
 		"size": 82191,
 		"path": "../public/media/royal/dog-cardiac.jpg"
-	},
-	"/media/royal/dog-cavalier-king-charles-puppy.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"1ceff-CPzrsBHw+sWrPNeQv2znYSsz3b0\"",
-		"mtime": "2026-12-13T16:09:28.352Z",
-		"size": 118527,
-		"path": "../public/media/royal/dog-cavalier-king-charles-puppy.jpg"
-	},
-	"/media/royal/dog-adult-small-dog.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"12ec9-YANgXBxUrMCGaqy8yHWHXmudvFQ\"",
-		"mtime": "2026-12-13T16:09:28.348Z",
-		"size": 77513,
-		"path": "../public/media/royal/dog-adult-small-dog.jpg"
 	},
 	"/media/royal/dog-cavalier-king-charles-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1d7b6-aiz/3G3w8+lLRk8B108JT8YVH8g\"",
-		"mtime": "2026-12-13T16:09:28.352Z",
+		"mtime": "2026-12-13T16:26:53.040Z",
 		"size": 120758,
 		"path": "../public/media/royal/dog-cavalier-king-charles-adult.jpg"
 	},
-	"/media/royal/dog-bulldog-puppy.jpg": {
+	"/media/royal/dog-cavalier-king-charles-puppy.jpg": {
 		"type": "image/jpeg",
-		"etag": "\"1c737-3x5X4h5fom4KeqpZTgkEGbW87AU\"",
-		"mtime": "2026-12-13T16:09:28.348Z",
-		"size": 116535,
-		"path": "../public/media/royal/dog-bulldog-puppy.jpg"
+		"etag": "\"1ceff-CPzrsBHw+sWrPNeQv2znYSsz3b0\"",
+		"mtime": "2026-12-13T16:26:53.040Z",
+		"size": 118527,
+		"path": "../public/media/royal/dog-cavalier-king-charles-puppy.jpg"
 	},
 	"/media/royal/dog-chihuahua-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1c0d2-AFccZ7ZXyevIazfXCxfzYaceGYU\"",
-		"mtime": "2026-12-13T16:09:28.352Z",
+		"mtime": "2026-12-13T16:26:53.044Z",
 		"size": 114898,
 		"path": "../public/media/royal/dog-chihuahua-adult.jpg"
 	},
 	"/media/royal/dog-chihuahua-puppy.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1ce5a-FPPLIOo+Q5ZtKINPGULlvZ3qJRs\"",
-		"mtime": "2026-12-13T16:09:28.352Z",
+		"mtime": "2026-12-13T16:26:53.040Z",
 		"size": 118362,
 		"path": "../public/media/royal/dog-chihuahua-puppy.jpg"
 	},
 	"/media/royal/dog-cocker-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1cd6e-dOPE61w6KMxd0IVRT36K4bEbTYc\"",
-		"mtime": "2026-12-13T16:09:28.352Z",
+		"mtime": "2026-12-13T16:26:53.040Z",
 		"size": 118126,
 		"path": "../public/media/royal/dog-cocker-adult.jpg"
 	},
 	"/media/royal/dog-cocker-puppy.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1c0a5-pZKfOm+UtKECjnnQhF4Jh1cAURM\"",
-		"mtime": "2026-12-13T16:09:28.352Z",
+		"mtime": "2026-12-13T16:26:53.044Z",
 		"size": 114853,
 		"path": "../public/media/royal/dog-cocker-puppy.jpg"
 	},
 	"/media/royal/dog-dachshund-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1dbb5-yMFIRfmylXXxBYjtTV8EOLZUHdo\"",
-		"mtime": "2026-12-13T16:09:28.352Z",
+		"mtime": "2026-12-13T16:26:53.044Z",
 		"size": 121781,
 		"path": "../public/media/royal/dog-dachshund-adult.jpg"
 	},
 	"/media/royal/dog-dachshund-puppy.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1d40e-/kgFCOE32Xo6COvAhu3BevqfDok\"",
-		"mtime": "2026-12-13T16:09:28.352Z",
+		"mtime": "2026-12-13T16:26:53.044Z",
 		"size": 119822,
 		"path": "../public/media/royal/dog-dachshund-puppy.jpg"
 	},
 	"/media/royal/dog-dalmatian-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1dc0d-4MBWtE2wn5rk8XBmNED9bo4j/U4\"",
-		"mtime": "2026-12-13T16:09:28.352Z",
+		"mtime": "2026-12-13T16:26:53.044Z",
 		"size": 121869,
 		"path": "../public/media/royal/dog-dalmatian-adult.jpg"
 	},
 	"/media/royal/dog-dalmatian-puppy.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1d01f-/WldFeqLciIXVbeKO9HmIp2PI5w\"",
-		"mtime": "2026-12-13T16:09:28.352Z",
+		"mtime": "2026-12-13T16:26:53.044Z",
 		"size": 118815,
 		"path": "../public/media/royal/dog-dalmatian-puppy.jpg"
 	},
 	"/media/royal/dog-dental-dog-dry.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"15a77-ABm3amEwZmavUvoBwXzTCCdgk2I\"",
-		"mtime": "2026-12-13T16:09:28.352Z",
+		"mtime": "2026-12-13T16:26:53.048Z",
 		"size": 88695,
 		"path": "../public/media/royal/dog-dental-dog-dry.jpg"
 	},
 	"/media/royal/dog-dental-small-dog.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"14356-J8ElYaLaNe/bUjVBy1gv34DJXqw\"",
-		"mtime": "2026-12-13T16:09:28.352Z",
+		"mtime": "2026-12-13T16:26:53.048Z",
 		"size": 82774,
 		"path": "../public/media/royal/dog-dental-small-dog.jpg"
 	},
 	"/media/royal/dog-early-renal.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"14037-tIVvEgNA20wEVhPKu1Jd61u2y3E\"",
-		"mtime": "2026-12-13T16:09:28.352Z",
+		"mtime": "2026-12-13T16:26:53.048Z",
 		"size": 81975,
 		"path": "../public/media/royal/dog-early-renal.jpg"
 	},
 	"/media/royal/dog-french-bulldog-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1cddd-+pWXhX0yqBfA+49noc1AFgWCinU\"",
-		"mtime": "2026-12-13T16:09:28.352Z",
+		"mtime": "2026-12-13T16:26:53.048Z",
 		"size": 118237,
 		"path": "../public/media/royal/dog-french-bulldog-adult.jpg"
 	},
 	"/media/royal/dog-french-bulldog-puppy.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1c851-VeuBHQkAQ6Y4uiDLaSmJeypnzME\"",
-		"mtime": "2026-12-13T16:09:28.352Z",
+		"mtime": "2026-12-13T16:26:53.048Z",
 		"size": 116817,
 		"path": "../public/media/royal/dog-french-bulldog-puppy.jpg"
 	},
 	"/media/royal/dog-gastrointestinal-high-fibre.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"15791-FUUzl/Bl6S+AQNCR+sP1an1fXdU\"",
-		"mtime": "2026-12-13T16:09:28.352Z",
+		"mtime": "2026-12-13T16:26:53.052Z",
 		"size": 87953,
 		"path": "../public/media/royal/dog-gastrointestinal-high-fibre.jpg"
 	},
 	"/media/royal/dog-gastrointestinal-low-fat-small-dog.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1517a-g3MTAsedgMzVUXZK9T79zX+cEi4\"",
-		"mtime": "2026-12-13T16:09:28.352Z",
+		"mtime": "2026-12-13T16:26:53.048Z",
 		"size": 86394,
 		"path": "../public/media/royal/dog-gastrointestinal-low-fat-small-dog.jpg"
 	},
 	"/media/royal/dog-gastrointestinal-low-fat.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"15624-7Ymfhq1/BcB+TzeNBSxQ7pnjnK8\"",
-		"mtime": "2026-12-13T16:09:28.352Z",
+		"mtime": "2026-12-13T16:26:53.048Z",
 		"size": 87588,
 		"path": "../public/media/royal/dog-gastrointestinal-low-fat.jpg"
 	},
 	"/media/royal/dog-gastrointestinal-moderate-calorie.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"156b5-LY/rupgF/F+UE50ouMtdONAtu6Y\"",
-		"mtime": "2026-12-13T16:09:28.352Z",
+		"mtime": "2026-12-13T16:26:53.048Z",
 		"size": 87733,
 		"path": "../public/media/royal/dog-gastrointestinal-moderate-calorie.jpg"
 	},
 	"/media/royal/dog-gastrointestinal-puppy.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"157da-dbQsmXC771u/0vdkuv9Ceq7xwSA\"",
-		"mtime": "2026-12-13T16:09:28.352Z",
+		"mtime": "2026-12-13T16:26:53.052Z",
 		"size": 88026,
 		"path": "../public/media/royal/dog-gastrointestinal-puppy.jpg"
 	},
 	"/media/royal/dog-gastrointestinal.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"15299-8kah4DIp4tELfnFDednk9qGjPEA\"",
-		"mtime": "2026-12-13T16:09:28.352Z",
+		"mtime": "2026-12-13T16:26:53.052Z",
 		"size": 86681,
 		"path": "../public/media/royal/dog-gastrointestinal.jpg"
 	},
 	"/media/royal/dog-german-shepherd-5-2b.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1ec5b-M60O3urGagcq9kTKSEM5d9ZtLXQ\"",
-		"mtime": "2026-12-13T16:09:28.352Z",
+		"mtime": "2026-12-13T16:26:53.052Z",
 		"size": 126043,
 		"path": "../public/media/royal/dog-german-shepherd-5-2b.jpg"
 	},
 	"/media/royal/dog-german-shepherd-puppy.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1d6fd-0iGfEV4/uqXM944F7ank/Fp2JA4\"",
-		"mtime": "2026-12-13T16:09:28.356Z",
+		"mtime": "2026-12-13T16:26:53.052Z",
 		"size": 120573,
 		"path": "../public/media/royal/dog-german-shepherd-puppy.jpg"
 	},
 	"/media/royal/dog-giant-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"12b5d-VGKRHJJJ+a0BvWUeh+fot0wRWro\"",
-		"mtime": "2026-12-13T16:09:28.352Z",
+		"mtime": "2026-12-13T16:26:53.052Z",
 		"size": 76637,
 		"path": "../public/media/royal/dog-giant-adult.jpg"
 	},
 	"/media/royal/dog-golden-retriever-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1dc04-xiHVbu9douBbRag7eXna3+cXPUo\"",
-		"mtime": "2026-12-13T16:09:28.356Z",
+		"mtime": "2026-12-13T16:26:53.052Z",
 		"size": 121860,
 		"path": "../public/media/royal/dog-golden-retriever-adult.jpg"
 	},
 	"/media/royal/dog-golden-retriever-puppy.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1c8a0-sjaiT9V+Tz63vOYngrfi9t0su54\"",
-		"mtime": "2026-12-13T16:09:28.356Z",
+		"mtime": "2026-12-13T16:26:53.052Z",
 		"size": 116896,
 		"path": "../public/media/royal/dog-golden-retriever-puppy.jpg"
 	},
 	"/media/royal/dog-great-dane-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1c3f0-OGrSKAGsEuQ5iQsHnogeYq/+kdM\"",
-		"mtime": "2026-12-13T16:09:28.356Z",
+		"mtime": "2026-12-13T16:26:53.052Z",
 		"size": 115696,
 		"path": "../public/media/royal/dog-great-dane-adult.jpg"
+	},
+	"/media/royal/dog-hepatic.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"13e94-lum9bAh53ruKTbKzBpQjAlqRvHo\"",
+		"mtime": "2026-12-13T16:26:53.056Z",
+		"size": 81556,
+		"path": "../public/media/royal/dog-hepatic.jpg"
 	},
 	"/media/royal/dog-hypoallergenic-2b-satiety-small-dogs.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"15439-cOYiAvk/aXS+gRkRPAzS9X0DEqg\"",
-		"mtime": "2026-12-13T16:09:28.356Z",
+		"mtime": "2026-12-13T16:26:53.056Z",
 		"size": 87097,
 		"path": "../public/media/royal/dog-hypoallergenic-2b-satiety-small-dogs.jpg"
 	},
 	"/media/royal/dog-hypoallergenic-2b-satiety.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"15cd9-dCf5mStk/Btug72U2Hc0T0+74Ig\"",
-		"mtime": "2026-12-13T16:09:28.356Z",
+		"mtime": "2026-12-13T16:26:53.056Z",
 		"size": 89305,
 		"path": "../public/media/royal/dog-hypoallergenic-2b-satiety.jpg"
 	},
 	"/media/royal/dog-hypoallergenic-moderate-calorie.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"15aec-qu2qZIfaktIPUHU0judVG6HRlTc\"",
-		"mtime": "2026-12-13T16:09:28.356Z",
+		"mtime": "2026-12-13T16:26:53.056Z",
 		"size": 88812,
 		"path": "../public/media/royal/dog-hypoallergenic-moderate-calorie.jpg"
 	},
 	"/media/royal/dog-hypoallergenic-puppy.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"11339-T4q2IPm1bBgD27gLQprQT99gumE\"",
-		"mtime": "2026-12-13T16:09:28.356Z",
+		"mtime": "2026-12-13T16:26:53.056Z",
 		"size": 70457,
 		"path": "../public/media/royal/dog-hypoallergenic-puppy.jpg"
 	},
 	"/media/royal/dog-hypoallergenic-small-dog.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"14a67-HOwyY4KJUj2S8t04iUXlc3LoKgw\"",
-		"mtime": "2026-12-13T16:09:28.356Z",
+		"mtime": "2026-12-13T16:26:53.056Z",
 		"size": 84583,
 		"path": "../public/media/royal/dog-hypoallergenic-small-dog.jpg"
 	},
 	"/media/royal/dog-hypoallergenic.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"15018-tHr12RoXru+7HN+8qYqKPoaCY/I\"",
-		"mtime": "2026-12-13T16:09:28.356Z",
+		"mtime": "2026-12-13T16:26:53.056Z",
 		"size": 86040,
 		"path": "../public/media/royal/dog-hypoallergenic.jpg"
 	},
 	"/media/royal/dog-jack-russell-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1c946-pyKXjeksyeC9uloZYHvu3oNHca8\"",
-		"mtime": "2026-12-13T16:09:28.356Z",
+		"mtime": "2026-12-13T16:26:53.060Z",
 		"size": 117062,
 		"path": "../public/media/royal/dog-jack-russell-adult.jpg"
-	},
-	"/media/royal/dog-junior-giant.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"20a61-NnHsVvfJPixutkJ3rb+V1aXnphw\"",
-		"mtime": "2026-12-13T16:09:28.356Z",
-		"size": 133729,
-		"path": "../public/media/royal/dog-junior-giant.jpg"
-	},
-	"/media/royal/dog-hepatic.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"13e94-lum9bAh53ruKTbKzBpQjAlqRvHo\"",
-		"mtime": "2026-12-13T16:09:28.356Z",
-		"size": 81556,
-		"path": "../public/media/royal/dog-hepatic.jpg"
 	},
 	"/media/royal/dog-labrador-retriever-5-2b.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1d596-910IxtxZt6p8wGUeDHQ9/WyHt8I\"",
-		"mtime": "2026-12-13T16:09:28.356Z",
+		"mtime": "2026-12-13T16:26:53.060Z",
 		"size": 120214,
 		"path": "../public/media/royal/dog-labrador-retriever-5-2b.jpg"
 	},
-	"/media/royal/dog-labrador-retriever-puppy.jpg": {
+	"/media/royal/dog-junior-giant.jpg": {
 		"type": "image/jpeg",
-		"etag": "\"1c1c2-n1XTTfU0XW8W+zJS53LZ29UFZYs\"",
-		"mtime": "2026-12-13T16:09:28.356Z",
-		"size": 115138,
-		"path": "../public/media/royal/dog-labrador-retriever-puppy.jpg"
+		"etag": "\"20a61-NnHsVvfJPixutkJ3rb+V1aXnphw\"",
+		"mtime": "2026-12-13T16:26:53.060Z",
+		"size": 133729,
+		"path": "../public/media/royal/dog-junior-giant.jpg"
+	},
+	"/media/royal/dog-labrador-retriever-adult.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1c737-lWChxjeONEUGmHC69Pyhm4kKqrQ\"",
+		"mtime": "2026-12-13T16:26:53.064Z",
+		"size": 116535,
+		"path": "../public/media/royal/dog-labrador-retriever-adult.jpg"
 	},
 	"/media/royal/dog-labrador-retriever-sterilised.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1cb83-iYNrY3Z5gITEH0AFzl4UrIjlqB4\"",
-		"mtime": "2026-12-13T16:09:28.356Z",
+		"mtime": "2026-12-13T16:26:53.060Z",
 		"size": 117635,
 		"path": "../public/media/royal/dog-labrador-retriever-sterilised.jpg"
 	},
 	"/media/royal/dog-maltese-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1c41a-BhEDPmhhwW5rEkfi0u2QEpv9NAo\"",
-		"mtime": "2026-12-13T16:09:28.360Z",
+		"mtime": "2026-12-13T16:26:53.064Z",
 		"size": 115738,
 		"path": "../public/media/royal/dog-maltese-adult.jpg"
 	},
 	"/media/royal/dog-marigold-variant.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1e28b-JaMIwQdSpd6Yk5AbIgg8slYo3yw\"",
-		"mtime": "2026-12-13T16:09:28.360Z",
+		"mtime": "2026-12-13T16:26:53.060Z",
 		"size": 123531,
 		"path": "../public/media/royal/dog-marigold-variant.jpg"
+	},
+	"/media/royal/dog-labrador-retriever-puppy.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1c1c2-n1XTTfU0XW8W+zJS53LZ29UFZYs\"",
+		"mtime": "2026-12-13T16:26:53.060Z",
+		"size": 115138,
+		"path": "../public/media/royal/dog-labrador-retriever-puppy.jpg"
 	},
 	"/media/royal/dog-mature-consult-large-dog.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"156af-5UMjYpxBf995PkOrUYCZGBHtU2s\"",
-		"mtime": "2026-12-13T16:09:28.360Z",
+		"mtime": "2026-12-13T16:26:53.064Z",
 		"size": 87727,
 		"path": "../public/media/royal/dog-mature-consult-large-dog.jpg"
-	},
-	"/media/royal/dog-labrador-retriever-adult.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"1c737-lWChxjeONEUGmHC69Pyhm4kKqrQ\"",
-		"mtime": "2026-12-13T16:09:28.356Z",
-		"size": 116535,
-		"path": "../public/media/royal/dog-labrador-retriever-adult.jpg"
-	},
-	"/media/royal/dog-mature-consult-small-dog.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"13fa1-AUc5hZGq8dufFodhF0BYTmnaDoE\"",
-		"mtime": "2026-12-13T16:09:28.356Z",
-		"size": 81825,
-		"path": "../public/media/royal/dog-mature-consult-small-dog.jpg"
 	},
 	"/media/royal/dog-mature-consult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"15197-gh3fHzzVdFCpVrMmQYs4d0S+v+o\"",
-		"mtime": "2026-12-13T16:09:28.360Z",
+		"mtime": "2026-12-13T16:26:53.064Z",
 		"size": 86423,
 		"path": "../public/media/royal/dog-mature-consult.jpg"
+	},
+	"/media/royal/dog-mature-consult-small-dog.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"13fa1-AUc5hZGq8dufFodhF0BYTmnaDoE\"",
+		"mtime": "2026-12-13T16:26:53.064Z",
+		"size": 81825,
+		"path": "../public/media/royal/dog-mature-consult-small-dog.jpg"
 	},
 	"/media/royal/dog-maxi-adult-5-2b.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1224e-i93rr9exH4aoCGausRCxHkmCKK4\"",
-		"mtime": "2026-12-13T16:09:28.360Z",
+		"mtime": "2026-12-13T16:26:53.064Z",
 		"size": 74318,
 		"path": "../public/media/royal/dog-maxi-adult-5-2b.jpg"
 	},
 	"/media/royal/dog-maxi-ageing-8-2b.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"130d3-BHthhjK9HyGnZp4x4a6MmWdE2Vw\"",
-		"mtime": "2026-12-13T16:09:28.360Z",
+		"mtime": "2026-12-13T16:26:53.064Z",
 		"size": 78035,
 		"path": "../public/media/royal/dog-maxi-ageing-8-2b.jpg"
 	},
 	"/media/royal/dog-maxi-dermacomfort.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1ae95-8eQ5MXyXASTZdkjyMhn75onmOkc\"",
-		"mtime": "2026-12-13T16:09:28.360Z",
+		"mtime": "2026-12-13T16:26:53.064Z",
 		"size": 110229,
 		"path": "../public/media/royal/dog-maxi-dermacomfort.jpg"
 	},
 	"/media/royal/dog-maxi-digestive-care.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1b28f-pt0pyQAXKYfzORBtmSEGtRPbPEQ\"",
-		"mtime": "2026-12-13T16:09:28.360Z",
+		"mtime": "2026-12-13T16:26:53.064Z",
 		"size": 111247,
 		"path": "../public/media/royal/dog-maxi-digestive-care.jpg"
-	},
-	"/media/royal/dog-maxi-light-weight-care.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"1c8f5-JDMIQHKY8pn2TdTZDhVK7plw13k\"",
-		"mtime": "2026-12-13T16:09:28.360Z",
-		"size": 116981,
-		"path": "../public/media/royal/dog-maxi-light-weight-care.jpg"
-	},
-	"/media/royal/dog-maxi-sterilised.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"1af90-rJgpDDJ5A4HoZAMBROcnLGTLaaY\"",
-		"mtime": "2026-12-13T16:09:28.360Z",
-		"size": 110480,
-		"path": "../public/media/royal/dog-maxi-sterilised.jpg"
 	},
 	"/media/royal/dog-maxi-joint-care.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"179da-eom/L5YMH7DGveSqYH/s6VKj1VY\"",
-		"mtime": "2026-12-13T16:09:28.360Z",
+		"mtime": "2026-12-13T16:26:53.068Z",
 		"size": 96730,
 		"path": "../public/media/royal/dog-maxi-joint-care.jpg"
+	},
+	"/media/royal/dog-maxi-light-weight-care.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1c8f5-JDMIQHKY8pn2TdTZDhVK7plw13k\"",
+		"mtime": "2026-12-13T16:26:53.068Z",
+		"size": 116981,
+		"path": "../public/media/royal/dog-maxi-light-weight-care.jpg"
 	},
 	"/media/royal/dog-medium-adult-7-2b.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"12c92-/pajVImYown8S7P49gbJoATV/cY\"",
-		"mtime": "2026-12-13T16:09:28.360Z",
+		"mtime": "2026-12-13T16:26:53.068Z",
 		"size": 76946,
 		"path": "../public/media/royal/dog-medium-adult-7-2b.jpg"
 	},
 	"/media/royal/dog-medium-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"14443-j/sNzX/PNCRAleVBJ/y13GI/q5E\"",
-		"mtime": "2026-12-13T16:09:28.360Z",
+		"mtime": "2026-12-13T16:26:53.068Z",
 		"size": 83011,
 		"path": "../public/media/royal/dog-medium-adult.jpg"
-	},
-	"/media/royal/dog-medium-ageing-10-2b.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"140fa-wEQXo9OXO9CFJ4yvkMzs1oZaSWM\"",
-		"mtime": "2026-12-13T16:09:28.360Z",
-		"size": 82170,
-		"path": "../public/media/royal/dog-medium-ageing-10-2b.jpg"
 	},
 	"/media/royal/dog-medium-dental-care.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1b3a4-pW0hSmyrNXaq6jTmPbBRrOA1j6w\"",
-		"mtime": "2026-12-13T16:09:28.360Z",
+		"mtime": "2026-12-13T16:26:53.068Z",
 		"size": 111524,
 		"path": "../public/media/royal/dog-medium-dental-care.jpg"
 	},
 	"/media/royal/dog-medium-dermacomfort.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1b7a4-EU1/KAxm5QNzu4nKYBEb55PHD78\"",
-		"mtime": "2026-12-13T16:09:28.360Z",
+		"mtime": "2026-12-13T16:26:53.068Z",
 		"size": 112548,
 		"path": "../public/media/royal/dog-medium-dermacomfort.jpg"
 	},
 	"/media/royal/dog-medium-digestive-care.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"19f3b-jqPQB/sQ+7VItZQcvUEUqxQBA/c\"",
-		"mtime": "2026-12-13T16:09:28.360Z",
+		"mtime": "2026-12-13T16:26:53.072Z",
 		"size": 106299,
 		"path": "../public/media/royal/dog-medium-digestive-care.jpg"
 	},
 	"/media/royal/dog-medium-light-weight-care.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1c8d8-ZsJJgCLN7EtrNDr7AJY4k+yxPis\"",
-		"mtime": "2026-12-13T16:09:28.364Z",
+		"mtime": "2026-12-13T16:26:53.072Z",
 		"size": 116952,
 		"path": "../public/media/royal/dog-medium-light-weight-care.jpg"
+	},
+	"/media/royal/dog-medium-ageing-10-2b.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"140fa-wEQXo9OXO9CFJ4yvkMzs1oZaSWM\"",
+		"mtime": "2026-12-13T16:26:53.068Z",
+		"size": 82170,
+		"path": "../public/media/royal/dog-medium-ageing-10-2b.jpg"
 	},
 	"/media/royal/dog-medium-sterilised.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1ae38-2B0jvYuqz6e0MFnpipKKBEMXmQc\"",
-		"mtime": "2026-12-13T16:09:28.364Z",
+		"mtime": "2026-12-13T16:26:53.072Z",
 		"size": 110136,
 		"path": "../public/media/royal/dog-medium-sterilised.jpg"
-	},
-	"/media/royal/dog-mini-adult-8-2b.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"116c2-8cHlDTX5lTPBfyc0bM6vniLIPpE\"",
-		"mtime": "2026-12-13T16:09:28.364Z",
-		"size": 71362,
-		"path": "../public/media/royal/dog-mini-adult-8-2b.jpg"
 	},
 	"/media/royal/dog-mini-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"11abf-5QrDkx40F5cvt3o/XazYdU8+QqE\"",
-		"mtime": "2026-12-13T16:09:28.364Z",
+		"mtime": "2026-12-13T16:26:53.072Z",
 		"size": 72383,
 		"path": "../public/media/royal/dog-mini-adult.jpg"
 	},
 	"/media/royal/dog-mini-ageing-12-2b.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1250e-836L7dvC5qYKHAFlTueYiWYjvbg\"",
-		"mtime": "2026-12-13T16:09:28.364Z",
+		"mtime": "2026-12-13T16:26:53.072Z",
 		"size": 75022,
 		"path": "../public/media/royal/dog-mini-ageing-12-2b.jpg"
-	},
-	"/media/royal/dog-mini-dermacomfort.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"1a552-zb0u+icGGBRz9DnKAIYR1Ih6rF8\"",
-		"mtime": "2026-12-13T16:09:28.364Z",
-		"size": 107858,
-		"path": "../public/media/royal/dog-mini-dermacomfort.jpg"
 	},
 	"/media/royal/dog-mini-dental-care.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1b2a2-UQ3KwyHPMkFUAi9m2PNsGyzCFas\"",
-		"mtime": "2026-12-13T16:09:28.364Z",
+		"mtime": "2026-12-13T16:26:53.072Z",
 		"size": 111266,
 		"path": "../public/media/royal/dog-mini-dental-care.jpg"
+	},
+	"/media/royal/dog-mini-dermacomfort.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1a552-zb0u+icGGBRz9DnKAIYR1Ih6rF8\"",
+		"mtime": "2026-12-13T16:26:53.076Z",
+		"size": 107858,
+		"path": "../public/media/royal/dog-mini-dermacomfort.jpg"
 	},
 	"/media/royal/dog-mini-digestive-care.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"195bb-KyfkGeyNaMSQLUBvrAB32xsbDyQ\"",
-		"mtime": "2026-12-13T16:09:28.364Z",
+		"mtime": "2026-12-13T16:26:53.076Z",
 		"size": 103867,
 		"path": "../public/media/royal/dog-mini-digestive-care.jpg"
 	},
 	"/media/royal/dog-mini-light-weight-care.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1c3d7-On+nKzhynBYAF2WeU1sIHeuQARE\"",
-		"mtime": "2026-12-13T16:09:28.368Z",
+		"mtime": "2026-12-13T16:26:53.076Z",
 		"size": 115671,
 		"path": "../public/media/royal/dog-mini-light-weight-care.jpg"
 	},
-	"/media/royal/dog-mini-sterilised.jpg": {
+	"/media/royal/dog-maxi-sterilised.jpg": {
 		"type": "image/jpeg",
-		"etag": "\"1a8c7-Lt+viivE47Gu1eLyV4NrvNmDMnM\"",
-		"mtime": "2026-12-13T16:09:28.368Z",
-		"size": 108743,
-		"path": "../public/media/royal/dog-mini-sterilised.jpg"
+		"etag": "\"1af90-rJgpDDJ5A4HoZAMBROcnLGTLaaY\"",
+		"mtime": "2026-12-13T16:26:53.068Z",
+		"size": 110480,
+		"path": "../public/media/royal/dog-maxi-sterilised.jpg"
+	},
+	"/media/royal/dog-mini-adult-8-2b.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"116c2-8cHlDTX5lTPBfyc0bM6vniLIPpE\"",
+		"mtime": "2026-12-13T16:26:53.072Z",
+		"size": 71362,
+		"path": "../public/media/royal/dog-mini-adult-8-2b.jpg"
 	},
 	"/media/royal/dog-mini-urinary-care.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1ab6c-ZZGlMbWMQ1a518sdmsdiHDo1nEg\"",
-		"mtime": "2026-12-13T16:09:28.368Z",
+		"mtime": "2026-12-13T16:26:53.076Z",
 		"size": 109420,
 		"path": "../public/media/royal/dog-mini-urinary-care.jpg"
 	},
-	"/media/royal/dog-miniature-schnauzer-adult.jpg": {
+	"/media/royal/dog-mini-sterilised.jpg": {
 		"type": "image/jpeg",
-		"etag": "\"1eb90-cv99UKI5yBNRTpvnJ8kLxZxTTb0\"",
-		"mtime": "2026-12-13T16:09:28.372Z",
-		"size": 125840,
-		"path": "../public/media/royal/dog-miniature-schnauzer-adult.jpg"
+		"etag": "\"1a8c7-Lt+viivE47Gu1eLyV4NrvNmDMnM\"",
+		"mtime": "2026-12-13T16:26:53.076Z",
+		"size": 108743,
+		"path": "../public/media/royal/dog-mini-sterilised.jpg"
 	},
 	"/media/royal/dog-mobility-support.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"150df-g5sxv2ZDMgBX6acL2tuFnJowtRo\"",
-		"mtime": "2026-12-13T16:09:28.372Z",
+		"mtime": "2026-12-13T16:26:53.080Z",
 		"size": 86239,
 		"path": "../public/media/royal/dog-mobility-support.jpg"
+	},
+	"/media/royal/dog-miniature-schnauzer-adult.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1eb90-cv99UKI5yBNRTpvnJ8kLxZxTTb0\"",
+		"mtime": "2026-12-13T16:26:53.080Z",
+		"size": 125840,
+		"path": "../public/media/royal/dog-miniature-schnauzer-adult.jpg"
 	},
 	"/media/royal/dog-neutered-adult-large-dog.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1527f-JvHqWzSiOcEtnvuRr/VbWVpwxIc\"",
-		"mtime": "2026-12-13T16:09:28.372Z",
+		"mtime": "2026-12-13T16:26:53.076Z",
 		"size": 86655,
 		"path": "../public/media/royal/dog-neutered-adult-large-dog.jpg"
 	},
 	"/media/royal/dog-neutered-adult-small-dog.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"136d9-0U6yjm9LucrGXoh4TrH6ScF9ItU\"",
-		"mtime": "2026-12-13T16:09:28.372Z",
+		"mtime": "2026-12-13T16:26:53.076Z",
 		"size": 79577,
 		"path": "../public/media/royal/dog-neutered-adult-small-dog.jpg"
 	},
 	"/media/royal/dog-neutered-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"14d44-rvv8Ti/gvodyYq8QmtirKyopG1k\"",
-		"mtime": "2026-12-13T16:09:28.372Z",
+		"mtime": "2026-12-13T16:26:53.080Z",
 		"size": 85316,
 		"path": "../public/media/royal/dog-neutered-adult.jpg"
 	},
 	"/media/royal/dog-neutered-junior-large-dog.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"137dd-dbCx+aR0CinkVH8tEOUqHv6NKIA\"",
-		"mtime": "2026-12-13T16:09:28.372Z",
+		"mtime": "2026-12-13T16:26:53.080Z",
 		"size": 79837,
 		"path": "../public/media/royal/dog-neutered-junior-large-dog.jpg"
 	},
 	"/media/royal/dog-neutered-junior.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"12ec7-K05Hlh/dMFBOvbYiZ7OVkohffo8\"",
-		"mtime": "2026-12-13T16:09:28.372Z",
+		"mtime": "2026-12-13T16:26:53.080Z",
 		"size": 77511,
 		"path": "../public/media/royal/dog-neutered-junior.jpg"
-	},
-	"/media/royal/dog-pomeranian-adult.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"1da10-Zcx/1sT0hLXDFn2oDKsaE3fVCTw\"",
-		"mtime": "2026-12-13T16:09:28.372Z",
-		"size": 121360,
-		"path": "../public/media/royal/dog-pomeranian-adult.jpg"
 	},
 	"/media/royal/dog-poodle-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1d10a-fOqoftXACN1Krv+j6d+S+LyxXW0\"",
-		"mtime": "2026-12-13T16:09:28.372Z",
+		"mtime": "2026-12-13T16:26:53.080Z",
 		"size": 119050,
 		"path": "../public/media/royal/dog-poodle-adult.jpg"
 	},
-	"/media/royal/dog-pug-adult.jpg": {
+	"/media/royal/dog-pomeranian-adult.jpg": {
 		"type": "image/jpeg",
-		"etag": "\"1c64c-BlAxIXOdvR8AdxXFLcfkM2pRCno\"",
-		"mtime": "2026-12-13T16:09:28.372Z",
-		"size": 116300,
-		"path": "../public/media/royal/dog-pug-adult.jpg"
+		"etag": "\"1da10-Zcx/1sT0hLXDFn2oDKsaE3fVCTw\"",
+		"mtime": "2026-12-13T16:26:53.080Z",
+		"size": 121360,
+		"path": "../public/media/royal/dog-pomeranian-adult.jpg"
 	},
 	"/media/royal/dog-pug-puppy.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1bd79-Jhy2g6/jsgppb6rChUZ6NDrpBZ4\"",
-		"mtime": "2026-12-13T16:09:28.372Z",
+		"mtime": "2026-12-13T16:26:53.084Z",
 		"size": 114041,
 		"path": "../public/media/royal/dog-pug-puppy.jpg"
+	},
+	"/media/royal/dog-pug-adult.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1c64c-BlAxIXOdvR8AdxXFLcfkM2pRCno\"",
+		"mtime": "2026-12-13T16:26:53.080Z",
+		"size": 116300,
+		"path": "../public/media/royal/dog-pug-adult.jpg"
 	},
 	"/media/royal/dog-puppy-giant.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1f8ae-5xeAD6bvn8lEDfNTJFJWdsHAYNw\"",
-		"mtime": "2026-12-13T16:09:28.372Z",
+		"mtime": "2026-12-13T16:26:53.084Z",
 		"size": 129198,
 		"path": "../public/media/royal/dog-puppy-giant.jpg"
 	},
 	"/media/royal/dog-puppy-maxi.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1ff11-qe0Le1uIRxYMwrJ3Czm2wputLAQ\"",
-		"mtime": "2026-12-13T16:09:28.372Z",
+		"mtime": "2026-12-13T16:26:53.084Z",
 		"size": 130833,
 		"path": "../public/media/royal/dog-puppy-maxi.jpg"
 	},
 	"/media/royal/dog-puppy-medium.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1fe70-j81UwXOXVcqwGLLZEoNr6lTBmPY\"",
-		"mtime": "2026-12-13T16:09:28.376Z",
+		"mtime": "2026-12-13T16:26:53.084Z",
 		"size": 130672,
 		"path": "../public/media/royal/dog-puppy-medium.jpg"
 	},
 	"/media/royal/dog-puppy-mini.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1f8b4-FoxbYX0XZ+KtbMMx/T8NwgxUib8\"",
-		"mtime": "2026-12-13T16:09:28.372Z",
+		"mtime": "2026-12-13T16:26:53.084Z",
 		"size": 129204,
 		"path": "../public/media/royal/dog-puppy-mini.jpg"
 	},
 	"/media/royal/dog-puppy-x-small.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1dfb0-TewwSTfbCJK4DBo2h/9DPprqQ0w\"",
-		"mtime": "2026-12-13T16:09:28.372Z",
+		"mtime": "2026-12-13T16:26:53.084Z",
 		"size": 122800,
 		"path": "../public/media/royal/dog-puppy-x-small.jpg"
 	},
 	"/media/royal/dog-renal-2b-hypoallergenic.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"16980-snIg+8NvoDJyZMVdgU3YWrJzXsw\"",
-		"mtime": "2026-12-13T16:09:28.372Z",
+		"mtime": "2026-12-13T16:26:53.084Z",
 		"size": 92544,
 		"path": "../public/media/royal/dog-renal-2b-hypoallergenic.jpg"
 	},
 	"/media/royal/dog-renal-2b-mobility.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"15831-BoO7k0ykhDCjAusGTC3qjPEXyZI\"",
-		"mtime": "2026-12-13T16:09:28.372Z",
+		"mtime": "2026-12-13T16:26:53.088Z",
 		"size": 88113,
 		"path": "../public/media/royal/dog-renal-2b-mobility.jpg"
 	},
 	"/media/royal/dog-renal-select.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"143b2-W3apFlSWltcCdbBODC5qEnL8Q7I\"",
-		"mtime": "2026-12-13T16:09:28.372Z",
+		"mtime": "2026-12-13T16:26:53.088Z",
 		"size": 82866,
 		"path": "../public/media/royal/dog-renal-select.jpg"
 	},
 	"/media/royal/dog-renal-small-dog.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"13969-wssCIQtDv6/ChBANSFESoZoWzyY\"",
-		"mtime": "2026-12-13T16:09:28.376Z",
+		"mtime": "2026-12-13T16:26:53.088Z",
 		"size": 80233,
 		"path": "../public/media/royal/dog-renal-small-dog.jpg"
 	},
 	"/media/royal/dog-renal-special.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"144f8-i9LCV63p2qWoiITovA/XtPPGroA\"",
-		"mtime": "2026-12-13T16:09:28.376Z",
+		"mtime": "2026-12-13T16:26:53.088Z",
 		"size": 83192,
 		"path": "../public/media/royal/dog-renal-special.jpg"
 	},
 	"/media/royal/dog-renal.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1425d-cbrhbVO6AGm2ypuC4jsUePz8gTs\"",
-		"mtime": "2026-12-13T16:09:28.376Z",
+		"mtime": "2026-12-13T16:26:53.088Z",
 		"size": 82525,
 		"path": "../public/media/royal/dog-renal.jpg"
 	},
 	"/media/royal/dog-rottweiler-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1ccfb-6Ng9L/tYNqifdlaNRX/vNG1eafw\"",
-		"mtime": "2026-12-13T16:09:28.376Z",
+		"mtime": "2026-12-13T16:26:53.088Z",
 		"size": 118011,
 		"path": "../public/media/royal/dog-rottweiler-adult.jpg"
-	},
-	"/media/royal/dog-rottweiler-puppy.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"1d1c2-fyIXteUuOE5QApqksJVhbFNH/Dg\"",
-		"mtime": "2026-12-13T16:09:28.376Z",
-		"size": 119234,
-		"path": "../public/media/royal/dog-rottweiler-puppy.jpg"
 	},
 	"/media/royal/dog-satiety-2b-mobility.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"15711-coSRG56V/hOh9A9B5+dlIdxOhws\"",
-		"mtime": "2026-12-13T16:09:28.376Z",
+		"mtime": "2026-12-13T16:26:53.088Z",
 		"size": 87825,
 		"path": "../public/media/royal/dog-satiety-2b-mobility.jpg"
+	},
+	"/media/royal/dog-rottweiler-puppy.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1d1c2-fyIXteUuOE5QApqksJVhbFNH/Dg\"",
+		"mtime": "2026-12-13T16:26:53.088Z",
+		"size": 119234,
+		"path": "../public/media/royal/dog-rottweiler-puppy.jpg"
 	},
 	"/media/royal/dog-satiety-weight-management-small-dog.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"14aaa-WGqNzWqA8dQhxQvznvBDoSFPhQA\"",
-		"mtime": "2026-12-13T16:09:28.376Z",
+		"mtime": "2026-12-13T16:26:53.092Z",
 		"size": 84650,
 		"path": "../public/media/royal/dog-satiety-weight-management-small-dog.jpg"
 	},
 	"/media/royal/dog-satiety-weight-management.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"150a3-AuMXCFSTi54IU96/loutKenPsBQ\"",
-		"mtime": "2026-12-13T16:09:28.376Z",
+		"mtime": "2026-12-13T16:26:53.092Z",
 		"size": 86179,
 		"path": "../public/media/royal/dog-satiety-weight-management.jpg"
 	},
 	"/media/royal/dog-schnauzer-puppy.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1dd43-X8QBNn8fNEZE3c+MvAWc2KqmzIs\"",
-		"mtime": "2026-12-13T16:09:28.376Z",
+		"mtime": "2026-12-13T16:26:53.092Z",
 		"size": 122179,
 		"path": "../public/media/royal/dog-schnauzer-puppy.jpg"
 	},
 	"/media/royal/dog-sensitivity-control.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"14abd-kRxAEpM3pvCBNq0Pt+fqLbUN4pY\"",
-		"mtime": "2026-12-13T16:09:28.380Z",
+		"mtime": "2026-12-13T16:26:53.092Z",
 		"size": 84669,
 		"path": "../public/media/royal/dog-sensitivity-control.jpg"
 	},
 	"/media/royal/dog-shih-tzu-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1cde7-lwL36pKtJjbVXDjdCm5gMVhJIwo\"",
-		"mtime": "2026-12-13T16:09:28.380Z",
+		"mtime": "2026-12-13T16:26:53.092Z",
 		"size": 118247,
 		"path": "../public/media/royal/dog-shih-tzu-adult.jpg"
 	},
 	"/media/royal/dog-shih-tzu-puppy.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1d24b-M8Apaw26NYgDdi+3x+UehuI9sd8\"",
-		"mtime": "2026-12-13T16:09:28.380Z",
+		"mtime": "2026-12-13T16:26:53.096Z",
 		"size": 119371,
 		"path": "../public/media/royal/dog-shih-tzu-puppy.jpg"
 	},
 	"/media/royal/dog-skin-care-small-dog.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"138e2-YmPYp6TLjJIZyGMeMkXeRfoB89w\"",
-		"mtime": "2026-12-13T16:09:28.380Z",
+		"mtime": "2026-12-13T16:26:53.092Z",
 		"size": 80098,
 		"path": "../public/media/royal/dog-skin-care-small-dog.jpg"
 	},
-	"/media/royal/dog-standard.jpg": {
+	"/media/royal/dog-skin-care.jpg": {
 		"type": "image/jpeg",
-		"etag": "\"1e28b-JaMIwQdSpd6Yk5AbIgg8slYo3yw\"",
-		"mtime": "2026-12-13T16:09:28.380Z",
-		"size": 123531,
-		"path": "../public/media/royal/dog-standard.jpg"
+		"etag": "\"fc88-B9DLje2243miistXgUbVfNMZJz4\"",
+		"mtime": "2026-12-13T16:26:53.096Z",
+		"size": 64648,
+		"path": "../public/media/royal/dog-skin-care.jpg"
 	},
 	"/media/royal/dog-starter-mother-26-babydog-giant.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"20edf-Nxk0o5y5FH7kKRTvxMlVE3HISOk\"",
-		"mtime": "2026-12-13T16:09:28.384Z",
+		"mtime": "2026-12-13T16:26:53.096Z",
 		"size": 134879,
 		"path": "../public/media/royal/dog-starter-mother-26-babydog-giant.jpg"
 	},
 	"/media/royal/dog-starter-mother-26-babydog-maxi.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"228c3-7FzdurXSwMR8jIELcUgTkY9m+no\"",
-		"mtime": "2026-12-13T16:09:28.380Z",
+		"mtime": "2026-12-13T16:26:53.096Z",
 		"size": 141507,
 		"path": "../public/media/royal/dog-starter-mother-26-babydog-maxi.jpg"
+	},
+	"/media/royal/dog-standard.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1e28b-JaMIwQdSpd6Yk5AbIgg8slYo3yw\"",
+		"mtime": "2026-12-13T16:26:53.092Z",
+		"size": 123531,
+		"path": "../public/media/royal/dog-standard.jpg"
 	},
 	"/media/royal/dog-starter-mother-26-babydog-medium.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"21147-qVDOP6nAxvPAlaSadttd073I/iw\"",
-		"mtime": "2026-12-13T16:09:28.384Z",
+		"mtime": "2026-12-13T16:26:53.100Z",
 		"size": 135495,
 		"path": "../public/media/royal/dog-starter-mother-26-babydog-medium.jpg"
-	},
-	"/media/royal/dog-starter-mother-26-babydog-mini.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"20212-CJ7mKCj6eZt0TudQbmCK3PILmjQ\"",
-		"mtime": "2026-12-13T16:09:28.380Z",
-		"size": 131602,
-		"path": "../public/media/royal/dog-starter-mother-26-babydog-mini.jpg"
 	},
 	"/media/royal/dog-urinary-so-2b-hypoallergenic.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"16e54-8NJguh6ca+D5d52xFiD8bSNOi5Q\"",
-		"mtime": "2026-12-13T16:09:28.380Z",
+		"mtime": "2026-12-13T16:26:53.096Z",
 		"size": 93780,
 		"path": "../public/media/royal/dog-urinary-so-2b-hypoallergenic.jpg"
+	},
+	"/media/royal/dog-starter-mother-26-babydog-mini.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"20212-CJ7mKCj6eZt0TudQbmCK3PILmjQ\"",
+		"mtime": "2026-12-13T16:26:53.096Z",
+		"size": 131602,
+		"path": "../public/media/royal/dog-starter-mother-26-babydog-mini.jpg"
 	},
 	"/media/royal/dog-urinary-so-2b-satiety.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"16560-jTWSGgYUmNZICVohBhKbFLGgQ0o\"",
-		"mtime": "2026-12-13T16:09:28.384Z",
+		"mtime": "2026-12-13T16:26:53.100Z",
 		"size": 91488,
 		"path": "../public/media/royal/dog-urinary-so-2b-satiety.jpg"
 	},
 	"/media/royal/dog-urinary-so-ageing-7-2b.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"163e8-ZQpQtXehR9x1PDW0pxrKODXSkxw\"",
-		"mtime": "2026-12-13T16:09:28.384Z",
+		"mtime": "2026-12-13T16:26:53.100Z",
 		"size": 91112,
 		"path": "../public/media/royal/dog-urinary-so-ageing-7-2b.jpg"
-	},
-	"/media/royal/dog-urinary-so-moderate-calorie.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"1701c-1jB7tV0+I6yUsGriT4UqsMs/ORk\"",
-		"mtime": "2026-12-13T16:09:28.384Z",
-		"size": 94236,
-		"path": "../public/media/royal/dog-urinary-so-moderate-calorie.jpg"
 	},
 	"/media/royal/dog-urinary-so-small-dog.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"15415-Zltf/xvvM1tKkAXzaG7D4YSN32s\"",
-		"mtime": "2026-12-13T16:09:28.384Z",
+		"mtime": "2026-12-13T16:26:53.100Z",
 		"size": 87061,
 		"path": "../public/media/royal/dog-urinary-so-small-dog.jpg"
-	},
-	"/media/royal/dog-urinary-uc.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"15cc0-Akaj7N5wUIeDkcKLTl2HDm4giAY\"",
-		"mtime": "2026-12-13T16:09:28.388Z",
-		"size": 89280,
-		"path": "../public/media/royal/dog-urinary-uc.jpg"
-	},
-	"/media/royal/dog-west-highland-white-terrier-adult.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"1c947-gNtQiJeuuCtr21g5bdyM+cfqkL8\"",
-		"mtime": "2026-12-13T16:09:28.388Z",
-		"size": 117063,
-		"path": "../public/media/royal/dog-west-highland-white-terrier-adult.jpg"
 	},
 	"/media/royal/dog-urinary-so.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"17914-qgtksqnPPLCpXzL4H6gc9LgqXDE\"",
-		"mtime": "2026-12-13T16:09:28.388Z",
+		"mtime": "2026-12-13T16:26:53.100Z",
 		"size": 96532,
 		"path": "../public/media/royal/dog-urinary-so.jpg"
+	},
+	"/media/royal/dog-urinary-so-moderate-calorie.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1701c-1jB7tV0+I6yUsGriT4UqsMs/ORk\"",
+		"mtime": "2026-12-13T16:26:53.100Z",
+		"size": 94236,
+		"path": "../public/media/royal/dog-urinary-so-moderate-calorie.jpg"
+	},
+	"/media/royal/dog-urinary-uc.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"15cc0-Akaj7N5wUIeDkcKLTl2HDm4giAY\"",
+		"mtime": "2026-12-13T16:26:53.100Z",
+		"size": 89280,
+		"path": "../public/media/royal/dog-urinary-uc.jpg"
 	},
 	"/media/royal/dog-x-small-adult-8-2b.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"11a10-75H5GIdE9FGgRdjjEE2mF5fSDb0\"",
-		"mtime": "2026-12-13T16:09:28.388Z",
+		"mtime": "2026-12-13T16:26:53.100Z",
 		"size": 72208,
 		"path": "../public/media/royal/dog-x-small-adult-8-2b.jpg"
 	},
-	"/media/royal/dog-x-small-adult.jpg": {
+	"/media/royal/dog-west-highland-white-terrier-adult.jpg": {
 		"type": "image/jpeg",
-		"etag": "\"1149b-/lE+XNb08a5e3FFF8vdxaz+KAVY\"",
-		"mtime": "2026-12-13T16:09:28.392Z",
-		"size": 70811,
-		"path": "../public/media/royal/dog-x-small-adult.jpg"
+		"etag": "\"1c947-gNtQiJeuuCtr21g5bdyM+cfqkL8\"",
+		"mtime": "2026-12-13T16:26:53.100Z",
+		"size": 117063,
+		"path": "../public/media/royal/dog-west-highland-white-terrier-adult.jpg"
 	},
 	"/media/royal/dog-x-small-ageing-12-2b.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"12079-0gOFC8RdNV4rPNr2urb6phKoBlk\"",
-		"mtime": "2026-12-13T16:09:28.388Z",
+		"mtime": "2026-12-13T16:26:53.100Z",
 		"size": 73849,
 		"path": "../public/media/royal/dog-x-small-ageing-12-2b.jpg"
-	},
-	"/media/royal/dog-x-small-light-weight-care.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"1ba75-9ekH3qPTipe8x9k5EKQCntD93to\"",
-		"mtime": "2026-12-13T16:09:28.392Z",
-		"size": 113269,
-		"path": "../public/media/royal/dog-x-small-light-weight-care.jpg"
 	},
 	"/media/royal/dog-yorkshire-terrier-8-2b.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1de83-trb92uTqLz4pD/+KDxmkRo4LmY4\"",
-		"mtime": "2026-12-13T16:09:28.392Z",
+		"mtime": "2026-12-13T16:26:53.104Z",
 		"size": 122499,
 		"path": "../public/media/royal/dog-yorkshire-terrier-8-2b.jpg"
 	},
 	"/media/royal/dog-yorkshire-terrier-adult.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1cfce-Csb2KIKWMOg9W8+kXDh24GDMGLo\"",
-		"mtime": "2026-12-13T16:09:28.392Z",
+		"mtime": "2026-12-13T16:26:53.104Z",
 		"size": 118734,
 		"path": "../public/media/royal/dog-yorkshire-terrier-adult.jpg"
 	},
 	"/media/royal/dog-yorkshire-terrier-puppy.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"1d020-zAF7v+qplkRrO5Xxgp6svDL6EB0\"",
-		"mtime": "2026-12-13T16:09:28.396Z",
+		"mtime": "2026-12-13T16:26:53.104Z",
 		"size": 118816,
 		"path": "../public/media/royal/dog-yorkshire-terrier-puppy.jpg"
+	},
+	"/media/royal/dog-x-small-adult.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1149b-/lE+XNb08a5e3FFF8vdxaz+KAVY\"",
+		"mtime": "2026-12-13T16:26:53.104Z",
+		"size": 70811,
+		"path": "../public/media/royal/dog-x-small-adult.jpg"
 	},
 	"/site/brand/logo-en.png": {
 		"type": "image/png",
 		"etag": "\"7435-0Fa9qT21WVzekUU/x0TVTdHO8kA\"",
-		"mtime": "2026-12-13T16:09:28.276Z",
+		"mtime": "2026-12-13T16:26:52.932Z",
 		"size": 29749,
 		"path": "../public/site/brand/logo-en.png"
+	},
+	"/media/royal/dog-x-small-light-weight-care.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1ba75-9ekH3qPTipe8x9k5EKQCntD93to\"",
+		"mtime": "2026-12-13T16:26:53.104Z",
+		"size": 113269,
+		"path": "../public/media/royal/dog-x-small-light-weight-care.jpg"
 	},
 	"/site/fonts/vazirmatn-arabic-400.woff2": {
 		"type": "font/woff2",
 		"etag": "\"5260-dwPyiBtwp8oSHsHihboxM/3GnpQ\"",
-		"mtime": "2026-12-13T16:09:28.276Z",
+		"mtime": "2026-12-13T16:26:52.936Z",
 		"size": 21088,
 		"path": "../public/site/fonts/vazirmatn-arabic-400.woff2"
-	},
-	"/media/royal/dog-skin-care.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"fc88-B9DLje2243miistXgUbVfNMZJz4\"",
-		"mtime": "2026-12-13T16:09:28.380Z",
-		"size": 64648,
-		"path": "../public/media/royal/dog-skin-care.jpg"
 	},
 	"/site/fonts/vazirmatn-arabic-700.woff2": {
 		"type": "font/woff2",
 		"etag": "\"54e0-Xdn3XJ0p83u/1ib4DhO4ofpbJtM\"",
-		"mtime": "2026-12-13T16:09:28.292Z",
+		"mtime": "2026-12-13T16:26:52.932Z",
 		"size": 21728,
 		"path": "../public/site/fonts/vazirmatn-arabic-700.woff2"
 	},
 	"/site/shop/hero-cat.png": {
 		"type": "image/png",
 		"etag": "\"1d811-rDjIhkD/So2sGAlZ2S4cpqfNfmc\"",
-		"mtime": "2026-12-13T16:09:28.280Z",
+		"mtime": "2026-12-13T16:26:52.940Z",
 		"size": 120849,
 		"path": "../public/site/shop/hero-cat.png"
 	},
 	"/site/shop/hero-dog.png": {
 		"type": "image/png",
 		"etag": "\"23671-wJ4aKzJlgZLdlbOA64SqgCfMr1g\"",
-		"mtime": "2026-12-13T16:09:28.292Z",
+		"mtime": "2026-12-13T16:26:52.932Z",
 		"size": 145009,
 		"path": "../public/site/shop/hero-dog.png"
-	},
-	"/site/shop/hero-plate.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"54db-+eFeU0uo0s1/NgVkwuCTMxCsL+s\"",
-		"mtime": "2026-12-13T16:09:28.292Z",
-		"size": 21723,
-		"path": "../public/site/shop/hero-plate.jpg"
-	},
-	"/__grok/install/styles.css": {
-		"type": "text/css; charset=utf-8",
-		"etag": "\"1a3d-VUsWOMAheo1/P30EqU5qaIkyvIQ\"",
-		"mtime": "2026-12-13T16:09:28.276Z",
-		"size": 6717,
-		"path": "../public/__grok/install/styles.css"
 	},
 	"/__grok/install/assets/homescreen/glass-puzzle.svg": {
 		"type": "image/svg+xml",
 		"etag": "\"713-AP2wG8KChAGjse1Fn+f/+vDN+sQ\"",
-		"mtime": "2026-12-13T16:09:28.292Z",
+		"mtime": "2026-12-13T16:26:52.936Z",
 		"size": 1811,
 		"path": "../public/__grok/install/assets/homescreen/glass-puzzle.svg"
 	},
 	"/__grok/install/assets/homescreen/glass-share.svg": {
 		"type": "image/svg+xml",
 		"etag": "\"954-jb3ATcKjqgMOYrA/4w1v21j0Jvg\"",
-		"mtime": "2026-12-13T16:09:28.392Z",
+		"mtime": "2026-12-13T16:26:53.104Z",
 		"size": 2388,
 		"path": "../public/__grok/install/assets/homescreen/glass-share.svg"
 	},
 	"/__grok/install/assets/homescreen/logo-grok.svg": {
 		"type": "image/svg+xml",
 		"etag": "\"423-5mXO+yh9KW40jM3to5JlWPhxNK8\"",
-		"mtime": "2026-12-13T16:09:28.392Z",
+		"mtime": "2026-12-13T16:26:53.104Z",
 		"size": 1059,
 		"path": "../public/__grok/install/assets/homescreen/logo-grok.svg"
 	},
 	"/__grok/install/assets/homescreen/ob-ipad.png": {
 		"type": "image/png",
 		"etag": "\"18dd3-wlRwrpmBImStuiu+4poVz7ANin4\"",
-		"mtime": "2026-12-13T16:09:28.396Z",
+		"mtime": "2026-12-13T16:26:53.108Z",
 		"size": 101843,
 		"path": "../public/__grok/install/assets/homescreen/ob-ipad.png"
 	},
 	"/__grok/install/assets/homescreen/ob-phone.png": {
 		"type": "image/png",
 		"etag": "\"194bc-oZradWHIHO68q2glHU0Gk5ttpWA\"",
-		"mtime": "2026-12-13T16:09:28.396Z",
+		"mtime": "2026-12-13T16:26:53.108Z",
 		"size": 103612,
 		"path": "../public/__grok/install/assets/homescreen/ob-phone.png"
 	},
 	"/__grok/install/assets/homescreen/plus.svg": {
 		"type": "image/svg+xml",
 		"etag": "\"961-sSBPunx/13vbMNAlPxb7UeO3l3A\"",
-		"mtime": "2026-12-13T16:09:28.396Z",
+		"mtime": "2026-12-13T16:26:53.104Z",
 		"size": 2401,
 		"path": "../public/__grok/install/assets/homescreen/plus.svg"
+	},
+	"/site/shop/hero-plate.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"54db-+eFeU0uo0s1/NgVkwuCTMxCsL+s\"",
+		"mtime": "2026-12-13T16:26:52.936Z",
+		"size": 21723,
+		"path": "../public/site/shop/hero-plate.jpg"
 	}
 };
 //#endregion
