@@ -1,0 +1,1557 @@
+import { i as __toESM } from "../_runtime.mjs";
+import { _ as weightLabel, a as addressText, c as formatPhone, f as parseMoney, h as toman, i as STATUS_ORDER, m as speciesLabel, n as PAY_LABEL, o as categoryLabel, r as STATUS_LABEL, t as CATEGORIES, u as num, v as when } from "./format-B8vmvxiQ.mjs";
+import { Z as require_react, w as require_jsx_runtime } from "../_libs/@tanstack/react-router+[...].mjs";
+import { a as saveSms, o as smsStatus, s as useShop } from "./store-CmxBIRqf.mjs";
+import { a as Shell, c as fieldClass, d as useProducts, n as Field, o as areaClass, t as Button } from "./shell-CfCxHEOc.mjs";
+import { n as shrinkPhoto, t as aparatEmbed } from "./media-DjlbbgwB.mjs";
+import { a as showShamsi } from "./shamsi-CcSaA_Ag.mjs";
+import { n as adminSession, t as adminEnter } from "./api-DvtCSrvO.mjs";
+//#region node_modules/.nitro/vite/services/ssr/assets/admin-CZHyxpmh.js
+var import_react = /* @__PURE__ */ __toESM(require_react());
+var import_jsx_runtime = require_jsx_runtime();
+var TABS = [
+	{
+		id: "home",
+		label: "نمای کلی"
+	},
+	{
+		id: "products",
+		label: "کالاها"
+	},
+	{
+		id: "orders",
+		label: "سفارش‌ها"
+	},
+	{
+		id: "members",
+		label: "اعضا"
+	},
+	{
+		id: "coupons",
+		label: "تخفیف"
+	},
+	{
+		id: "sms",
+		label: "پیامک"
+	}
+];
+function AdminPage() {
+	const ready = useShop((state) => state.ready);
+	const unlocked = useShop((state) => state.unlocked);
+	const [tab, setTab] = (0, import_react.useState)("home");
+	(0, import_react.useEffect)(() => {
+		adminSession().then((session) => {
+			if (session.ok) useShop.getState().unlock();
+		});
+	}, []);
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Shell, { children: [
+		/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+			className: "text-sm font-semibold text-sea",
+			children: "پنل مدیریت"
+		}),
+		/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", {
+			className: "mt-1 font-display text-5xl",
+			children: "فروشگاه فندق"
+		}),
+		!ready ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+			className: "mt-8 text-muted",
+			children: "در حال باز کردن پنل…"
+		}) : null,
+		ready && !unlocked ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Lock, {}) : null,
+		ready && unlocked ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "mt-5 flex gap-2 overflow-x-auto pb-1",
+				children: [TABS.map((item) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+					type: "button",
+					onClick: () => setTab(item.id),
+					className: `h-11 shrink-0 rounded-full px-4 text-sm font-semibold ${tab === item.id ? "bg-primary text-primary-ink" : "border border-line bg-surface text-ink"}`,
+					children: item.label
+				}, item.id)), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+					type: "button",
+					onClick: () => useShop.getState().lock(),
+					className: "h-11 shrink-0 px-3 text-sm text-muted",
+					children: "قفل"
+				})]
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "mt-6",
+				children: [
+					tab === "home" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Overview, {}) : null,
+					tab === "products" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Products, {}) : null,
+					tab === "orders" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Orders, {}) : null,
+					tab === "members" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Members, {}) : null,
+					tab === "coupons" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Coupons, {}) : null,
+					tab === "sms" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(SmsSettings, {}) : null
+				]
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				className: "mt-8 text-sm text-muted",
+				children: "کالا و سفارش روی همین دستگاه می‌ماند. اتصال پیامک روی سرور می‌ماند."
+			})
+		] }) : null
+	] });
+}
+function Lock() {
+	const [pin, setPin] = (0, import_react.useState)("");
+	const [error, setError] = (0, import_react.useState)("");
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("form", {
+		className: "mt-6 max-w-sm rounded-3xl border border-line bg-surface p-5",
+		onSubmit: (event) => {
+			event.preventDefault();
+			adminEnter({ data: { password: pin } }).then((result) => {
+				if (result.ok) useShop.getState().unlock();
+				else setError(result.error);
+			}).catch(() => setError("ورود انجام نشد. دوباره بزن."));
+		},
+		children: [
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Field, {
+				label: "کلمه ورود",
+				children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+					className: fieldClass,
+					value: pin,
+					onChange: (event) => setPin(event.target.value),
+					dir: "ltr",
+					autoComplete: "off",
+					placeholder: "ADMIN"
+				})
+			}),
+			error ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				className: "mt-3 text-sm text-plum",
+				children: error
+			}) : null,
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+				type: "submit",
+				className: "mt-4 w-full",
+				children: "ورود"
+			})
+		]
+	});
+}
+function Overview() {
+	const orders = useShop((state) => state.orders);
+	const members = useShop((state) => state.members);
+	const products = useProducts();
+	const revenue = orders.filter((order) => order.status !== "cancelled").reduce((sum, order) => sum + order.total, 0);
+	const open = orders.filter((order) => order.status === "new" || order.status === "preparing" || order.status === "shipped").length;
+	const low = products.filter((product) => product.active && product.stock > 0 && product.stock <= 4);
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+		className: "grid gap-4",
+		children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+			className: "grid grid-cols-2 gap-3 lg:grid-cols-4",
+			children: [
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Stat, {
+					label: "فروش ثبت‌شده",
+					value: num(revenue),
+					hint: "تومان"
+				}),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Stat, {
+					label: "سفارش باز",
+					value: num(open),
+					hint: "در جریان"
+				}),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Stat, {
+					label: "اعضای باشگاه",
+					value: num(members.length),
+					hint: "نفر"
+				}),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Stat, {
+					label: "رو به اتمام",
+					value: num(low.length),
+					hint: "کالا"
+				})
+			]
+		}), low.length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+			className: "rounded-3xl border border-line bg-surface p-4 text-sm",
+			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				className: "font-semibold",
+				children: "موجودی کم"
+			}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("ul", {
+				className: "mt-2 grid gap-1 text-muted",
+				children: low.map((product) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", { children: [
+					product.name,
+					" · ",
+					num(product.stock),
+					" عدد"
+				] }, product.id))
+			})]
+		}) : null]
+	});
+}
+function Stat({ label, value, hint }) {
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+		className: "rounded-3xl border border-line bg-surface p-4",
+		children: [
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				className: "text-sm text-muted",
+				children: label
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				className: "mt-2 text-2xl font-semibold tabular-nums",
+				children: value
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				className: "text-xs text-muted",
+				children: hint
+			})
+		]
+	});
+}
+var EMPTY = {
+	id: "",
+	name: "",
+	species: "dog",
+	category: "food",
+	price: "",
+	stock: "10",
+	unit: "عدد",
+	blurb: "",
+	detail: "",
+	sizeRows: [],
+	image: "/shop/d-kibble.jpg",
+	photos: [
+		"",
+		"",
+		""
+	],
+	video: "",
+	video2: "",
+	active: true
+};
+function Products() {
+	const products = useProducts();
+	const extraCategories = useShop((state) => state.categories) ?? [];
+	const hiddenCategories = useShop((state) => state.hiddenCategories) ?? [];
+	const inactiveCategories = useShop((state) => state.inactiveCategories) ?? [];
+	const categories = [...CATEGORIES, ...extraCategories].filter((category) => !hiddenCategories.includes(category.id));
+	const [draft, setDraft] = (0, import_react.useState)(null);
+	const [amount, setAmount] = (0, import_react.useState)("");
+	const [unit, setUnit] = (0, import_react.useState)("kg");
+	const [error, setError] = (0, import_react.useState)("");
+	const [confirmId, setConfirmId] = (0, import_react.useState)(null);
+	const [confirmCategory, setConfirmCategory] = (0, import_react.useState)(null);
+	const [addingCategory, setAddingCategory] = (0, import_react.useState)(false);
+	const [categoryName, setCategoryName] = (0, import_react.useState)("");
+	const [categorySpecies, setCategorySpecies] = (0, import_react.useState)("dog");
+	function save() {
+		if (!draft) return;
+		const price = parseMoney(draft.price);
+		const stock = parseMoney(draft.stock);
+		if (draft.name.trim().length < 2) return setError("نام کالا کوتاه است.");
+		if (!draft.price.trim()) return setError("قیمت را به تومان بنویس.");
+		if (draft.blurb.trim().length < 4) return setError("یک توضیح کوتاه بنویس.");
+		if (draft.video.trim() && !aparatEmbed(draft.video)) return setError("لینک اول آپارات نیست.");
+		if (draft.video2.trim() && !aparatEmbed(draft.video2)) return setError("لینک دوم آپارات نیست.");
+		const next = {
+			name: draft.name.trim(),
+			species: draft.species,
+			category: draft.category,
+			price,
+			stock,
+			unit: draft.unit.trim() || "عدد",
+			blurb: draft.blurb.trim(),
+			detail: draft.detail.trim() || draft.blurb.trim(),
+			sizes: draft.sizeRows.map((row) => row.label),
+			inactiveSizes: draft.sizeRows.filter((row) => !row.active).map((row) => row.label),
+			image: draft.photos.find(Boolean) || draft.image,
+			photos: draft.photos,
+			video: draft.video.trim(),
+			video2: draft.video2.trim(),
+			active: draft.active
+		};
+		if (draft.id) useShop.getState().patchProduct(draft.id, next);
+		else useShop.getState().addProduct(next);
+		setDraft(null);
+		setError("");
+	}
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+		className: "grid gap-4",
+		children: [
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "flex items-center gap-2 overflow-x-auto pb-1",
+				children: [categories.map((category) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+					className: "inline-flex h-11 shrink-0 items-center gap-2 rounded-full border border-line bg-surface px-3 text-sm",
+					children: [
+						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: [
+							category.label,
+							animalOf(category) ? ` · ${speciesLabel(animalOf(category))}` : "",
+							inactiveCategories.includes(category.id) ? " · غیرفعال" : ""
+						] }),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+							type: "button",
+							className: `h-8 rounded-full px-2.5 text-xs ${inactiveCategories.includes(category.id) ? "border border-line text-muted" : "bg-primary text-primary-ink"}`,
+							onClick: () => useShop.getState().setCategoryActive(category.id, inactiveCategories.includes(category.id)),
+							children: inactiveCategories.includes(category.id) ? "غیرفعال" : "فعال"
+						}),
+						confirmCategory === category.id ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "مطمئنی؟" }),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+								type: "button",
+								className: "font-semibold text-plum",
+								onClick: () => {
+									useShop.getState().removeCategory(category.id);
+									setConfirmCategory(null);
+								},
+								children: "بله، حذف شود"
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+								type: "button",
+								className: "text-muted",
+								onClick: () => setConfirmCategory(null),
+								children: "نه"
+							})
+						] }) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+							type: "button",
+							className: "text-muted",
+							onClick: () => setConfirmCategory(category.id),
+							children: "حذف"
+						})
+					]
+				}, category.id)), addingCategory ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("form", {
+					className: "flex shrink-0 gap-2",
+					onSubmit: (event) => {
+						event.preventDefault();
+						const result = useShop.getState().addCategory(categoryName, categorySpecies);
+						if (!result.ok) {
+							setError(result.error);
+							return;
+						}
+						setCategoryName("");
+						setCategorySpecies("dog");
+						setAddingCategory(false);
+						setError("");
+					},
+					children: [
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+							className: fieldClass,
+							value: categoryName,
+							onChange: (event) => setCategoryName(event.target.value),
+							placeholder: "نام دسته",
+							"aria-label": "نام دسته"
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("select", {
+							className: fieldClass,
+							value: categorySpecies,
+							"aria-label": "برای کدام حیوان",
+							onChange: (event) => setCategorySpecies(event.target.value),
+							children: [
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+									value: "dog",
+									children: "سگ"
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+									value: "cat",
+									children: "گربه"
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+									value: "both",
+									children: "هر دو"
+								})
+							]
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+							type: "submit",
+							children: "بساز"
+						})
+					]
+				}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+					type: "button",
+					"aria-label": "دسته جدید",
+					onClick: () => setAddingCategory(true),
+					className: "grid h-11 w-11 shrink-0 place-items-center rounded-full bg-primary text-xl font-semibold text-primary-ink",
+					children: "+"
+				})]
+			}),
+			draft ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("form", {
+				className: "grid gap-3 rounded-3xl border border-line bg-surface p-4",
+				onSubmit: (event) => {
+					event.preventDefault();
+					save();
+				},
+				children: [
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
+						className: "font-display text-3xl",
+						children: draft.id ? "ویرایش کالا" : "کالای تازه"
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Field, {
+						label: "نام",
+						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+							className: fieldClass,
+							value: draft.name,
+							onChange: (event) => setDraft({
+								...draft,
+								name: event.target.value
+							})
+						})
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						className: "grid gap-3 sm:grid-cols-2",
+						children: [
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Field, {
+								label: "برای",
+								children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("select", {
+									className: fieldClass,
+									value: draft.species,
+									onChange: (event) => setDraft({
+										...draft,
+										species: event.target.value
+									}),
+									children: [
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+											value: "dog",
+											children: "سگ"
+										}),
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+											value: "cat",
+											children: "گربه"
+										}),
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+											value: "both",
+											children: "هر دو"
+										})
+									]
+								})
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Field, {
+								label: "دسته",
+								children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("select", {
+									className: fieldClass,
+									value: draft.category,
+									onChange: (event) => setDraft({
+										...draft,
+										category: event.target.value
+									}),
+									children: categories.filter((category) => {
+										const kind = animalOf(category) ?? "both";
+										return draft.species === "both" || kind === "both" || kind === draft.species;
+									}).map((category) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("option", {
+										value: category.id,
+										children: [category.label, animalOf(category) ? ` · ${speciesLabel(animalOf(category))}` : ""]
+									}, category.id))
+								})
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Field, {
+								label: "قیمت، تومان",
+								children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+									className: fieldClass,
+									inputMode: "numeric",
+									value: draft.price,
+									onChange: (event) => setDraft({
+										...draft,
+										price: event.target.value
+									})
+								})
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Field, {
+								label: "موجودی",
+								children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+									className: fieldClass,
+									inputMode: "numeric",
+									value: draft.stock,
+									onChange: (event) => setDraft({
+										...draft,
+										stock: event.target.value
+									})
+								})
+							})
+						]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Field, {
+						label: "واحد",
+						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+							className: fieldClass,
+							value: draft.unit,
+							onChange: (event) => setDraft({
+								...draft,
+								unit: event.target.value
+							})
+						})
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+							className: "mb-2 text-sm",
+							children: "وزن‌ها"
+						}),
+						draft.sizeRows.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+							className: "text-sm text-muted",
+							children: "وزنی ثبت نشده."
+						}) : null,
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("ul", {
+							className: "grid gap-2",
+							children: draft.sizeRows.map((row) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", {
+								className: "flex flex-wrap items-center gap-2 rounded-2xl border border-line px-3 py-2",
+								children: [
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+										className: "min-w-0 flex-1 text-sm",
+										children: row.label
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+										type: "button",
+										className: `h-10 rounded-full px-3 text-sm ${row.active ? "bg-primary text-primary-ink" : "border border-line text-muted"}`,
+										onClick: () => setDraft({
+											...draft,
+											sizeRows: draft.sizeRows.map((item) => item.label === row.label ? {
+												...item,
+												active: !item.active
+											} : item)
+										}),
+										children: row.active ? "فعال" : "غیرفعال"
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+										type: "button",
+										className: "h-10 px-2 text-sm text-muted",
+										onClick: () => setDraft({
+											...draft,
+											sizeRows: draft.sizeRows.filter((item) => item.label !== row.label)
+										}),
+										children: "حذف"
+									})
+								]
+							}, row.label))
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+							className: "mt-2 flex flex-wrap gap-2",
+							children: [
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+									className: fieldClass,
+									inputMode: "decimal",
+									value: amount,
+									placeholder: unit === "bulk" ? "اختیاری" : "مقدار",
+									"aria-label": "مقدار وزن",
+									onChange: (event) => setAmount(event.target.value)
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("select", {
+									className: fieldClass,
+									value: unit,
+									"aria-label": "واحد وزن",
+									onChange: (event) => setUnit(event.target.value),
+									children: [
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+											value: "g",
+											children: "گرم"
+										}),
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+											value: "kg",
+											children: "کیلو"
+										}),
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+											value: "bulk",
+											children: "فله"
+										})
+									]
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+									type: "button",
+									onClick: () => {
+										const label = weightLabel(amount, unit);
+										if (!label) return setError("مقدار وزن را بنویس.");
+										if (draft.sizeRows.some((row) => row.label === label)) return setError("این وزن هست.");
+										setDraft({
+											...draft,
+											sizeRows: [...draft.sizeRows, {
+												label,
+												active: true
+											}]
+										});
+										setAmount("");
+										setError("");
+									},
+									children: "افزودن وزن"
+								})
+							]
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+							className: "mt-1 text-xs text-muted",
+							children: "گرم یا کیلو را خودت بنویس. برای فروش فله، واحد فله را بزن؛ اگر مقدار بگذاری مثلاً فله ۲ کیلو می‌شود."
+						})
+					] }),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Field, {
+						label: "توضیح کوتاه",
+						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("textarea", {
+							className: areaClass,
+							value: draft.blurb,
+							onChange: (event) => setDraft({
+								...draft,
+								blurb: event.target.value
+							})
+						})
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Field, {
+						label: "جزئیات، اختیاری",
+						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("textarea", {
+							className: areaClass,
+							value: draft.detail,
+							onChange: (event) => setDraft({
+								...draft,
+								detail: event.target.value
+							})
+						})
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+						className: "grid gap-3 sm:grid-cols-3",
+						children: draft.photos.map((photo, index) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Field, {
+							label: `عکس ${index + 1}`,
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+								className: fieldClass,
+								type: "file",
+								accept: "image/*",
+								onChange: (event) => {
+									const file = event.target.files?.[0];
+									if (!file) return;
+									shrinkPhoto(file).then((src) => {
+										const photos = [...draft.photos];
+										photos[index] = src;
+										setDraft({
+											...draft,
+											photos,
+											image: photos.find(Boolean) || draft.image
+										});
+										setError("");
+									}).catch((reason) => setError(reason.message));
+								}
+							}), photo ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
+								src: photo,
+								alt: "",
+								className: "mt-2 h-20 w-20 rounded-xl object-cover"
+							}) : null]
+						}, index))
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Field, {
+						label: "لینک آپارات ۱",
+						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+							className: fieldClass,
+							dir: "ltr",
+							value: draft.video,
+							placeholder: "https://www.aparat.com/v/...",
+							onChange: (event) => setDraft({
+								...draft,
+								video: event.target.value
+							})
+						})
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Field, {
+						label: "لینک آپارات ۲",
+						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+							className: fieldClass,
+							dir: "ltr",
+							value: draft.video2,
+							placeholder: "https://www.aparat.com/v/...",
+							onChange: (event) => setDraft({
+								...draft,
+								video2: event.target.value
+							})
+						})
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						className: "flex flex-wrap gap-2",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+							type: "button",
+							className: `h-11 rounded-full px-4 text-sm ${draft.active ? "bg-primary text-primary-ink" : "border border-line"}`,
+							onClick: () => setDraft({
+								...draft,
+								active: true
+							}),
+							children: "فعال"
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+							type: "button",
+							className: `h-11 rounded-full px-4 text-sm ${draft.active ? "border border-line" : "bg-primary text-primary-ink"}`,
+							onClick: () => setDraft({
+								...draft,
+								active: false
+							}),
+							children: "غیرفعال"
+						})]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+						className: "text-xs text-muted",
+						children: "فقط کالای فعال در فروشگاه دیده می‌شود. وزن غیرفعال هم در خرید نیست."
+					}),
+					error ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+						className: "text-sm text-plum",
+						children: error
+					}) : null,
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						className: "flex flex-wrap gap-2",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+							type: "submit",
+							children: draft.id ? "ذخیره" : "افزودن"
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+							type: "button",
+							tone: "ghost",
+							onClick: () => setDraft(null),
+							children: "انصراف"
+						})]
+					})
+				]
+			}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+				type: "button",
+				onClick: () => {
+					setDraft(EMPTY);
+					setError("");
+				},
+				children: "کالای تازه"
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("ul", {
+				className: "grid gap-2",
+				children: products.map((product) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", {
+					className: "flex gap-3 rounded-2xl border border-line bg-surface p-3",
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
+						src: product.image,
+						alt: "",
+						loading: "lazy",
+						decoding: "async",
+						className: "h-16 w-16 shrink-0 rounded-xl object-cover"
+					}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						className: "min-w-0 flex-1",
+						children: [
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+								className: "font-semibold",
+								children: product.name
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
+								className: "text-sm text-muted",
+								children: [
+									speciesLabel(product.species),
+									" · ",
+									categoryLabel(product.category, extraCategories),
+									" · ",
+									toman(product.price),
+									" · ",
+									num(product.stock),
+									" عدد",
+									" · ",
+									product.active ? "فعال" : "غیرفعال"
+								]
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								className: "mt-2 flex flex-wrap gap-2",
+								children: [
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+										type: "button",
+										className: `h-10 rounded-full px-3 text-sm ${product.active ? "bg-primary text-primary-ink" : "border border-line text-muted"}`,
+										onClick: () => useShop.getState().patchProduct(product.id, { active: !product.active }),
+										children: product.active ? "فعال" : "غیرفعال"
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+										type: "button",
+										className: "h-10 rounded-full border border-line px-3 text-sm",
+										onClick: () => {
+											setDraft({
+												id: product.id,
+												name: product.name,
+												species: product.species,
+												category: product.category,
+												price: String(product.price),
+												stock: String(product.stock),
+												unit: product.unit,
+												blurb: product.blurb,
+												detail: product.detail,
+												sizeRows: (product.sizes ?? []).map((label) => ({
+													label,
+													active: !(product.inactiveSizes ?? []).includes(label)
+												})),
+												image: product.image,
+												photos: [
+													product.photos?.[0] ?? "",
+													product.photos?.[1] ?? "",
+													product.photos?.[2] ?? ""
+												],
+												video: product.video ?? "",
+												video2: product.video2 ?? "",
+												active: product.active
+											});
+											setError("");
+										},
+										children: "ویرایش"
+									}),
+									confirmId === product.id ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+										type: "button",
+										className: "h-10 rounded-full bg-primary px-3 text-sm text-primary-ink",
+										onClick: () => {
+											useShop.getState().removeProduct(product.id);
+											setConfirmId(null);
+										},
+										children: "بله، حذف شود"
+									}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+										type: "button",
+										className: "h-10 px-3 text-sm text-muted",
+										onClick: () => setConfirmId(product.id),
+										children: "حذف"
+									})
+								]
+							})
+						]
+					})]
+				}, product.id))
+			})
+		]
+	});
+}
+function animalOf(category) {
+	return category.species === "dog" || category.species === "cat" || category.species === "both" ? category.species : null;
+}
+function Orders() {
+	const orders = useShop((state) => state.orders);
+	const [filter, setFilter] = (0, import_react.useState)("all");
+	const shown = orders.filter((order) => filter === "all" || order.status === filter);
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+		className: "flex gap-2 overflow-x-auto pb-3",
+		children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Filter, {
+			on: filter === "all",
+			onClick: () => setFilter("all"),
+			children: "همه"
+		}), STATUS_ORDER.map((status) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Filter, {
+			on: filter === status,
+			onClick: () => setFilter(status),
+			children: STATUS_LABEL[status]
+		}, status))]
+	}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("ul", {
+		className: "grid gap-3",
+		children: shown.map((order) => {
+			return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", {
+				className: "rounded-3xl border border-line bg-surface p-4",
+				children: [
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						className: "flex flex-wrap items-center justify-between gap-2",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+							className: "font-semibold",
+							children: order.name
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+							dir: "ltr",
+							className: "text-sm text-muted",
+							children: order.id
+						})]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
+						className: "mt-1 text-sm text-muted",
+						children: [
+							when(order.createdAt),
+							" · ",
+							PAY_LABEL[order.pay],
+							" · ",
+							toman(order.total)
+						]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+						className: "mt-1 text-sm text-muted",
+						children: order.address
+					}),
+					order.note ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
+						className: "mt-1 text-sm",
+						children: ["یادداشت: ", order.note]
+					}) : null,
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("ul", {
+						className: "mt-2 text-sm",
+						children: order.items.map((item) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", { children: [
+							item.name,
+							" × ",
+							num(item.qty)
+						] }, item.productId))
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("label", {
+						className: "mt-3 block text-sm text-muted",
+						children: ["وضعیت", /* @__PURE__ */ (0, import_jsx_runtime.jsx)("select", {
+							className: `${fieldClass} mt-2`,
+							value: order.status,
+							onChange: (event) => useShop.getState().setStatus(order.id, event.target.value),
+							children: STATUS_ORDER.map((status) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+								value: status,
+								children: STATUS_LABEL[status]
+							}, status))
+						})]
+					})
+				]
+			}, order.id);
+		})
+	})] });
+}
+function Filter({ on, children, onClick }) {
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+		type: "button",
+		onClick,
+		className: `h-10 shrink-0 rounded-full px-3 text-sm ${on ? "bg-ink text-surface" : "border border-line bg-surface"}`,
+		children
+	});
+}
+function Members() {
+	const members = useShop((state) => state.members) ?? [];
+	const orders = useShop((state) => state.orders) ?? [];
+	const [q, setQ] = (0, import_react.useState)("");
+	const [pet, setPet] = (0, import_react.useState)("all");
+	const [ownerSex, setOwnerSex] = (0, import_react.useState)("all");
+	const [petSex, setPetSex] = (0, import_react.useState)("all");
+	const [province, setProvince] = (0, import_react.useState)("all");
+	const [city, setCity] = (0, import_react.useState)("all");
+	const [breed, setBreed] = (0, import_react.useState)("all");
+	const [sort, setSort] = (0, import_react.useState)("latest");
+	const [invoice, setInvoice] = (0, import_react.useState)(null);
+	const index = (0, import_react.useMemo)(() => {
+		const byPhone = /* @__PURE__ */ new Map();
+		const byId = /* @__PURE__ */ new Map();
+		for (const order of orders) {
+			byId.set(order.id, order);
+			const row = byPhone.get(order.phone) ?? {
+				count: 0,
+				last: 0,
+				orders: []
+			};
+			row.orders.push(order);
+			if (order.status !== "cancelled") {
+				row.count += 1;
+				const time = Date.parse(order.createdAt) || 0;
+				if (time > row.last) row.last = time;
+			}
+			byPhone.set(order.phone, row);
+		}
+		return {
+			byPhone,
+			byId
+		};
+	}, [orders]);
+	const cards = (0, import_react.useMemo)(() => members.map((member) => ({
+		member,
+		text: [
+			member.phone,
+			member.name,
+			member.nationalId,
+			member.address,
+			member.province,
+			member.city,
+			member.birth,
+			member.petName,
+			member.breed,
+			member.petAge,
+			member.petBirth,
+			member.petSpecies === "dog" ? "سگ" : member.petSpecies === "cat" ? "گربه" : "",
+			member.ownerGender === "female" ? "زن" : member.ownerGender === "male" ? "مرد" : "",
+			member.petGender === "female" ? "ماده" : member.petGender === "male" ? "نر" : ""
+		].filter(Boolean).join(" ")
+	})), [members]);
+	const provinces = (0, import_react.useMemo)(() => [...new Set(members.map((member) => member.province).filter(Boolean))], [members]);
+	const cities = (0, import_react.useMemo)(() => [...new Set(members.filter((member) => province === "all" || member.province === province).map((member) => member.city).filter(Boolean))], [members, province]);
+	const breeds = (0, import_react.useMemo)(() => [...new Set(members.map((member) => member.breed).filter(Boolean))], [members]);
+	const query = q.trim();
+	const shown = cards.filter(({ member, text }) => {
+		if (pet !== "all" && member.petSpecies !== pet) return false;
+		if (ownerSex !== "all" && member.ownerGender !== ownerSex) return false;
+		if (petSex !== "all" && member.petGender !== petSex) return false;
+		if (province !== "all" && member.province !== province) return false;
+		if (city !== "all" && member.city !== city) return false;
+		if (breed !== "all" && member.breed !== breed) return false;
+		return !query || text.includes(query);
+	}).sort((a, b) => {
+		const left = index.byPhone.get(a.member.phone);
+		const right = index.byPhone.get(b.member.phone);
+		if (sort === "most") return (right?.count ?? 0) - (left?.count ?? 0);
+		return (right?.last ?? 0) - (left?.last ?? 0);
+	});
+	const open = invoice ? index.byId.get(invoice) ?? null : null;
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+		className: "grid gap-4",
+		children: [
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+				className: fieldClass,
+				value: q,
+				onChange: (event) => setQ(event.target.value),
+				placeholder: "جستجو در همهٔ مشخصات",
+				"aria-label": "جستجو"
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "grid gap-2 sm:grid-cols-3",
+				children: [
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("select", {
+						className: fieldClass,
+						value: pet,
+						onChange: (event) => setPet(event.target.value),
+						"aria-label": "نوع حیوان",
+						children: [
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+								value: "all",
+								children: "همهٔ حیوان‌ها"
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+								value: "dog",
+								children: "سگ"
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+								value: "cat",
+								children: "گربه"
+							})
+						]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("select", {
+						className: fieldClass,
+						value: ownerSex,
+						onChange: (event) => setOwnerSex(event.target.value),
+						"aria-label": "جنسیت صاحب",
+						children: [
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+								value: "all",
+								children: "جنسیت صاحب"
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+								value: "female",
+								children: "زن"
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+								value: "male",
+								children: "مرد"
+							})
+						]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("select", {
+						className: fieldClass,
+						value: petSex,
+						onChange: (event) => setPetSex(event.target.value),
+						"aria-label": "جنسیت حیوان",
+						children: [
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+								value: "all",
+								children: "جنسیت حیوان"
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+								value: "female",
+								children: "ماده"
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+								value: "male",
+								children: "نر"
+							})
+						]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("select", {
+						className: fieldClass,
+						value: province,
+						onChange: (event) => {
+							setProvince(event.target.value);
+							setCity("all");
+						},
+						"aria-label": "استان",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+							value: "all",
+							children: "همهٔ استان‌ها"
+						}), provinces.map((item) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+							value: item,
+							children: item
+						}, item))]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("select", {
+						className: fieldClass,
+						value: city,
+						onChange: (event) => setCity(event.target.value),
+						"aria-label": "شهر",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+							value: "all",
+							children: "همهٔ شهرها"
+						}), cities.map((item) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+							value: item,
+							children: item
+						}, item))]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("select", {
+						className: fieldClass,
+						value: breed,
+						onChange: (event) => setBreed(event.target.value),
+						"aria-label": "نژاد",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+							value: "all",
+							children: "همهٔ نژادها"
+						}), breeds.map((item) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+							value: item,
+							children: item
+						}, item))]
+					})
+				]
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "flex gap-2",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Filter, {
+					on: sort === "latest",
+					onClick: () => setSort("latest"),
+					children: "آخرین خرید"
+				}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Filter, {
+					on: sort === "most",
+					onClick: () => setSort("most"),
+					children: "بیشترین خرید"
+				})]
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("ul", {
+				className: "grid gap-3",
+				children: shown.map(({ member }) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(MemberRow, {
+					member,
+					orders: index.byPhone.get(member.phone)?.orders ?? [],
+					onInvoice: setInvoice
+				}, member.id))
+			}),
+			shown.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				className: "text-muted",
+				children: "با این مشخصات عضوی نیست."
+			}) : null,
+			open ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Invoice, {
+				order: open,
+				onClose: () => setInvoice(null)
+			}) : null
+		]
+	});
+}
+function MemberRow({ member, orders, onInvoice }) {
+	const [panel, setPanel] = (0, import_react.useState)(null);
+	const all = [...orders].sort((a, b) => Date.parse(b.createdAt) - Date.parse(a.createdAt));
+	const openOrders = all.filter((order) => order.status === "new" || order.status === "preparing" || order.status === "shipped");
+	const shownOrders = panel === "open" ? openOrders : all;
+	function toggle(next) {
+		setPanel((current) => current === next ? null : next);
+	}
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", {
+		className: "rounded-3xl border border-line bg-surface p-4",
+		children: [
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				className: "text-sm text-muted",
+				children: "شماره باشگاه"
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				dir: "ltr",
+				className: "text-left font-semibold",
+				children: formatPhone(member.phone)
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				className: "mt-3 text-sm text-muted",
+				children: "نام و نام خانوادگی"
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				className: "font-semibold",
+				children: member.name
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "mt-4 flex flex-wrap gap-2",
+				children: [
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Filter, {
+						on: panel === "orders",
+						onClick: () => toggle("orders"),
+						children: "سفارش‌ها"
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Filter, {
+						on: panel === "open",
+						onClick: () => toggle("open"),
+						children: "سفارش‌های در حال انجام"
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Filter, {
+						on: panel === "details",
+						onClick: () => toggle("details"),
+						children: "جزئیات بیشتر"
+					})
+				]
+			}),
+			panel === "orders" || panel === "open" ? shownOrders.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				className: "mt-3 text-sm text-muted",
+				children: panel === "open" ? "سفارش بازی نیست." : "هنوز سفارشی نیست."
+			}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("ul", {
+				className: "mt-3 grid gap-2",
+				children: shownOrders.map((order) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("li", { children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+					type: "button",
+					className: "flex w-full items-center justify-between gap-3 rounded-2xl border border-line px-3 py-2 text-sm",
+					onClick: () => onInvoice(order.id),
+					children: [
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: when(order.createdAt) }),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: STATUS_LABEL[order.status] }),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+							className: "tabular-nums",
+							children: toman(order.total)
+						})
+					]
+				}) }, order.id))
+			}) : null,
+			panel === "details" ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("dl", {
+				className: "mt-3",
+				children: [
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Info, {
+						label: "شماره باشگاه",
+						value: formatPhone(member.phone),
+						ltr: true
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Info, {
+						label: "نام و نام خانوادگی",
+						value: member.name
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Info, {
+						label: "ایمیل",
+						value: member.email,
+						ltr: true
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Info, {
+						label: "جنسیت صاحب",
+						value: member.ownerGender === "female" ? "زن" : member.ownerGender === "male" ? "مرد" : ""
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Info, {
+						label: "کد ملی",
+						value: member.nationalId,
+						ltr: true
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Info, {
+						label: "تاریخ تولد صاحب",
+						value: showShamsi(member.birth),
+						ltr: true
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Info, {
+						label: "استان",
+						value: member.province
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Info, {
+						label: "شهر",
+						value: member.city
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Info, {
+						label: "شماره دوم",
+						value: member.phone2 ? formatPhone(member.phone2) : "",
+						ltr: true
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Info, {
+						label: "آدرس",
+						value: member.addresses?.length ? "" : member.address
+					}),
+					(member.addresses ?? []).map((item, index) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Info, {
+						label: `آدرس ${num(index + 1)}`,
+						value: addressText(item)
+					}, item.id)),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Info, {
+						label: "درباره بچه",
+						value: member.petAbout
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Info, {
+						label: "نام پت",
+						value: member.petName
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Info, {
+						label: "نوع پت",
+						value: member.petSpecies === "dog" ? "سگ" : member.petSpecies === "cat" ? "گربه" : ""
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Info, {
+						label: "نژاد پت",
+						value: member.breed
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Info, {
+						label: "جنسیت پت",
+						value: member.petGender === "female" ? "ماده" : member.petGender === "male" ? "نر" : ""
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Info, {
+						label: "تاریخ تولد پت",
+						value: showShamsi(member.petBirth),
+						ltr: true
+					})
+				]
+			}) : null
+		]
+	});
+}
+function Info({ label, value, ltr }) {
+	if (!value) return null;
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+		className: "grid grid-cols-[9rem_1fr] gap-2 border-b border-line py-2 text-sm last:border-b-0",
+		children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("dt", {
+			className: "text-muted",
+			children: label
+		}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("dd", {
+			dir: ltr ? "ltr" : void 0,
+			className: ltr ? "text-left" : void 0,
+			children: value
+		})]
+	});
+}
+function Invoice({ order, onClose }) {
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+		className: "fixed inset-0 z-50 grid place-items-center bg-ink/40 p-4",
+		onClick: onClose,
+		children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+			className: "max-h-[85vh] w-full max-w-lg overflow-y-auto rounded-3xl bg-surface p-5",
+			onClick: (event) => event.stopPropagation(),
+			children: [
+				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					className: "flex items-start justify-between gap-3",
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+						className: "text-sm text-muted",
+						children: "فاکتور"
+					}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+						dir: "ltr",
+						className: "text-left text-lg font-semibold",
+						children: order.id
+					})] }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+						type: "button",
+						className: "text-sm text-muted",
+						onClick: onClose,
+						children: "بستن"
+					})]
+				}),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
+					className: "mt-3 text-sm text-muted",
+					children: [
+						when(order.createdAt),
+						" · ",
+						STATUS_LABEL[order.status],
+						" · ",
+						PAY_LABEL[order.pay]
+					]
+				}),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
+					className: "mt-1 text-sm",
+					children: [
+						order.name,
+						" · ",
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+							dir: "ltr",
+							children: formatPhone(order.phone)
+						})
+					]
+				}),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+					className: "mt-1 text-sm text-muted",
+					children: order.address
+				}),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("ul", {
+					className: "mt-4 grid gap-2 text-sm",
+					children: order.items.map((item) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", {
+						className: "flex justify-between gap-3",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: [
+							item.name,
+							" × ",
+							num(item.qty)
+						] }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+							className: "tabular-nums",
+							children: toman(item.price * item.qty)
+						})]
+					}, item.productId))
+				}),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					className: "mt-4 flex justify-between border-t border-line pt-3 font-semibold",
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "قابل پرداخت" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+						className: "tabular-nums",
+						children: toman(order.total)
+					})]
+				}),
+				order.note ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
+					className: "mt-2 text-sm text-muted",
+					children: ["یادداشت: ", order.note]
+				}) : null
+			]
+		})
+	});
+}
+function Coupons() {
+	const coupons = useShop((state) => state.coupons);
+	const [code, setCode] = (0, import_react.useState)("");
+	const [kind, setKind] = (0, import_react.useState)("percent");
+	const [value, setValue] = (0, import_react.useState)("10");
+	const [min, setMin] = (0, import_react.useState)("200000");
+	const [label, setLabel] = (0, import_react.useState)("");
+	const [error, setError] = (0, import_react.useState)("");
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+		className: "grid gap-4",
+		children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("form", {
+			className: "grid gap-3 rounded-3xl border border-line bg-surface p-4",
+			onSubmit: (event) => {
+				event.preventDefault();
+				const result = useShop.getState().addCoupon({
+					code,
+					kind,
+					value: parseMoney(value),
+					min: parseMoney(min),
+					label: label.trim() || "تخفیف"
+				});
+				if (!result.ok) {
+					setError(result.error);
+					return;
+				}
+				setError("");
+				setCode("");
+				setLabel("");
+			},
+			children: [
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
+					className: "font-display text-3xl",
+					children: "کد تازه"
+				}),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					className: "grid gap-3 sm:grid-cols-2",
+					children: [
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Field, {
+							label: "کد",
+							children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+								className: fieldClass,
+								dir: "ltr",
+								value: code,
+								onChange: (event) => setCode(event.target.value.toUpperCase())
+							})
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Field, {
+							label: "نوع",
+							children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("select", {
+								className: fieldClass,
+								value: kind,
+								onChange: (event) => setKind(event.target.value),
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+									value: "percent",
+									children: "درصد"
+								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
+									value: "fixed",
+									children: "مبلغ ثابت، تومان"
+								})]
+							})
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Field, {
+							label: kind === "percent" ? "درصد" : "مبلغ",
+							children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+								className: fieldClass,
+								inputMode: "numeric",
+								value,
+								onChange: (event) => setValue(event.target.value)
+							})
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Field, {
+							label: "حداقل خرید",
+							children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+								className: fieldClass,
+								inputMode: "numeric",
+								value: min,
+								onChange: (event) => setMin(event.target.value)
+							})
+						})
+					]
+				}),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Field, {
+					label: "شرح کوتاه",
+					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+						className: fieldClass,
+						value: label,
+						onChange: (event) => setLabel(event.target.value)
+					})
+				}),
+				error ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+					className: "text-sm text-plum",
+					children: error
+				}) : null,
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+					type: "submit",
+					children: "ساخت کد"
+				})
+			]
+		}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("ul", {
+			className: "grid gap-2",
+			children: coupons.map((coupon) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", {
+				className: "flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-line bg-surface p-4",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+					className: "font-semibold",
+					dir: "ltr",
+					children: coupon.code
+				}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
+					className: "text-sm text-muted",
+					children: [
+						coupon.label,
+						" · ",
+						coupon.kind === "percent" ? `${num(coupon.value)}٪` : toman(coupon.value),
+						" · از ",
+						toman(coupon.min)
+					]
+				})] }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+					type: "button",
+					className: "h-10 rounded-full border border-line px-3 text-sm",
+					onClick: () => useShop.getState().toggleCoupon(coupon.code),
+					children: coupon.active ? "فعال، خاموش کن" : "خاموش، روشن کن"
+				})]
+			}, coupon.code))
+		})]
+	});
+}
+function SmsSettings() {
+	const [apiKey, setApiKey] = (0, import_react.useState)("");
+	const [templateId, setTemplateId] = (0, import_react.useState)("");
+	const [param, setParam] = (0, import_react.useState)("CODE");
+	const [hint, setHint] = (0, import_react.useState)("");
+	const [error, setError] = (0, import_react.useState)("");
+	const [saved, setSaved] = (0, import_react.useState)(false);
+	const [busy, setBusy] = (0, import_react.useState)(false);
+	(0, import_react.useEffect)(() => {
+		smsStatus().then((status) => {
+			setTemplateId(status.templateId);
+			setParam(status.param || "CODE");
+			setHint(status.keyHint);
+		});
+	}, []);
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("form", {
+		className: "grid max-w-lg gap-4",
+		onSubmit: (event) => {
+			event.preventDefault();
+			if (busy) return;
+			setBusy(true);
+			setSaved(false);
+			saveSms({ data: {
+				apiKey,
+				templateId,
+				param
+			} }).then((result) => {
+				setBusy(false);
+				if (!result.ok) {
+					setError(result.error);
+					return;
+				}
+				setError("");
+				setSaved(true);
+				setApiKey("");
+				smsStatus().then((status) => setHint(status.keyHint));
+			});
+		},
+		children: [
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
+				className: "font-display text-3xl",
+				children: "درگاه sms.ir"
+			}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				className: "mt-2 text-sm leading-6 text-muted",
+				children: "ورود فقط با کد پیامک است. قالب ۸۷۴۲۱۵ پارامتر #CONTACTS# دارد. کلید اینجا می‌ماند و به صفحه فروشگاه نمی‌رود."
+			})] }),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Field, {
+				label: hint ? `کلید API، ذخیره شده ${hint}` : "کلید API",
+				children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+					className: fieldClass,
+					dir: "ltr",
+					type: "password",
+					autoComplete: "off",
+					value: apiKey,
+					placeholder: hint ? "خالی بماند تا کلید قبلی بماند" : "از sms.ir",
+					onChange: (event) => setApiKey(event.target.value)
+				})
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Field, {
+				label: "شناسه قالب",
+				children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+					className: fieldClass,
+					dir: "ltr",
+					inputMode: "numeric",
+					value: templateId,
+					onChange: (event) => setTemplateId(event.target.value),
+					required: true
+				})
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Field, {
+				label: "نام پارامتر داخل قالب",
+				children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+					className: fieldClass,
+					dir: "ltr",
+					value: param,
+					onChange: (event) => setParam(event.target.value)
+				})
+			}),
+			error ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				className: "text-sm text-plum",
+				children: error
+			}) : null,
+			saved ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				className: "text-sm text-sea",
+				children: "ذخیره شد. از این به بعد کد ورود از sms.ir می‌رود."
+			}) : null,
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Button, {
+				type: "submit",
+				disabled: busy,
+				children: busy ? "در حال ذخیره…" : "ذخیره اتصال"
+			})
+		]
+	});
+}
+//#endregion
+export { AdminPage as component };
