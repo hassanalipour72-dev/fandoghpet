@@ -14,616 +14,938 @@ var public_assets_data_default = {
 	"/apple-touch-icon.png": {
 		"type": "image/png",
 		"etag": "\"5a6-7ZvydS4eyHLW4OBi2mas9vwblVk\"",
-		"mtime": "2026-12-13T12:25:34.023Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 1446,
 		"path": "../public/apple-touch-icon.png"
 	},
 	"/favicon.png": {
 		"type": "image/png",
 		"etag": "\"639-CD+dG+HSIkfLB0aXw93vLWkQUQ0\"",
-		"mtime": "2026-12-13T12:25:34.023Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 1593,
 		"path": "../public/favicon.png"
 	},
 	"/favicon.svg": {
 		"type": "image/svg+xml",
 		"etag": "\"196-hHJm7L1cfFg2t/EAeauU44j5kGs\"",
-		"mtime": "2026-12-13T12:25:34.027Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 406,
 		"path": "../public/favicon.svg"
 	},
 	"/og.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"b5ae-YjnYYigWBbkUMjRdt11Gq4vW2eo\"",
-		"mtime": "2026-12-13T12:25:34.027Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 46510,
 		"path": "../public/og.jpg"
 	},
 	"/robots.txt": {
 		"type": "text/plain; charset=utf-8",
 		"etag": "\"d3-lurnYA8DagojA+Af0ljhPDBoYmY\"",
-		"mtime": "2026-12-13T12:25:34.027Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 211,
 		"path": "../public/robots.txt"
 	},
 	"/sitemap.xml": {
 		"type": "application/xml",
 		"etag": "\"192-4NB45dBEmGmYfhOMlXNQTiPFEJM\"",
-		"mtime": "2026-12-13T12:25:34.027Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 402,
 		"path": "../public/sitemap.xml"
 	},
 	"/sw.js": {
 		"type": "text/javascript; charset=utf-8",
 		"etag": "\"5bd-Pa1kOMWyLyp6um9n4vbxRUrsrI4\"",
-		"mtime": "2026-12-13T12:25:34.027Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 1469,
 		"path": "../public/sw.js"
 	},
-	"/assets/admin-DdDtIqk3.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"672a-rymxJXICDLQiT9Dqd1R6drqAs1M\"",
-		"mtime": "2026-12-13T12:25:32.895Z",
-		"size": 26410,
-		"path": "../public/assets/admin-DdDtIqk3.js"
+	"/__grok/icon-180.png": {
+		"type": "image/png",
+		"etag": "\"5a6-7ZvydS4eyHLW4OBi2mas9vwblVk\"",
+		"mtime": "2026-12-13T12:42:53.687Z",
+		"size": 1446,
+		"path": "../public/__grok/icon-180.png"
 	},
-	"/assets/api-C8pP63tS.js": {
+	"/assets/admin-s7WOASYC.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"1cf-XSGtqk7db9MCYlG7eoj8PBmQ3OU\"",
-		"mtime": "2026-12-13T12:25:32.895Z",
+		"etag": "\"6838-SSIq0OXfLFCXt4NJJoTgxnKz2qY\"",
+		"mtime": "2026-12-13T12:42:52.615Z",
+		"size": 26680,
+		"path": "../public/assets/admin-s7WOASYC.js"
+	},
+	"/assets/api-BIPnqIZ3.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"1cf-TWepdoo83Tbm0uWs+VwqxJ1U7UU\"",
+		"mtime": "2026-12-13T12:42:52.615Z",
 		"size": 463,
-		"path": "../public/assets/api-C8pP63tS.js"
+		"path": "../public/assets/api-BIPnqIZ3.js"
 	},
-	"/assets/cart-BYqQNdE0.js": {
+	"/assets/cart-uYdzz-tS.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"ded-xteHx2dY7dn2v2A9MLuBGd+UmNU\"",
-		"mtime": "2026-12-13T12:25:32.899Z",
-		"size": 3565,
-		"path": "../public/assets/cart-BYqQNdE0.js"
+		"etag": "\"e62-1OumtZLrWjKOMsmrhsjLjPwHu2U\"",
+		"mtime": "2026-12-13T12:42:52.615Z",
+		"size": 3682,
+		"path": "../public/assets/cart-uYdzz-tS.js"
 	},
-	"/assets/checkout-Ca0Ia-bf.js": {
+	"/assets/checkout-D3GT6Wza.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"1b80-V7xjBxYqOYIYLsMP5YsukIxf97E\"",
-		"mtime": "2026-12-13T12:25:32.899Z",
-		"size": 7040,
-		"path": "../public/assets/checkout-Ca0Ia-bf.js"
+		"etag": "\"1bce-Bkz/Ct2h36HdGArI8jnMsvDRjRg\"",
+		"mtime": "2026-12-13T12:42:52.615Z",
+		"size": 7118,
+		"path": "../public/assets/checkout-D3GT6Wza.js"
 	},
-	"/assets/club-CKKds0K8.js": {
+	"/assets/club-DhBfR86g.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"ecd-u9WbJ8a4ybdGss6yUCOsWCFxuF0\"",
-		"mtime": "2026-12-13T12:25:32.899Z",
+		"etag": "\"ecd-BEnkZkcRi1M2F5pvWegDDT7olM4\"",
+		"mtime": "2026-12-13T12:42:52.615Z",
 		"size": 3789,
-		"path": "../public/assets/club-CKKds0K8.js"
+		"path": "../public/assets/club-DhBfR86g.js"
+	},
+	"/assets/index-BPmvtGia.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"652bd-23WxXd7vslzL6jkjGXgnzswgqAo\"",
+		"mtime": "2026-12-13T12:42:52.615Z",
+		"size": 414397,
+		"path": "../public/assets/index-BPmvtGia.js"
 	},
 	"/assets/media-DYB6pwOy.js": {
 		"type": "text/javascript; charset=utf-8",
 		"etag": "\"30b-1L4m3jr/u/it/nHfYTQYvodeF7Y\"",
-		"mtime": "2026-12-13T12:25:32.899Z",
+		"mtime": "2026-12-13T12:42:52.615Z",
 		"size": 779,
 		"path": "../public/assets/media-DYB6pwOy.js"
 	},
-	"/assets/orders-DIwoAhIy.js": {
+	"/assets/orders-DA40gaBI.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"93e-Piz9jHvw8jRO2bYP9raPe+YZ3nE\"",
-		"mtime": "2026-12-13T12:25:32.899Z",
-		"size": 2366,
-		"path": "../public/assets/orders-DIwoAhIy.js"
+		"etag": "\"971-uf4218Xoo3vRFGolzfgzIDJ7eSM\"",
+		"mtime": "2026-12-13T12:42:52.615Z",
+		"size": 2417,
+		"path": "../public/assets/orders-DA40gaBI.js"
 	},
-	"/assets/preload-helper-_hs84uiU.js": {
+	"/assets/preload-helper-CPQE-kfM.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"17ec-sArCfZttmAIQ9b0DplUyz7/FPhM\"",
-		"mtime": "2026-12-13T12:25:32.899Z",
+		"etag": "\"17ec-w7mYGJRLDq4jzltgeLU2zhl94uk\"",
+		"mtime": "2026-12-13T12:42:52.615Z",
 		"size": 6124,
-		"path": "../public/assets/preload-helper-_hs84uiU.js"
+		"path": "../public/assets/preload-helper-CPQE-kfM.js"
 	},
-	"/assets/product-card-ChxiwTZ6.js": {
+	"/assets/product-card-BVnM2A3-.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"77f-eS+XZjnwJ4DH3vibhqZNpCvtk5c\"",
-		"mtime": "2026-12-13T12:25:32.899Z",
-		"size": 1919,
-		"path": "../public/assets/product-card-ChxiwTZ6.js"
+		"etag": "\"8fe-6KblNP70w7gi7EesF1k2HURj+k8\"",
+		"mtime": "2026-12-13T12:42:52.615Z",
+		"size": 2302,
+		"path": "../public/assets/product-card-BVnM2A3-.js"
 	},
-	"/assets/product._id-DEZo0L2e.js": {
+	"/assets/product._id-LVQ4-wrB.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"1506-4PBS0BloM2Dq62l4OCr5FrYuZjo\"",
-		"mtime": "2026-12-13T12:25:32.899Z",
-		"size": 5382,
-		"path": "../public/assets/product._id-DEZo0L2e.js"
+		"etag": "\"169e-wvGdDzr4iLBDq+WCoTcGJFQBlM8\"",
+		"mtime": "2026-12-13T12:42:52.615Z",
+		"size": 5790,
+		"path": "../public/assets/product._id-LVQ4-wrB.js"
 	},
-	"/assets/profile-C0f4_A-8.js": {
+	"/assets/profile-Clvqj7mQ.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"2b65-FusfSHnt++Iky1U6VKQutHsAU0c\"",
-		"mtime": "2026-12-13T12:25:32.899Z",
+		"etag": "\"2b65-NPZmNuZ4JKmHf45uSPZLhiDbYMY\"",
+		"mtime": "2026-12-13T12:42:52.615Z",
 		"size": 11109,
-		"path": "../public/assets/profile-C0f4_A-8.js"
+		"path": "../public/assets/profile-Clvqj7mQ.js"
 	},
-	"/assets/routes-CNfL6pUE.js": {
+	"/assets/register-v_FKqvEV.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"545-QCeaW136gNSBUrn4NQFDRuyPWZQ\"",
-		"mtime": "2026-12-13T12:25:32.899Z",
-		"size": 1349,
-		"path": "../public/assets/routes-CNfL6pUE.js"
-	},
-	"/assets/register-1h0dggzu.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"1054-Hx5o2iOCldXTOQdPdoxOZKJa4/A\"",
-		"mtime": "2026-12-13T12:25:32.899Z",
+		"etag": "\"1054-Z1PRPY9G+edZGuD50Hf44YEqjLE\"",
+		"mtime": "2026-12-13T12:42:52.615Z",
 		"size": 4180,
-		"path": "../public/assets/register-1h0dggzu.js"
+		"path": "../public/assets/register-v_FKqvEV.js"
+	},
+	"/assets/routes-K_gy5HEy.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"545-o3tZ4CqQzQCXPt5e2DW32ieoIc4\"",
+		"mtime": "2026-12-13T12:42:52.615Z",
+		"size": 1349,
+		"path": "../public/assets/routes-K_gy5HEy.js"
 	},
 	"/assets/shamsi-Bbu4yFwL.js": {
 		"type": "text/javascript; charset=utf-8",
 		"etag": "\"468-qR0CfR2ib0pjY4f7mh9jz6ufGiw\"",
-		"mtime": "2026-12-13T12:25:32.899Z",
+		"mtime": "2026-12-13T12:42:52.615Z",
 		"size": 1128,
 		"path": "../public/assets/shamsi-Bbu4yFwL.js"
 	},
-	"/assets/shell-CT70podc.js": {
+	"/assets/shell-DAr0zKxe.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"2ac1-pV0xj82gQ4prkI89BmuXGNPJsLc\"",
-		"mtime": "2026-12-13T12:25:32.899Z",
-		"size": 10945,
-		"path": "../public/assets/shell-CT70podc.js"
+		"etag": "\"2ad1-PH/c/EvkhnehWAcNqIful7glha8\"",
+		"mtime": "2026-12-13T12:42:52.615Z",
+		"size": 10961,
+		"path": "../public/assets/shell-DAr0zKxe.js"
 	},
-	"/assets/index-CT8CM46v.js": {
+	"/assets/shop-CjsiNgzg.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"6527f-KtRaTO5AG61dQFKFqaBZvF5yQxU\"",
-		"mtime": "2026-12-13T12:25:32.895Z",
-		"size": 414335,
-		"path": "../public/assets/index-CT8CM46v.js"
-	},
-	"/assets/shop-CkkkDitp.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"8c0-gcckEtd/tpNl9BOHA2SPISbijto\"",
-		"mtime": "2026-12-13T12:25:32.899Z",
+		"etag": "\"8c0-aLldNgSdHIT/5TdDzVX4VtIOLCw\"",
+		"mtime": "2026-12-13T12:42:52.615Z",
 		"size": 2240,
-		"path": "../public/assets/shop-CkkkDitp.js"
+		"path": "../public/assets/shop-CjsiNgzg.js"
 	},
-	"/assets/signup-lOmvQDpW.js": {
+	"/assets/signup-DlK_1Rkh.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"e73-TuubOaLnZgsg+MG4gRRmNTBoJvs\"",
-		"mtime": "2026-12-13T12:25:32.899Z",
+		"etag": "\"e73-iF1UZ7C0oPBNeOVUVd7/E0eXKhk\"",
+		"mtime": "2026-12-13T12:42:52.615Z",
 		"size": 3699,
-		"path": "../public/assets/signup-lOmvQDpW.js"
+		"path": "../public/assets/signup-DlK_1Rkh.js"
 	},
-	"/assets/store-BaeV_RT9.js": {
+	"/assets/store-BHol-rsj.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"16c23-/SI8l0lK169HLHsOUYD5j2gcueQ\"",
-		"mtime": "2026-12-13T12:25:32.899Z",
-		"size": 93219,
-		"path": "../public/assets/store-BaeV_RT9.js"
+		"etag": "\"21243-J64XRke5SdFKAKnRfe6tDTMrAPc\"",
+		"mtime": "2026-12-13T12:42:52.615Z",
+		"size": 135747,
+		"path": "../public/assets/store-BHol-rsj.js"
 	},
-	"/assets/styles-Ba_XLZPY.css": {
+	"/assets/styles-CizuOy4O.css": {
 		"type": "text/css; charset=utf-8",
-		"etag": "\"925e-hX+v9sdCp+83ZchWHSn4mZVVND8\"",
-		"mtime": "2026-12-13T12:25:32.899Z",
-		"size": 37470,
-		"path": "../public/assets/styles-Ba_XLZPY.css"
+		"etag": "\"92b9-EdKeLU73tjiY1kbQMEcsbFUZ22E\"",
+		"mtime": "2026-12-13T12:42:52.615Z",
+		"size": 37561,
+		"path": "../public/assets/styles-CizuOy4O.css"
 	},
-	"/assets/useNavigate-DyjNV2hW.js": {
+	"/assets/useNavigate-nKUAHPBk.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"bb-7eHInnaqi90FXhD564P/6kUZ5dk\"",
-		"mtime": "2026-12-13T12:25:32.899Z",
+		"etag": "\"bb-arKGGbC0Kx4ewXck9WnHjNiOM6I\"",
+		"mtime": "2026-12-13T12:42:52.615Z",
 		"size": 187,
-		"path": "../public/assets/useNavigate-DyjNV2hW.js"
+		"path": "../public/assets/useNavigate-nKUAHPBk.js"
 	},
 	"/brand/logo-en.png": {
 		"type": "image/png",
 		"etag": "\"7435-0Fa9qT21WVzekUU/x0TVTdHO8kA\"",
-		"mtime": "2026-12-13T12:25:34.023Z",
+		"mtime": "2026-12-13T12:42:53.687Z",
 		"size": 29749,
 		"path": "../public/brand/logo-en.png"
 	},
 	"/brand/logo-fa.png": {
 		"type": "image/png",
 		"etag": "\"58de-1FTV4iVT/w56fZj/T5lrmz5i0iU\"",
-		"mtime": "2026-12-13T12:25:34.027Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 22750,
 		"path": "../public/brand/logo-fa.png"
-	},
-	"/__grok/icon-180.png": {
-		"type": "image/png",
-		"etag": "\"5a6-7ZvydS4eyHLW4OBi2mas9vwblVk\"",
-		"mtime": "2026-12-13T12:25:34.023Z",
-		"size": 1446,
-		"path": "../public/__grok/icon-180.png"
 	},
 	"/fonts/lalezar-arabic-400.woff2": {
 		"type": "font/woff2",
 		"etag": "\"cba0-wRW7Quw0l54saiHJ7JNk3pH83VE\"",
-		"mtime": "2026-12-13T12:25:34.023Z",
+		"mtime": "2026-12-13T12:42:53.687Z",
 		"size": 52128,
 		"path": "../public/fonts/lalezar-arabic-400.woff2"
 	},
 	"/fonts/vazirmatn-arabic-400.woff2": {
 		"type": "font/woff2",
 		"etag": "\"5260-dwPyiBtwp8oSHsHihboxM/3GnpQ\"",
-		"mtime": "2026-12-13T12:25:34.027Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 21088,
 		"path": "../public/fonts/vazirmatn-arabic-400.woff2"
 	},
 	"/fonts/vazirmatn-arabic-600.woff2": {
 		"type": "font/woff2",
 		"etag": "\"5520-E7ufLvap6zf548aNY9Y5sCakJTY\"",
-		"mtime": "2026-12-13T12:25:34.027Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 21792,
 		"path": "../public/fonts/vazirmatn-arabic-600.woff2"
 	},
 	"/fonts/vazirmatn-arabic-700.woff2": {
 		"type": "font/woff2",
 		"etag": "\"54e0-Xdn3XJ0p83u/1ib4DhO4ofpbJtM\"",
-		"mtime": "2026-12-13T12:25:34.027Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 21728,
 		"path": "../public/fonts/vazirmatn-arabic-700.woff2"
 	},
 	"/fonts/vazirmatn-latin-400.woff2": {
 		"type": "font/woff2",
 		"etag": "\"3ec4-diQosiyuwWgTcsPocEtwxA2TH4g\"",
-		"mtime": "2026-12-13T12:25:34.027Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 16068,
 		"path": "../public/fonts/vazirmatn-latin-400.woff2"
 	},
 	"/shop/c-cans.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"6c9c-dDi6UBthag7IuqngwYOSjBxMZ2c\"",
-		"mtime": "2026-12-13T12:25:34.023Z",
+		"mtime": "2026-12-13T12:42:53.687Z",
 		"size": 27804,
 		"path": "../public/shop/c-cans.jpg"
 	},
 	"/shop/c-cave.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"9c10-ZBAUocu8clm3IiBJLXuzSfJhllw\"",
-		"mtime": "2026-12-13T12:25:34.027Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 39952,
 		"path": "../public/shop/c-cave.jpg"
 	},
 	"/shop/c-collar.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"5361-Rtmy6sFJVMhjIsA+mMq+RbM/UbQ\"",
-		"mtime": "2026-12-13T12:25:34.027Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 21345,
 		"path": "../public/shop/c-collar.jpg"
 	},
 	"/shop/c-feather.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"7c84-zCC88Wt6Zw0GfAyBTFIjp79r6so\"",
-		"mtime": "2026-12-13T12:25:34.027Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 31876,
 		"path": "../public/shop/c-feather.jpg"
 	},
 	"/shop/c-fountain.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"6302-3DzAFTFKf6TkG5eBSd18WU7i6DY\"",
-		"mtime": "2026-12-13T12:25:34.027Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 25346,
 		"path": "../public/shop/c-fountain.jpg"
 	},
 	"/shop/c-kibble.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"831a-uGbrDuuS3J8BX4W7R5aaTTblIew\"",
-		"mtime": "2026-12-13T12:25:34.027Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 33562,
 		"path": "../public/shop/c-kibble.jpg"
 	},
 	"/shop/c-litter.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"50a5-YXFhkdJYDYf/IgI0J3pwm/4ZE4o\"",
-		"mtime": "2026-12-13T12:25:34.027Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 20645,
 		"path": "../public/shop/c-litter.jpg"
 	},
 	"/shop/c-pouch.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"6b61-Az4jiaX05hSvZ57Eo6+MvS0atHE\"",
-		"mtime": "2026-12-13T12:25:34.031Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 27489,
 		"path": "../public/shop/c-pouch.jpg"
 	},
 	"/shop/c-scratch.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"6163-7vwmXfIW9h3IdqTJhgA1cwq0lls\"",
-		"mtime": "2026-12-13T12:25:34.031Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 24931,
 		"path": "../public/shop/c-scratch.jpg"
 	},
 	"/shop/c-shampoo.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"51c2-0ASuuA1GxBF5PmlnxXWtOPiObeA\"",
-		"mtime": "2026-12-13T12:25:34.031Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 20930,
 		"path": "../public/shop/c-shampoo.jpg"
 	},
 	"/shop/c-vita.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"540b-J4JyQp1dKnDSOwbnwqmV+eksdJU\"",
-		"mtime": "2026-12-13T12:25:34.031Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 21515,
 		"path": "../public/shop/c-vita.jpg"
 	},
 	"/shop/d-bed.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"5031-LDSQB1pTdFMgBoCDca/plo1kWeo\"",
-		"mtime": "2026-12-13T12:25:34.031Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 20529,
 		"path": "../public/shop/d-bed.jpg"
 	},
 	"/shop/d-bowls.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"85f3-UFUsh9F33wnShLJnvBZV0RNjYdM\"",
-		"mtime": "2026-12-13T12:25:34.031Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 34291,
 		"path": "../public/shop/d-bowls.jpg"
 	},
 	"/shop/d-joint.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"5b96-tmsBWDfTpYxRw+T5V1YnfBVqT8Y\"",
-		"mtime": "2026-12-13T12:25:34.031Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 23446,
 		"path": "../public/shop/d-joint.jpg"
 	},
 	"/shop/d-kibble.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"593c-Wa/nmfAHG8PJ0Ru6lJJ26nA84UI\"",
-		"mtime": "2026-12-13T12:25:34.031Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 22844,
 		"path": "../public/shop/d-kibble.jpg"
 	},
 	"/shop/d-leash.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"a5d8-ev2rmwbtk9H5si60+MyZ2leX42g\"",
-		"mtime": "2026-12-13T12:25:34.031Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 42456,
 		"path": "../public/shop/d-leash.jpg"
 	},
 	"/shop/d-rope.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"72bb-2hjLQ3CUkwtW1dkHV0nUFN0ll9c\"",
-		"mtime": "2026-12-13T12:25:34.031Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 29371,
 		"path": "../public/shop/d-rope.jpg"
 	},
 	"/shop/d-shampoo.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"5ebe-orL7062sVVAo8EaRNT4X7xw5Sh8\"",
-		"mtime": "2026-12-13T12:25:34.031Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 24254,
 		"path": "../public/shop/d-shampoo.jpg"
 	},
 	"/shop/d-treat.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"61da-2TLsEF4+noED2irw5FlFv59e5zM\"",
-		"mtime": "2026-12-13T12:25:34.031Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 25050,
 		"path": "../public/shop/d-treat.jpg"
 	},
 	"/shop/hero-cat.png": {
 		"type": "image/png",
 		"etag": "\"1d811-rDjIhkD/So2sGAlZ2S4cpqfNfmc\"",
-		"mtime": "2026-12-13T12:25:34.031Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 120849,
 		"path": "../public/shop/hero-cat.png"
 	},
 	"/shop/hero-dog.png": {
 		"type": "image/png",
 		"etag": "\"23671-wJ4aKzJlgZLdlbOA64SqgCfMr1g\"",
-		"mtime": "2026-12-13T12:25:34.035Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 145009,
 		"path": "../public/shop/hero-dog.png"
 	},
 	"/shop/hero-plate.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"54db-+eFeU0uo0s1/NgVkwuCTMxCsL+s\"",
-		"mtime": "2026-12-13T12:25:34.031Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 21723,
 		"path": "../public/shop/hero-plate.jpg"
 	},
 	"/shop/hero.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"7334-7BL8W/GR8JlJBO/XqbjCQ5DK+aE\"",
-		"mtime": "2026-12-13T12:25:34.031Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 29492,
 		"path": "../public/shop/hero.jpg"
 	},
 	"/site/index.html": {
 		"type": "text/html; charset=utf-8",
 		"etag": "\"67a-Fa57pvE9IDV9K0HZt+RuPq7DAOk\"",
-		"mtime": "2026-12-13T12:25:34.023Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 1658,
 		"path": "../public/site/index.html"
 	},
 	"/site/shop.html": {
 		"type": "text/html; charset=utf-8",
 		"etag": "\"558-WmXvSSxkb1II8yROPTdHAYL8+7Q\"",
-		"mtime": "2026-12-13T12:25:34.031Z",
+		"mtime": "2026-12-13T12:42:53.687Z",
 		"size": 1368,
 		"path": "../public/site/shop.html"
 	},
 	"/site/site.css": {
 		"type": "text/css; charset=utf-8",
 		"etag": "\"a07-Hsqf1yKb0wyM1lMGXDJq+0mqCk4\"",
-		"mtime": "2026-12-13T12:25:34.031Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 2567,
 		"path": "../public/site/site.css"
 	},
 	"/__grok/install/styles.css": {
 		"type": "text/css; charset=utf-8",
 		"etag": "\"1a3d-VUsWOMAheo1/P30EqU5qaIkyvIQ\"",
-		"mtime": "2026-12-13T12:25:34.023Z",
+		"mtime": "2026-12-13T12:42:53.687Z",
 		"size": 6717,
 		"path": "../public/__grok/install/styles.css"
 	},
 	"/media/josera/catelux.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"50696-8E2m6oUh/HP90cWCfN6ZqBq9FxQ\"",
-		"mtime": "2026-12-13T12:25:34.039Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 329366,
 		"path": "../public/media/josera/catelux.jpg"
-	},
-	"/media/josera/culinesse.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"4d675-NueJlLSctts0rG5k4h/wrmnfCgU\"",
-		"mtime": "2026-12-13T12:25:34.035Z",
-		"size": 317045,
-		"path": "../public/media/josera/culinesse.jpg"
 	},
 	"/media/josera/dailycat.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"4d76c-jkP1rFM5Ju+3+tLqgc9+TOpY6S8\"",
-		"mtime": "2026-12-13T12:25:34.039Z",
+		"mtime": "2026-12-13T12:42:53.695Z",
 		"size": 317292,
 		"path": "../public/media/josera/dailycat.jpg"
+	},
+	"/media/josera/culinesse.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"4d675-NueJlLSctts0rG5k4h/wrmnfCgU\"",
+		"mtime": "2026-12-13T12:42:53.695Z",
+		"size": 317045,
+		"path": "../public/media/josera/culinesse.jpg"
 	},
 	"/media/josera/indoor.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"5b935-y2nW0QvVnEb2Fv/3En7kIwRXyVE\"",
-		"mtime": "2026-12-13T12:25:34.039Z",
+		"mtime": "2026-12-13T12:42:53.695Z",
 		"size": 375093,
 		"path": "../public/media/josera/indoor.jpg"
 	},
 	"/media/josera/kitten-grainfree.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"40c37-L4CVy9c5DJZJ60Et77Fme/79DQ4\"",
-		"mtime": "2026-12-13T12:25:34.047Z",
+		"mtime": "2026-12-13T12:42:53.695Z",
 		"size": 265271,
 		"path": "../public/media/josera/kitten-grainfree.jpg"
 	},
 	"/media/josera/kitten.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"392b9-hyJeKC0OGO61czFM6knI6UUGvPU\"",
-		"mtime": "2026-12-13T12:25:34.043Z",
+		"mtime": "2026-12-13T12:42:53.695Z",
 		"size": 234169,
 		"path": "../public/media/josera/kitten.jpg"
 	},
 	"/media/josera/largecat.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"447ed-Xu2yue6xjRLMlFl2fd2YaxS5bos\"",
-		"mtime": "2026-12-13T12:25:34.047Z",
+		"mtime": "2026-12-13T12:42:53.695Z",
 		"size": 280557,
 		"path": "../public/media/josera/largecat.jpg"
 	},
 	"/media/josera/leger.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"4daf3-EJ4pySWeu6APs1DOiKW/l6yLbfI\"",
-		"mtime": "2026-12-13T12:25:34.047Z",
+		"mtime": "2026-12-13T12:42:53.695Z",
 		"size": 318195,
 		"path": "../public/media/josera/leger.jpg"
-	},
-	"/media/josera/marinesse.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"4fbf3-Fbf7v5NCiMUbxGpMG63mNqXjdxw\"",
-		"mtime": "2026-12-13T12:25:34.051Z",
-		"size": 326643,
-		"path": "../public/media/josera/marinesse.jpg"
-	},
-	"/media/josera/naturecat.jpg": {
-		"type": "image/jpeg",
-		"etag": "\"49f5e-vR622FoztmbM7nSCj6p9YohZVQ4\"",
-		"mtime": "2026-12-13T12:25:34.051Z",
-		"size": 302942,
-		"path": "../public/media/josera/naturecat.jpg"
 	},
 	"/media/josera/senior-grainfree.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"3ecf0-8DFRe6JYupvzPYmTXYb0jjjpN7A\"",
-		"mtime": "2026-12-13T12:25:34.051Z",
+		"mtime": "2026-12-13T12:42:53.695Z",
 		"size": 257264,
 		"path": "../public/media/josera/senior-grainfree.jpg"
 	},
 	"/media/josera/senior.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"3a492-NZ6H11sX5vitqCIif8tBoLU1F2Q\"",
-		"mtime": "2026-12-13T12:25:34.055Z",
+		"mtime": "2026-12-13T12:42:53.695Z",
 		"size": 238738,
 		"path": "../public/media/josera/senior.jpg"
+	},
+	"/media/josera/naturecat.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"49f5e-vR622FoztmbM7nSCj6p9YohZVQ4\"",
+		"mtime": "2026-12-13T12:42:53.695Z",
+		"size": 302942,
+		"path": "../public/media/josera/naturecat.jpg"
+	},
+	"/media/josera/marinesse.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"4fbf3-Fbf7v5NCiMUbxGpMG63mNqXjdxw\"",
+		"mtime": "2026-12-13T12:42:53.695Z",
+		"size": 326643,
+		"path": "../public/media/josera/marinesse.jpg"
 	},
 	"/media/josera/sensicat.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"4802b-7VRmr3fSfPkJHbl89ok3d90DiDE\"",
-		"mtime": "2026-12-13T12:25:34.055Z",
+		"mtime": "2026-12-13T12:42:53.695Z",
 		"size": 294955,
 		"path": "../public/media/josera/sensicat.jpg"
+	},
+	"/media/josera-dog/daily-duck.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"17e32-8A8rU7+ir9b5pudNUbI8N9hs15Q\"",
+		"mtime": "2026-12-13T12:42:53.695Z",
+		"size": 97842,
+		"path": "../public/media/josera-dog/daily-duck.jpg"
+	},
+	"/media/josera-dog/daily-menu-chicken.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"17fac-M/bFvr+7Hxj0PD3HKjEOtmV9b+8\"",
+		"mtime": "2026-12-13T12:42:53.699Z",
+		"size": 98220,
+		"path": "../public/media/josera-dog/daily-menu-chicken.jpg"
+	},
+	"/media/josera-dog/daily-menu-salmon.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1843d-AFpsm6tEFWHWgJmSDdWqOo67hfI\"",
+		"mtime": "2026-12-13T12:42:53.699Z",
+		"size": 99389,
+		"path": "../public/media/josera-dog/daily-menu-salmon.jpg"
+	},
+	"/media/josera-dog/gastrointestinal-hund.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"14dfc-u6P3BGSbrlEXY2ExPUb3IYOaAJY\"",
+		"mtime": "2026-12-13T12:42:53.699Z",
+		"size": 85500,
+		"path": "../public/media/josera-dog/gastrointestinal-hund.jpg"
+	},
+	"/media/josera-dog/heart-hund.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1469a-aH36JlVI+XWNKAMDQacmc5BXVaA\"",
+		"mtime": "2026-12-13T12:42:53.699Z",
+		"size": 83610,
+		"path": "../public/media/josera-dog/heart-hund.jpg"
+	},
+	"/media/josera-dog/help-liver-hund.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"d77e-dJvLXlzXchdKSIAu+Pz4ipKO6Ds\"",
+		"mtime": "2026-12-13T12:42:53.699Z",
+		"size": 55166,
+		"path": "../public/media/josera-dog/help-liver-hund.jpg"
+	},
+	"/media/josera-dog/josera-active-nature.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"18c15-hfDaNfcScVRjAYP+5yOiMu/KYC8\"",
+		"mtime": "2026-12-13T12:42:53.699Z",
+		"size": 101397,
+		"path": "../public/media/josera-dog/josera-active-nature.jpg"
+	},
+	"/media/josera-dog/josera-balance.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"16fdc-nC+ZbOrwmk3uuz3R3exhAT4bZvQ\"",
+		"mtime": "2026-12-13T12:42:53.699Z",
+		"size": 94172,
+		"path": "../public/media/josera-dog/josera-balance.jpg"
+	},
+	"/media/josera-dog/josera-ente-kartoffel.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"18546-54GrPIPgVJfOBoeR2xlR7/cXrm4\"",
+		"mtime": "2026-12-13T12:42:53.699Z",
+		"size": 99654,
+		"path": "../public/media/josera-dog/josera-ente-kartoffel.jpg"
+	},
+	"/media/josera-dog/josera-festival.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"160da-9rvfPVuqIFOxthBqs06TYGh/FVU\"",
+		"mtime": "2026-12-13T12:42:53.699Z",
+		"size": 90330,
+		"path": "../public/media/josera-dog/josera-festival.jpg"
+	},
+	"/media/josera-dog/josera-fiestaplus.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"18047-LYIa90oJAZbmQiu3DuMP+h4wJgs\"",
+		"mtime": "2026-12-13T12:42:53.699Z",
+		"size": 98375,
+		"path": "../public/media/josera-dog/josera-fiestaplus.jpg"
+	},
+	"/media/josera-dog/josera-gefluegel-menue.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"18ad8-VCfGJ8C9hFVzkm9u7mI/dEoXXDI\"",
+		"mtime": "2026-12-13T12:42:53.699Z",
+		"size": 101080,
+		"path": "../public/media/josera-dog/josera-gefluegel-menue.jpg"
+	},
+	"/media/josera-dog/josera-herring.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1b4e2-5Q07c9XKlouW3Zl0NQPOvz7W/do\"",
+		"mtime": "2026-12-13T12:42:53.699Z",
+		"size": 111842,
+		"path": "../public/media/josera-dog/josera-herring.jpg"
+	},
+	"/media/josera-dog/josera-high-protein-chicken.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"19bab-i9XFWDQf4dskDpiWecPoA8jgbs4\"",
+		"mtime": "2026-12-13T12:42:53.699Z",
+		"size": 105387,
+		"path": "../public/media/josera-dog/josera-high-protein-chicken.jpg"
+	},
+	"/media/josera-dog/josera-high-protein-sea-fish.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1a050-Pe3eRuQ9m0f1aMq5QFWw8LjGqHI\"",
+		"mtime": "2026-12-13T12:42:53.699Z",
+		"size": 106576,
+		"path": "../public/media/josera-dog/josera-high-protein-sea-fish.jpg"
+	},
+	"/media/josera-dog/josera-hypoallergenic.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"165ae-ZNBVaRqOwEY9VKyK6GZf84ekgVY\"",
+		"mtime": "2026-12-13T12:42:53.699Z",
+		"size": 91566,
+		"path": "../public/media/josera-dog/josera-hypoallergenic.jpg"
+	},
+	"/media/josera-dog/josera-junior-duck-potato-relaunch25.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"18a0b-H9s/cHC35rXr7sc8hY/zhRGsTrA\"",
+		"mtime": "2026-12-13T12:42:53.699Z",
+		"size": 100875,
+		"path": "../public/media/josera-dog/josera-junior-duck-potato-relaunch25.jpg"
+	},
+	"/media/josera-dog/josera-junior-high-protein-sea-fish.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"18602-DMzCimdzO/WhVeqNsVpoRauFNM0\"",
+		"mtime": "2026-12-13T12:42:53.699Z",
+		"size": 99842,
+		"path": "../public/media/josera-dog/josera-junior-high-protein-sea-fish.jpg"
+	},
+	"/media/josera-dog/josera-kids.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"173dc-PD1C0EdKwn8fEx/sBgcCWLyDwAI\"",
+		"mtime": "2026-12-13T12:42:53.699Z",
+		"size": 95196,
+		"path": "../public/media/josera-dog/josera-kids.jpg"
+	},
+	"/media/josera-dog/josera-lachs-kartoffel.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"179af-VBIm9a481K2UWBCxybaBHUMkL9c\"",
+		"mtime": "2026-12-13T12:42:53.699Z",
+		"size": 96687,
+		"path": "../public/media/josera-dog/josera-lachs-kartoffel.jpg"
+	},
+	"/media/josera-dog/josera-lamm-batate.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"14b04-oc1JkjVCTdFpNjmHwk/EBkLcJ8M\"",
+		"mtime": "2026-12-13T12:42:53.699Z",
+		"size": 84740,
+		"path": "../public/media/josera-dog/josera-lamm-batate.jpg"
+	},
+	"/media/josera-dog/josera-lamm-reis.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"166f7-SHWNj9n9NKXYRREbAn4hMgZCD70\"",
+		"mtime": "2026-12-13T12:42:53.699Z",
+		"size": 91895,
+		"path": "../public/media/josera-dog/josera-lamm-reis.jpg"
+	},
+	"/media/josera-dog/josera-large-breed.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"18336-OfMLAiTypz7S26Qvpa2H/cJEeUk\"",
+		"mtime": "2026-12-13T12:42:53.703Z",
+		"size": 99126,
+		"path": "../public/media/josera-dog/josera-large-breed.jpg"
+	},
+	"/media/josera-dog/josera-light-vital.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"15f4b-q4UFdhsql+Kwzq5SxHk/Xw7q3S8\"",
+		"mtime": "2026-12-13T12:42:53.703Z",
+		"size": 89931,
+		"path": "../public/media/josera-dog/josera-light-vital.jpg"
+	},
+	"/media/josera-dog/josera-medi-maxi-duck-sweet-potato.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1c7ba-1DuLr3xsxgv7W6NN6SSeDI6n1oM\"",
+		"mtime": "2026-12-13T12:42:53.703Z",
+		"size": 116666,
+		"path": "../public/media/josera-dog/josera-medi-maxi-duck-sweet-potato.jpg"
+	},
+	"/media/josera-dog/josera-medi-maxi-senior-duck-potato.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1e5f4-KSHndmWTEhYDrq0WeoiNynHJ4Js\"",
+		"mtime": "2026-12-13T12:42:53.703Z",
+		"size": 124404,
+		"path": "../public/media/josera-dog/josera-medi-maxi-senior-duck-potato.jpg"
+	},
+	"/media/josera-dog/josera-mini-herring.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1a5fc-FbNZgPJiqun/ND1pFY1390j0KHc\"",
+		"mtime": "2026-12-13T12:42:53.703Z",
+		"size": 108028,
+		"path": "../public/media/josera-dog/josera-mini-herring.jpg"
+	},
+	"/media/josera-dog/josera-mini-lamb-sweet-potato.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1808b-2wn9o6dtdAwCwLHai2r79qj2sJs\"",
+		"mtime": "2026-12-13T12:42:53.703Z",
+		"size": 98443,
+		"path": "../public/media/josera-dog/josera-mini-lamb-sweet-potato.jpg"
+	},
+	"/media/josera-dog/josera-mini-senior-chicken-rice.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"166b5-yAMztD0RjUwkUfkjDmzE0s4ECEg\"",
+		"mtime": "2026-12-13T12:42:53.703Z",
+		"size": 91829,
+		"path": "../public/media/josera-dog/josera-mini-senior-chicken-rice.jpg"
+	},
+	"/media/josera-dog/josera-mini-senior.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"15841-ZHBCokPUdCUaAed5kua5PzMLXwc\"",
+		"mtime": "2026-12-13T12:42:53.703Z",
+		"size": 88129,
+		"path": "../public/media/josera-dog/josera-mini-senior.jpg"
+	},
+	"/media/josera-dog/josera-minideluxe.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1687c-bOljXWsgeBr10Ffrj5fmn0JpPyg\"",
+		"mtime": "2026-12-13T12:42:53.703Z",
+		"size": 92284,
+		"path": "../public/media/josera-dog/josera-minideluxe.jpg"
+	},
+	"/media/josera-dog/josera-minijunior.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"16d11-YCkxnJoIie+mLPWlmUGwx6ZZ0Ns\"",
+		"mtime": "2026-12-13T12:42:53.703Z",
+		"size": 93457,
+		"path": "../public/media/josera-dog/josera-minijunior.jpg"
+	},
+	"/media/josera-dog/josera-miniwell.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"169ae-bxYLdRyXtx3tolYbLTL9Yxdv+A4\"",
+		"mtime": "2026-12-13T12:42:53.703Z",
+		"size": 92590,
+		"path": "../public/media/josera-dog/josera-miniwell.jpg"
+	},
+	"/media/josera-dog/josera-mother-puppy-salmon-rice.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"195fc-ZSXXiDK9TUWAvy4QWU2/sxxobdU\"",
+		"mtime": "2026-12-13T12:42:53.703Z",
+		"size": 103932,
+		"path": "../public/media/josera-dog/josera-mother-puppy-salmon-rice.jpg"
+	},
+	"/media/josera-dog/josera-nature-energetic.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1898f-//wYbq3Npl3MgfzKgDexCZjGtnA\"",
+		"mtime": "2026-12-13T12:42:53.703Z",
+		"size": 100751,
+		"path": "../public/media/josera-dog/josera-nature-energetic.jpg"
+	},
+	"/media/josera-dog/josera-optiness.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"17083-dOEElh8Lxk4PotApIKqboqsp1g0\"",
+		"mtime": "2026-12-13T12:42:53.703Z",
+		"size": 94339,
+		"path": "../public/media/josera-dog/josera-optiness.jpg"
+	},
+	"/media/josera-dog/josera-seniorplus.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"18c93-3GTZlccYxoazEbbi7VIRg7eMIxI\"",
+		"mtime": "2026-12-13T12:42:53.703Z",
+		"size": 101523,
+		"path": "../public/media/josera-dog/josera-seniorplus.jpg"
+	},
+	"/media/josera-dog/josera-sensiadult.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"16300-I+qQbpsietUvOjRD3HBQ5qh3A1E\"",
+		"mtime": "2026-12-13T12:42:53.703Z",
+		"size": 90880,
+		"path": "../public/media/josera-dog/josera-sensiadult.jpg"
+	},
+	"/media/josera-dog/josera-sensijunior.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"195a2-2hMVswgTlF8Bb1PxlD/dbfdPR60\"",
+		"mtime": "2026-12-13T12:42:53.703Z",
+		"size": 103842,
+		"path": "../public/media/josera-dog/josera-sensijunior.jpg"
+	},
+	"/media/josera-dog/josera-sensiplus.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1768f-BIGNlg9kMY2cUM9qXOz+zMLSfME\"",
+		"mtime": "2026-12-13T12:42:53.703Z",
+		"size": 95887,
+		"path": "../public/media/josera-dog/josera-sensiplus.jpg"
+	},
+	"/media/josera-dog/josera-vegetarian.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1c1c2-K12tr+XDBVURkd7MQWv8BRR9AH0\"",
+		"mtime": "2026-12-13T12:42:53.703Z",
+		"size": 115138,
+		"path": "../public/media/josera-dog/josera-vegetarian.jpg"
+	},
+	"/media/josera-dog/josera-youngstar.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1806a-JVYGd1Wnc/F+GjF2cMFs4uJQYzc\"",
+		"mtime": "2026-12-13T12:42:53.703Z",
+		"size": 98410,
+		"path": "../public/media/josera-dog/josera-youngstar.jpg"
+	},
+	"/media/josera-dog/mini-duck-potato.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"18769-hw/Ihw0GkHD/GYx5P49QvcNGhFo\"",
+		"mtime": "2026-12-13T12:42:53.703Z",
+		"size": 100201,
+		"path": "../public/media/josera-dog/mini-duck-potato.jpg"
+	},
+	"/media/josera-dog/mini-salmon-chicken.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"17742-hZhnKEoOz2v/4M36mQmYaTJkusg\"",
+		"mtime": "2026-12-13T12:42:53.703Z",
+		"size": 96066,
+		"path": "../public/media/josera-dog/mini-salmon-chicken.jpg"
+	},
+	"/media/josera-dog/renal-hund.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"145bb-y9I7ZyFgkZ2XlasfowZJjqTM9yE\"",
+		"mtime": "2026-12-13T12:42:53.703Z",
+		"size": 83387,
+		"path": "../public/media/josera-dog/renal-hund.jpg"
+	},
+	"/media/josera-dog/weight-diabetic-hund.jpg": {
+		"type": "image/jpeg",
+		"etag": "\"1429c-UxtnzjJoRQjUQ/zLDGpAzuQSgjE\"",
+		"mtime": "2026-12-13T12:42:53.703Z",
+		"size": 82588,
+		"path": "../public/media/josera-dog/weight-diabetic-hund.jpg"
 	},
 	"/site/brand/logo-en.png": {
 		"type": "image/png",
 		"etag": "\"7435-0Fa9qT21WVzekUU/x0TVTdHO8kA\"",
-		"mtime": "2026-12-13T12:25:34.023Z",
+		"mtime": "2026-12-13T12:42:53.687Z",
 		"size": 29749,
 		"path": "../public/site/brand/logo-en.png"
 	},
 	"/site/fonts/vazirmatn-arabic-400.woff2": {
 		"type": "font/woff2",
 		"etag": "\"5260-dwPyiBtwp8oSHsHihboxM/3GnpQ\"",
-		"mtime": "2026-12-13T12:25:34.023Z",
+		"mtime": "2026-12-13T12:42:53.687Z",
 		"size": 21088,
 		"path": "../public/site/fonts/vazirmatn-arabic-400.woff2"
 	},
 	"/site/fonts/vazirmatn-arabic-700.woff2": {
 		"type": "font/woff2",
 		"etag": "\"54e0-Xdn3XJ0p83u/1ib4DhO4ofpbJtM\"",
-		"mtime": "2026-12-13T12:25:34.031Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 21728,
 		"path": "../public/site/fonts/vazirmatn-arabic-700.woff2"
 	},
 	"/site/shop/hero-cat.png": {
 		"type": "image/png",
 		"etag": "\"1d811-rDjIhkD/So2sGAlZ2S4cpqfNfmc\"",
-		"mtime": "2026-12-13T12:25:34.027Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 120849,
 		"path": "../public/site/shop/hero-cat.png"
 	},
 	"/site/shop/hero-dog.png": {
 		"type": "image/png",
 		"etag": "\"23671-wJ4aKzJlgZLdlbOA64SqgCfMr1g\"",
-		"mtime": "2026-12-13T12:25:34.035Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 145009,
 		"path": "../public/site/shop/hero-dog.png"
 	},
 	"/site/shop/hero-plate.jpg": {
 		"type": "image/jpeg",
 		"etag": "\"54db-+eFeU0uo0s1/NgVkwuCTMxCsL+s\"",
-		"mtime": "2026-12-13T12:25:34.035Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 21723,
 		"path": "../public/site/shop/hero-plate.jpg"
 	},
 	"/__grok/install/assets/homescreen/glass-puzzle.svg": {
 		"type": "image/svg+xml",
 		"etag": "\"713-AP2wG8KChAGjse1Fn+f/+vDN+sQ\"",
-		"mtime": "2026-12-13T12:25:34.035Z",
+		"mtime": "2026-12-13T12:42:53.691Z",
 		"size": 1811,
 		"path": "../public/__grok/install/assets/homescreen/glass-puzzle.svg"
 	},
 	"/__grok/install/assets/homescreen/glass-share.svg": {
 		"type": "image/svg+xml",
 		"etag": "\"954-jb3ATcKjqgMOYrA/4w1v21j0Jvg\"",
-		"mtime": "2026-12-13T12:25:34.051Z",
+		"mtime": "2026-12-13T12:42:53.703Z",
 		"size": 2388,
 		"path": "../public/__grok/install/assets/homescreen/glass-share.svg"
 	},
 	"/__grok/install/assets/homescreen/logo-grok.svg": {
 		"type": "image/svg+xml",
 		"etag": "\"423-5mXO+yh9KW40jM3to5JlWPhxNK8\"",
-		"mtime": "2026-12-13T12:25:34.051Z",
+		"mtime": "2026-12-13T12:42:53.703Z",
 		"size": 1059,
 		"path": "../public/__grok/install/assets/homescreen/logo-grok.svg"
 	},
 	"/__grok/install/assets/homescreen/ob-ipad.png": {
 		"type": "image/png",
 		"etag": "\"18dd3-wlRwrpmBImStuiu+4poVz7ANin4\"",
-		"mtime": "2026-12-13T12:25:34.055Z",
+		"mtime": "2026-12-13T12:42:53.703Z",
 		"size": 101843,
 		"path": "../public/__grok/install/assets/homescreen/ob-ipad.png"
 	},
 	"/__grok/install/assets/homescreen/ob-phone.png": {
 		"type": "image/png",
 		"etag": "\"194bc-oZradWHIHO68q2glHU0Gk5ttpWA\"",
-		"mtime": "2026-12-13T12:25:34.055Z",
+		"mtime": "2026-12-13T12:42:53.703Z",
 		"size": 103612,
 		"path": "../public/__grok/install/assets/homescreen/ob-phone.png"
 	},
 	"/__grok/install/assets/homescreen/plus.svg": {
 		"type": "image/svg+xml",
 		"etag": "\"961-sSBPunx/13vbMNAlPxb7UeO3l3A\"",
-		"mtime": "2026-12-13T12:25:34.055Z",
+		"mtime": "2026-12-13T12:42:53.703Z",
 		"size": 2401,
 		"path": "../public/__grok/install/assets/homescreen/plus.svg"
 	}
