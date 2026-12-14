@@ -6,7 +6,7 @@ import { a as Shell, c as fieldClass, d as useProducts, n as Field, o as areaCla
 import { n as shrinkPhoto, t as aparatEmbed } from "./media-DjlbbgwB.mjs";
 import { a as showShamsi } from "./shamsi-CcSaA_Ag.mjs";
 import { n as adminSession, t as adminEnter } from "./api-CVe_LeaH.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/admin-yXYaDaFe.js
+//#region node_modules/.nitro/vite/services/ssr/assets/admin-EOb7QN25.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var TABS = [
@@ -232,6 +232,26 @@ function Products() {
 	const [addingCategory, setAddingCategory] = (0, import_react.useState)(false);
 	const [categoryName, setCategoryName] = (0, import_react.useState)("");
 	const [categorySpecies, setCategorySpecies] = (0, import_react.useState)("dog");
+	const [query, setQuery] = (0, import_react.useState)("");
+	const [speciesFilter, setSpeciesFilter] = (0, import_react.useState)("all");
+	const [statusFilter, setStatusFilter] = (0, import_react.useState)("all");
+	const [categoryFilter, setCategoryFilter] = (0, import_react.useState)("all");
+	const [brandFilter, setBrandFilter] = (0, import_react.useState)("all");
+	const [moreFilters, setMoreFilters] = (0, import_react.useState)(false);
+	const extraOn = categoryFilter !== "all" || brandFilter !== "all";
+	const listed = products.filter((product) => {
+		if (speciesFilter !== "all" && product.species !== speciesFilter && product.species !== "both") return false;
+		if (statusFilter === "on" && !product.active) return false;
+		if (statusFilter === "off" && product.active) return false;
+		if (categoryFilter !== "all" && product.category !== categoryFilter) return false;
+		if (brandFilter === "josera" && !product.id.startsWith("josera")) return false;
+		if (brandFilter === "royal" && !product.id.startsWith("rc-")) return false;
+		if (brandFilter === "nulo" && !product.id.startsWith("nulo-")) return false;
+		if (brandFilter === "other" && /^(josera|rc-|nulo-)/.test(product.id)) return false;
+		const needle = query.trim().toLowerCase();
+		if (needle && !`${product.name} ${product.blurb}`.toLowerCase().includes(needle)) return false;
+		return true;
+	});
 	function save() {
 		if (!draft) return;
 		const price = parseMoney(draft.price);
@@ -690,9 +710,107 @@ function Products() {
 				},
 				children: "کالای تازه"
 			}),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("ul", {
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("ul", {
 				className: "grid gap-2",
-				children: products.map((product) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", {
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", {
+					className: "grid gap-3",
+					children: [
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+							className: fieldClass,
+							value: query,
+							placeholder: "جستجوی کالا",
+							onChange: (event) => setQuery(event.target.value)
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+							className: "flex flex-wrap gap-2",
+							children: [
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Mini, {
+									on: speciesFilter === "all",
+									onClick: () => setSpeciesFilter("all"),
+									children: "همه"
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Mini, {
+									on: speciesFilter === "dog",
+									onClick: () => setSpeciesFilter("dog"),
+									children: "سگ"
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Mini, {
+									on: speciesFilter === "cat",
+									onClick: () => setSpeciesFilter("cat"),
+									children: "گربه"
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Mini, {
+									on: statusFilter === "all",
+									onClick: () => setStatusFilter("all"),
+									children: "هر وضعیت"
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Mini, {
+									on: statusFilter === "on",
+									onClick: () => setStatusFilter("on"),
+									children: "فعال"
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Mini, {
+									on: statusFilter === "off",
+									onClick: () => setStatusFilter("off"),
+									children: "غیرفعال"
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Mini, {
+									on: moreFilters || extraOn,
+									onClick: () => setMoreFilters((open) => !open),
+									children: moreFilters ? "بستن فیلترها" : extraOn ? "فیلتر بیشتر (روشن)" : "فیلتر بیشتر"
+								})
+							]
+						}),
+						moreFilters ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+							className: "grid gap-3 rounded-3xl border border-line bg-surface p-4",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								className: "flex flex-wrap gap-2",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Mini, {
+									on: categoryFilter === "all",
+									onClick: () => setCategoryFilter("all"),
+									children: "همه دسته‌ها"
+								}), categories.map((category) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Mini, {
+									on: categoryFilter === category.id,
+									onClick: () => setCategoryFilter(category.id),
+									children: category.label
+								}, category.id))]
+							}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+								className: "flex flex-wrap gap-2",
+								children: [
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Mini, {
+										on: brandFilter === "all",
+										onClick: () => setBrandFilter("all"),
+										children: "همه برندها"
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Mini, {
+										on: brandFilter === "josera",
+										onClick: () => setBrandFilter("josera"),
+										children: "جوسرا"
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Mini, {
+										on: brandFilter === "royal",
+										onClick: () => setBrandFilter("royal"),
+										children: "رویال کنین"
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Mini, {
+										on: brandFilter === "nulo",
+										onClick: () => setBrandFilter("nulo"),
+										children: "نولو شید"
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Mini, {
+										on: brandFilter === "other",
+										onClick: () => setBrandFilter("other"),
+										children: "بقیه"
+									})
+								]
+							})]
+						}) : null,
+						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
+							className: "text-sm text-muted",
+							children: [num(listed.length), " کالا"]
+						})
+					]
+				}), listed.map((product) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", {
 					className: "flex gap-3 rounded-2xl border border-line bg-surface p-3",
 					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
 						src: product.image,
@@ -781,9 +899,17 @@ function Products() {
 							})
 						]
 					})]
-				}, product.id))
+				}, product.id))]
 			})
 		]
+	});
+}
+function Mini({ on, children, onClick }) {
+	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+		type: "button",
+		onClick,
+		className: `h-10 rounded-full px-3 text-sm ${on ? "bg-primary text-primary-ink" : "border border-line bg-surface"}`,
+		children
 	});
 }
 function animalOf(category) {
