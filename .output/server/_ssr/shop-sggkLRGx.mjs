@@ -1,10 +1,12 @@
+import { i as __toESM } from "../_runtime.mjs";
 import { t as CATEGORIES } from "./format-B8vmvxiQ.mjs";
-import { S as useNavigate, w as require_jsx_runtime } from "../_libs/@tanstack/react-router+[...].mjs";
+import { S as useNavigate, Z as require_react, w as require_jsx_runtime } from "../_libs/@tanstack/react-router+[...].mjs";
 import { c as useShop } from "./store-DJ6S_TjT.mjs";
-import { a as Shell, d as useProducts } from "./shell-Dxov7Ot8.mjs";
-import { r as Route$2 } from "./router-DRainF6s.mjs";
+import { a as Shell, c as fieldClass, d as useProducts } from "./shell-Dxov7Ot8.mjs";
+import { r as Route$2 } from "./router-C5e-ETks.mjs";
 import { t as ProductCard } from "./product-card-DIlak677.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/shop-lAzK-BZa.js
+//#region node_modules/.nitro/vite/services/ssr/assets/shop-sggkLRGx.js
+var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 function ShopPage() {
 	const search = Route$2.useSearch();
@@ -21,7 +23,7 @@ function ShopPage() {
 		if (search.brand === "josera" && !product.id.startsWith("josera")) return false;
 		if (search.brand === "royal" && !product.id.startsWith("rc-")) return false;
 		if (search.brand === "nulo" && !product.id.startsWith("nulo-")) return false;
-		if (search.q && !`${product.name} ${product.blurb}`.includes(search.q.trim())) return false;
+		if (search.q && !`${product.name} ${product.blurb}`.toLowerCase().includes(search.q.trim().toLowerCase())) return false;
 		return true;
 	});
 	function update(patch) {
@@ -34,17 +36,29 @@ function ShopPage() {
 		});
 	}
 	const title = search.species === "dog" ? "کالاهای سگ" : search.species === "cat" ? "کالاهای گربه" : "همه کالاها";
+	const extraOn = search.cat !== "all" || search.brand !== "all";
+	const [more, setMore] = (0, import_react.useState)(extraOn);
+	const extraCount = (search.cat !== "all" ? 1 : 0) + (search.brand !== "all" ? 1 : 0);
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Shell, { children: [
 		/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", {
 			className: "font-display text-5xl",
 			children: title
 		}),
-		/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
-			className: "mt-2 text-sm text-muted",
-			children: "روی به‌اضافه بزن؛ لازم نیست اول وارد صفحه کالا شوی."
+		/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("label", {
+			className: "mt-4 block",
+			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+				className: "sr-only",
+				children: "جستجوی کالا"
+			}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+				className: fieldClass,
+				value: search.q,
+				placeholder: "جستجوی کالا",
+				enterKeyHint: "search",
+				onChange: (event) => update({ q: event.target.value.slice(0, 40) })
+			})]
 		}),
 		/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-			className: "chip-row mt-4 flex gap-2 overflow-x-auto",
+			className: "relative z-10 mt-4 flex flex-wrap gap-2",
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Filter, {
 					on: search.species === "all",
@@ -61,40 +75,58 @@ function ShopPage() {
 					onClick: () => update({ species: "cat" }),
 					children: "گربه"
 				}),
-				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "mx-1 w-px shrink-0 bg-line" }),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Filter, {
-					on: search.cat === "all",
-					onClick: () => update({ cat: "all" }),
-					children: "همه دسته‌ها"
-				}),
-				categories.map((category) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Filter, {
-					on: search.cat === category.id,
-					onClick: () => update({ cat: category.id }),
-					children: category.label
-				}, category.id)),
-				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "mx-1 w-px shrink-0 bg-line" }),
-				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Filter, {
-					on: search.brand === "all",
-					onClick: () => update({ brand: "all" }),
-					children: "همه برندها"
-				}),
-				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Filter, {
-					on: search.brand === "josera",
-					onClick: () => update({ brand: "josera" }),
-					children: "جوسرا"
-				}),
-				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Filter, {
-					on: search.brand === "royal",
-					onClick: () => update({ brand: "royal" }),
-					children: "رویال کنین"
-				}),
-				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Filter, {
-					on: search.brand === "nulo",
-					onClick: () => update({ brand: "nulo" }),
-					children: "نولو شید"
+					on: more || extraOn,
+					onClick: () => setMore((open) => !open),
+					children: more ? "بستن فیلترها" : extraCount ? `فیلتر بیشتر (${extraCount})` : "فیلتر بیشتر"
 				})
 			]
 		}),
+		more ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+			className: "relative z-10 mt-3 grid gap-3 rounded-3xl border border-line bg-surface p-4",
+			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				className: "mb-2 text-xs text-muted",
+				children: "دسته"
+			}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "flex flex-wrap gap-2",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Filter, {
+					on: search.cat === "all",
+					onClick: () => update({ cat: "all" }),
+					children: "همه دسته‌ها"
+				}), categories.map((category) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Filter, {
+					on: search.cat === category.id,
+					onClick: () => update({ cat: category.id }),
+					children: category.label
+				}, category.id))]
+			})] }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				className: "mb-2 text-xs text-muted",
+				children: "برند"
+			}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "flex flex-wrap gap-2",
+				children: [
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Filter, {
+						on: search.brand === "all",
+						onClick: () => update({ brand: "all" }),
+						children: "همه برندها"
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Filter, {
+						on: search.brand === "josera",
+						onClick: () => update({ brand: "josera" }),
+						children: "جوسرا"
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Filter, {
+						on: search.brand === "royal",
+						onClick: () => update({ brand: "royal" }),
+						children: "رویال کنین"
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Filter, {
+						on: search.brand === "nulo",
+						onClick: () => update({ brand: "nulo" }),
+						children: "نولو شید"
+					})
+				]
+			})] })]
+		}) : null,
 		products.length === 0 ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 			className: "mt-10 rounded-3xl border border-line bg-surface p-8 text-center text-muted",
 			children: "چیزی با این مشخصات پیدا نشد."

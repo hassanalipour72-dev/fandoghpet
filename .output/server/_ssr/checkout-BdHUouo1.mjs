@@ -3,8 +3,8 @@ import { h as toman, n as PAY_LABEL, u as num } from "./format-B8vmvxiQ.mjs";
 import { S as useNavigate, Z as require_react, w as require_jsx_runtime, x as Link } from "../_libs/@tanstack/react-router+[...].mjs";
 import { c as useShop, l as useSmsSession, r as quote } from "./store-DJ6S_TjT.mjs";
 import { a as Shell, c as fieldClass, l as useCartView, n as Field, o as areaClass, r as OPEN_SHOP, s as buttonClass, t as Button, u as useMember } from "./shell-Dxov7Ot8.mjs";
-import { i as Route$7 } from "./router-DRainF6s.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/checkout-hGerRZlo.js
+import { i as Route$7 } from "./router-C5e-ETks.mjs";
+//#region node_modules/.nitro/vite/services/ssr/assets/checkout-BdHUouo1.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 function CheckoutPage() {
