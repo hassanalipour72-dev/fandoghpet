@@ -85,7 +85,7 @@ function productLd(product) {
 	};
 }
 //#endregion
-//#region node_modules/.nitro/vite/services/ssr/assets/router-VCxicUVm.js
+//#region node_modules/.nitro/vite/services/ssr/assets/router-DRainF6s.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var RETRY_KEY = "panjeh-recovered";
@@ -668,7 +668,7 @@ var Route$11 = createRootRoute({
 		})]
 	})
 });
-var $$splitComponentImporter$10 = () => import("./routes-BPE2zJ1L.mjs");
+var $$splitComponentImporter$10 = () => import("./routes-BOA3hbkX.mjs");
 var Route$10 = createFileRoute("/")({
 	head: () => indexed("پت شاپ سعادت‌آباد | فندق", "فندق، پت شاپ سعادت‌آباد برای سگ و گربه. غذا، لوازم و تشویقی. تلفن پشتیبانی +98 921 394 2404.", "/"),
 	component: lazyRouteComponent($$splitComponentImporter$10, "component")
@@ -683,7 +683,7 @@ var Route$8 = createFileRoute("/cart")({
 	head: () => hidden("سبد | فندق"),
 	component: lazyRouteComponent($$splitComponentImporter$8, "component")
 });
-var $$splitComponentImporter$7 = () => import("./checkout-BM6MwoGQ.mjs");
+var $$splitComponentImporter$7 = () => import("./checkout-hGerRZlo.mjs");
 var Route$7 = createFileRoute("/checkout")({
 	validateSearch: (search) => ({ order: typeof search.order === "string" ? search.order : "" }),
 	head: () => hidden("تسویه | فندق"),
@@ -709,7 +709,7 @@ var Route$3 = createFileRoute("/register")({
 	head: () => hidden("ورود | فندق"),
 	component: lazyRouteComponent($$splitComponentImporter$3, "component")
 });
-var $$splitComponentImporter$2 = () => import("./shop-CQIuhLbV.mjs");
+var $$splitComponentImporter$2 = () => import("./shop-lAzK-BZa.mjs");
 var Route$2 = createFileRoute("/shop")({
 	validateSearch: (search) => {
 		const species = search.species === "dog" || search.species === "cat" ? search.species : "all";
@@ -738,7 +738,7 @@ var Route$1 = createFileRoute("/signup")({
 	head: () => hidden("ثبت‌نام | فندق"),
 	component: lazyRouteComponent($$splitComponentImporter$1, "component")
 });
-var $$splitComponentImporter = () => import("./product._id-DZACYcPO.mjs");
+var $$splitComponentImporter = () => import("./product._id-DD-nVz2e.mjs");
 var Route = createFileRoute("/product/$id")({
 	loader: ({ params }) => loadProductMeta({ data: params.id }),
 	head: ({ loaderData }) => {

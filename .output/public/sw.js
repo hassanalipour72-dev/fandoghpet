@@ -1,4 +1,4 @@
-const CACHE = "fandogh-static-v2";
+const CACHE = "fandogh-static-v3";
 const PRECACHE = ["/brand/logo-en.png", "/favicon.png", "/shop/hero.jpg"];
 
 self.addEventListener("install", (event) => {

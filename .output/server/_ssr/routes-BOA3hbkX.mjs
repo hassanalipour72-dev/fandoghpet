@@ -1,6 +1,6 @@
 import { w as require_jsx_runtime, x as Link } from "../_libs/@tanstack/react-router+[...].mjs";
 import { a as Shell, r as OPEN_SHOP } from "./shell-Dxov7Ot8.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/routes-BPE2zJ1L.js
+//#region node_modules/.nitro/vite/services/ssr/assets/routes-BOA3hbkX.js
 var import_jsx_runtime = require_jsx_runtime();
 function Home() {
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Shell, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", {
@@ -27,7 +27,7 @@ function HeroPick() {
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(AnimalCut, {
 				species: "dog",
-				src: "/shop/hero-dog.png",
+				src: "/shop/hero-dog.webp",
 				box: {
 					left: "17.73%",
 					top: "12.36%",
@@ -37,7 +37,7 @@ function HeroPick() {
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(AnimalCut, {
 				species: "cat",
-				src: "/shop/hero-cat.png",
+				src: "/shop/hero-cat.webp",
 				box: {
 					left: "49.61%",
 					top: "22.78%",
