@@ -1,1 +1,0 @@
-import{Et as e,V as t,wt as n}from"./store-BM0kxqh6.js";var r=e(n(),1);function i(e){let n=t();return r.useCallback(t=>n.navigate({...t,from:t.from??e?.from}),[e?.from,n])}export{i as t};
