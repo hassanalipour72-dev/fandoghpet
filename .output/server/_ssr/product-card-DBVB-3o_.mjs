@@ -2,10 +2,8 @@ import { i as __toESM } from "../_runtime.mjs";
 import { _ as speciesLabel, f as num, p as offeredSizes, v as toman } from "./format-B45kB4Xm.mjs";
 import { Z as require_react, w as require_jsx_runtime, x as Link } from "../_libs/@tanstack/react-router+[...].mjs";
 import { l as useShop, r as dynamicPrice } from "./store-6NyeT3jP.mjs";
-import { i as Plus } from "../_libs/lucide-react.mjs";
 import { u as useMember } from "./shell-Bo3LIXUN.mjs";
-import { n as toast } from "../_libs/sonner.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/product-card-BSSbChR1.js
+//#region node_modules/.nitro/vite/services/ssr/assets/product-card-DBVB-3o_.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 function ProductCard({ product }) {
@@ -18,6 +16,7 @@ function ProductCard({ product }) {
 		qty: 1,
 		member: Boolean(member)
 	});
+	if (!product.active) return null;
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("article", {
 		className: "card-defer flex flex-col",
 		children: [
@@ -61,9 +60,9 @@ function ProductCard({ product }) {
 					children: item
 				}, item))
 			}) : null,
-			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 				className: "mt-3 flex items-end justify-between gap-2",
-				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+				children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 					className: "min-w-0 text-sm font-semibold leading-5 tabular-nums",
 					children: sale.price > 0 ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [
 						num(sale.price),
@@ -79,17 +78,7 @@ function ProductCard({ product }) {
 						className: "text-xs font-normal text-muted",
 						children: "قیمت ثبت نشده"
 					})
-				}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
-					type: "button",
-					"aria-label": soldOut ? `${product.name} ناموجود` : `افزودن ${product.name} به سبد`,
-					disabled: soldOut || (product.sizes?.length ?? 0) > 0 && sizes.length === 0,
-					className: "grid h-11 w-11 shrink-0 place-items-center rounded-full bg-primary text-primary-ink disabled:opacity-40",
-					onClick: () => {
-						const ok = useShop.getState().addToCart(product.id, 1, size);
-						toast(ok ? "رفت توی سبد" : "موجودی کافی نیست");
-					},
-					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Plus, { className: "size-5" })
-				})]
+				})
 			}),
 			soldOut ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 				className: "mt-2 text-xs text-muted",

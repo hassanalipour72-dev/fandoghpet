@@ -85,7 +85,7 @@ function productLd(product) {
 	};
 }
 //#endregion
-//#region node_modules/.nitro/vite/services/ssr/assets/router-tS4QXIkY.js
+//#region node_modules/.nitro/vite/services/ssr/assets/router-BhRthR4w.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 var RETRY_KEY = "panjeh-recovered";
@@ -716,7 +716,7 @@ var Route$8 = createFileRoute("/cart")({
 	head: () => hidden("سبد | فندق"),
 	component: lazyRouteComponent($$splitComponentImporter$8, "component")
 });
-var $$splitComponentImporter$7 = () => import("./checkout-hKi3naVF.mjs");
+var $$splitComponentImporter$7 = () => import("./checkout-DYlCuuiy.mjs");
 var Route$7 = createFileRoute("/checkout")({
 	validateSearch: (search) => ({ order: typeof search.order === "string" ? search.order : "" }),
 	head: () => hidden("تسویه | فندق"),
@@ -742,7 +742,7 @@ var Route$3 = createFileRoute("/register")({
 	head: () => hidden("ورود | فندق"),
 	component: lazyRouteComponent($$splitComponentImporter$3, "component")
 });
-var $$splitComponentImporter$2 = () => import("./shop-DsXq5cci.mjs");
+var $$splitComponentImporter$2 = () => import("./shop-C1TZTjbq.mjs");
 var Route$2 = createFileRoute("/shop")({
 	validateSearch: (search) => {
 		const species = search.species === "dog" || search.species === "cat" ? search.species : "all";
@@ -771,7 +771,7 @@ var Route$1 = createFileRoute("/signup")({
 	head: () => hidden("ثبت‌نام | فندق"),
 	component: lazyRouteComponent($$splitComponentImporter$1, "component")
 });
-var $$splitComponentImporter = () => import("./product._id-DxpF3QWV.mjs");
+var $$splitComponentImporter = () => import("./product._id-_tojhBBx.mjs");
 var Route = createFileRoute("/product/$id")({
 	loader: ({ params }) => loadProductMeta({ data: params.id }),
 	head: ({ loaderData }) => {
