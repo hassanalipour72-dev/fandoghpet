@@ -1,10 +1,10 @@
 import { i as __toESM } from "../_runtime.mjs";
-import { S as toman, h as num, r as PAY_LABEL } from "./format-C-PlluK9.mjs";
+import { S as toman, h as num, o as addressText, r as PAY_LABEL } from "./format-C-PlluK9.mjs";
 import { S as useNavigate, Z as require_react, w as require_jsx_runtime, x as Link } from "../_libs/@tanstack/react-router+[...].mjs";
 import { a as dynamicPrice, d as useShop, f as useSmsSession, o as quote, t as OPEN_SHOP } from "./types-CpLoG-qY.mjs";
 import { a as areaClass, c as useCartView, i as Shell, l as useMember, n as Field, o as buttonClass, s as fieldClass, t as Button } from "./shell-M6xEdJnX.mjs";
-import { i as Route$7 } from "./router-UUusrEG-.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/checkout-Bp3EEm2T.js
+import { i as Route$7 } from "./router-K1uoG9wt.mjs";
+//#region node_modules/.nitro/vite/services/ssr/assets/checkout-CbsuSP2d.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 function CheckoutPage() {
@@ -101,6 +101,8 @@ function CheckoutForm() {
 	const [name, setName] = (0, import_react.useState)("");
 	const [phone, setPhone] = (0, import_react.useState)("");
 	const [address, setAddress] = (0, import_react.useState)("");
+	const [picked, setPicked] = (0, import_react.useState)("");
+	const [fresh, setFresh] = (0, import_react.useState)(false);
 	const [note, setNote] = (0, import_react.useState)("");
 	const [code, setCode] = (0, import_react.useState)("");
 	const [join, setJoin] = (0, import_react.useState)(true);
@@ -111,6 +113,11 @@ function CheckoutForm() {
 		if (!member || filled) return;
 		setName(member.name);
 		setPhone(member.phone);
+		const first = addressText(member.addresses?.[0] ?? {});
+		if (first.length >= 10) {
+			setAddress(first);
+			setPicked(first);
+		}
 		setJoin(false);
 		setFilled(true);
 	}, [member, filled]);
@@ -118,6 +125,7 @@ function CheckoutForm() {
 		if (!sms.phone || phone) return;
 		setPhone(sms.phone);
 	}, [sms.phone, phone]);
+	const saved = (member?.addresses ?? []).map((item) => addressText(item)).filter((text) => text.length >= 10);
 	const rules = useShop((state) => state.priceRules) ?? [];
 	const lines = view.flatMap((line) => line.product && line.purchasable > 0 ? [{
 		product: line.product,
@@ -215,7 +223,36 @@ function CheckoutForm() {
 						required: true
 					})
 				}),
-				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Field, {
+				saved.length > 0 ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					className: "grid gap-2",
+					children: [
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+							className: "text-sm font-semibold",
+							children: "ارسال به"
+						}),
+						saved.map((text) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+							type: "button",
+							className: `min-h-11 rounded-2xl border px-4 py-3 text-right text-sm leading-6 ${picked === text && !fresh ? "border-primary bg-primary/40" : "border-line bg-white"}`,
+							onClick: () => {
+								setAddress(text);
+								setPicked(text);
+								setFresh(false);
+							},
+							children: text
+						}, text)),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+							type: "button",
+							className: `min-h-11 rounded-full border px-4 text-sm font-semibold ${fresh ? "border-primary bg-primary/40" : "border-line"}`,
+							onClick: () => {
+								setFresh(true);
+								setAddress("");
+								setPicked("");
+							},
+							children: "آدرس دیگر"
+						})
+					]
+				}) : null,
+				saved.length === 0 || fresh ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Field, {
 					label: "آدرس",
 					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("textarea", {
 						className: areaClass,
@@ -225,7 +262,7 @@ function CheckoutForm() {
 						placeholder: "تهران، خیابان، پلاک، واحد",
 						required: true
 					})
-				}),
+				}) : null,
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Field, {
 					label: "یادداشت برای پیک، اگر لازم است",
 					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
