@@ -1,4 +1,4 @@
-//#region node_modules/.nitro/vite/services/ssr/assets/_tanstack-start-manifest_v-BYZAK59n.js
+//#region node_modules/.nitro/vite/services/ssr/assets/_tanstack-start-manifest_v-pJRPnXC-.js
 var tsrStartManifest = () => ({ routes: {
 	__root__: {
 		filePath: "/workspace/src/routes/__root.tsx",
@@ -16,14 +16,14 @@ var tsrStartManifest = () => ({ routes: {
 			"/product/$id"
 		],
 		preloads: [
-			"/assets/index-CQ0OzN1y.js",
+			"/assets/index-DLtgnQ3k.js",
 			"/assets/types-DTPL5afQ.js",
 			"/assets/preload-helper-CmpWmpXA.js"
 		],
 		scripts: [{ attrs: {
 			type: "module",
 			async: !0,
-			src: "/assets/index-CQ0OzN1y.js"
+			src: "/assets/index-DLtgnQ3k.js"
 		} }]
 	},
 	"/": {
@@ -51,7 +51,7 @@ var tsrStartManifest = () => ({ routes: {
 		filePath: "/workspace/src/routes/checkout.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/checkout-CYmkEuWV.js",
+			"/assets/checkout-QsjbvMS8.js",
 			"/assets/useNavigate-B2fO-QgA.js",
 			"/assets/shell-IGqJMj3O.js"
 		]
@@ -60,7 +60,7 @@ var tsrStartManifest = () => ({ routes: {
 		filePath: "/workspace/src/routes/club.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/club-5eeC5ucL.js",
+			"/assets/club-DK5Q04xz.js",
 			"/assets/shell-IGqJMj3O.js",
 			"/assets/media-DYB6pwOy.js"
 		]
@@ -69,7 +69,7 @@ var tsrStartManifest = () => ({ routes: {
 		filePath: "/workspace/src/routes/orders.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/orders-655i_6NU.js",
+			"/assets/orders-CR-uwGr0.js",
 			"/assets/useNavigate-B2fO-QgA.js",
 			"/assets/shell-IGqJMj3O.js"
 		]
@@ -97,10 +97,10 @@ var tsrStartManifest = () => ({ routes: {
 		filePath: "/workspace/src/routes/shop.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/shop-DN7ng9cU.js",
+			"/assets/shop-Dnoj7OU_.js",
 			"/assets/useNavigate-B2fO-QgA.js",
 			"/assets/shell-IGqJMj3O.js",
-			"/assets/product-card-a3mXn6I4.js"
+			"/assets/product-card-uFWtjzW_.js"
 		]
 	},
 	"/signup": {
@@ -116,11 +116,11 @@ var tsrStartManifest = () => ({ routes: {
 		filePath: "/workspace/src/routes/product.$id.tsx",
 		children: void 0,
 		preloads: [
-			"/assets/product._id-CBocjvui.js",
+			"/assets/product._id-B-zt0lEE.js",
 			"/assets/useNavigate-B2fO-QgA.js",
 			"/assets/shell-IGqJMj3O.js",
 			"/assets/media-DYB6pwOy.js",
-			"/assets/product-card-a3mXn6I4.js"
+			"/assets/product-card-uFWtjzW_.js"
 		]
 	}
 } });

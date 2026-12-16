@@ -3,9 +3,9 @@ import { n as CATEGORIES, s as brandPrefix, u as forSale } from "./format-DeqFFl
 import { S as useNavigate, Z as require_react, w as require_jsx_runtime } from "../_libs/@tanstack/react-router+[...].mjs";
 import { d as useShop } from "./types-Db_wJdnW.mjs";
 import { i as Shell, s as fieldClass, u as useProducts } from "./shell-Du37bidB.mjs";
-import { r as Route$2 } from "./router-CCsyPFm1.mjs";
+import { r as Route$2 } from "./router-B8Vo5FNj.mjs";
 import { t as ProductCard } from "./product-card-mQkhCgwe.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/shop-BTs8FXcJ.js
+//#region node_modules/.nitro/vite/services/ssr/assets/shop-BE_hoMk1.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 function ShopPage() {
