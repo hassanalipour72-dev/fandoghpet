@@ -1,0 +1,1 @@
+import{Dt as e,W as t,kt as n}from"./types-CLfsMPNK.js";var r=n(e(),1);function i(e){let n=t();return r.useCallback(t=>n.navigate({...t,from:t.from??e?.from}),[e?.from,n])}export{i as t};
