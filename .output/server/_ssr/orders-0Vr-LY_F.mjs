@@ -1,9 +1,9 @@
 import { S as toman, h as num, i as STATUS_LABEL, r as PAY_LABEL, w as when } from "./format-DeqFFlzV.mjs";
 import { S as useNavigate, w as require_jsx_runtime, x as Link } from "../_libs/@tanstack/react-router+[...].mjs";
 import { d as useShop, t as OPEN_SHOP } from "./types-Db_wJdnW.mjs";
-import { i as Shell, o as buttonClass } from "./shell-7vxw68uB.mjs";
+import { i as Shell, o as buttonClass } from "./shell-Du37bidB.mjs";
 import { n as toast } from "../_libs/sonner.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/orders-BjkwvpxQ.js
+//#region node_modules/.nitro/vite/services/ssr/assets/orders-0Vr-LY_F.js
 var import_jsx_runtime = require_jsx_runtime();
 function OrdersPage() {
 	const ready = useShop((state) => state.ready);

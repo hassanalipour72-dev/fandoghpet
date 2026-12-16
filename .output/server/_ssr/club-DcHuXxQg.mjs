@@ -2,10 +2,10 @@ import { i as __toESM } from "../_runtime.mjs";
 import { d as formatPhone } from "./format-DeqFFlzV.mjs";
 import { Z as require_react, w as require_jsx_runtime } from "../_libs/@tanstack/react-router+[...].mjs";
 import { d as useShop } from "./types-Db_wJdnW.mjs";
-import { i as Shell, l as useMember, n as Field, s as fieldClass, t as Button, u as useProducts } from "./shell-7vxw68uB.mjs";
+import { i as Shell, l as useMember, n as Field, s as fieldClass, t as Button, u as useProducts } from "./shell-Du37bidB.mjs";
 import { n as shrinkPhoto } from "./media-DjlbbgwB.mjs";
 import { n as toast } from "../_libs/sonner.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/club-t84oePjn.js
+//#region node_modules/.nitro/vite/services/ssr/assets/club-DcHuXxQg.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 function ClubPage() {

@@ -2,8 +2,8 @@ import { i as __toESM } from "../_runtime.mjs";
 import { C as validMobile, d as formatPhone, l as faDigits, m as normalizePhone } from "./format-DeqFFlzV.mjs";
 import { S as useNavigate, Z as require_react, w as require_jsx_runtime, x as Link } from "../_libs/@tanstack/react-router+[...].mjs";
 import { d as useShop, f as useSmsSession, p as verifyOtp, s as requestOtp } from "./types-Db_wJdnW.mjs";
-import { i as Shell, n as Field, s as fieldClass, t as Button } from "./shell-7vxw68uB.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/signup-CUA09GAo.js
+import { i as Shell, n as Field, s as fieldClass, t as Button } from "./shell-Du37bidB.mjs";
+//#region node_modules/.nitro/vite/services/ssr/assets/signup-BWdCzClN.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 function SignupPage() {

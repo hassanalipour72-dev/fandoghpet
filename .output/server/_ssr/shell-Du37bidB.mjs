@@ -4,7 +4,7 @@ import { Z as require_react, m as useRouterState, w as require_jsx_runtime, x as
 import { a as mergeProducts } from "./catalog-DL2WcfnF.mjs";
 import { d as useShop, f as useSmsSession, o as quote, t as OPEN_SHOP } from "./types-Db_wJdnW.mjs";
 import { a as Minus, i as Plus, n as Store, o as House, r as ShoppingBag, s as ClipboardList } from "../_libs/lucide-react.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/shell-7vxw68uB.js
+//#region node_modules/.nitro/vite/services/ssr/assets/shell-Du37bidB.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 function useProducts() {
@@ -139,19 +139,19 @@ function Shell({ children }) {
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("header", {
 				className: "sticky top-0 z-30 border-b border-line bg-bg/95 pt-[env(safe-area-inset-top)] backdrop-blur-md",
 				children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-					className: "mx-auto flex max-w-6xl items-center gap-3 px-4 py-2",
+					className: "mx-auto flex w-full min-w-0 max-w-6xl items-center gap-3 px-4 py-2",
 					children: [
 						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Link, {
 							to: "/",
-							className: "flex shrink-0 flex-col items-center",
+							className: "flex w-[7.25rem] shrink-0 flex-col items-center",
 							"aria-label": "فندق، صفحه اصلی",
 							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
 								src: "/brand/logo-en.png",
 								alt: "",
-								width: 1140,
-								height: 975,
+								width: 116,
+								height: 99,
 								decoding: "async",
-								className: "h-14 w-auto sm:h-16"
+								className: "brand-mark"
 							}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 								dir: "ltr",
 								className: "mt-1 whitespace-nowrap text-center font-serif text-[10px] italic leading-none tracking-[0.16em] text-ink sm:text-[11px]",
@@ -222,11 +222,11 @@ function Shell({ children }) {
 					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
 						src: "/brand/logo-en.png",
 						alt: "Fandogh",
-						width: 1140,
-						height: 975,
+						width: 116,
+						height: 99,
 						loading: "lazy",
 						decoding: "async",
-						className: "h-16 w-auto"
+						className: "brand-mark"
 					}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("address", {
 						className: "mt-6 not-italic",
 						children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("dl", {

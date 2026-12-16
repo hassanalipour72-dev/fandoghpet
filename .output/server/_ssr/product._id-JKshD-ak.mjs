@@ -2,12 +2,12 @@ import { i as __toESM } from "../_runtime.mjs";
 import { T as wordCount, c as categoryLabel, h as num, u as forSale, x as speciesLabel, y as pricedSizes } from "./format-DeqFFlzV.mjs";
 import { S as useNavigate, Z as require_react, w as require_jsx_runtime, x as Link } from "../_libs/@tanstack/react-router+[...].mjs";
 import { a as dynamicPrice, d as useShop, t as OPEN_SHOP } from "./types-Db_wJdnW.mjs";
-import { a as areaClass, i as Shell, l as useMember, n as Field, o as buttonClass, r as Qty, t as Button, u as useProducts } from "./shell-7vxw68uB.mjs";
+import { a as areaClass, i as Shell, l as useMember, n as Field, o as buttonClass, r as Qty, t as Button, u as useProducts } from "./shell-Du37bidB.mjs";
 import { t as aparatEmbed } from "./media-DjlbbgwB.mjs";
 import { n as toast } from "../_libs/sonner.mjs";
-import { n as Route } from "./router-D1q_t_JX.mjs";
-import { t as ProductCard } from "./product-card-BSPh-7eJ.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/product._id-DYmheybp.js
+import { n as Route } from "./router-CCsyPFm1.mjs";
+import { t as ProductCard } from "./product-card-mQkhCgwe.mjs";
+//#region node_modules/.nitro/vite/services/ssr/assets/product._id-JKshD-ak.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 function ProductPage() {
